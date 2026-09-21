@@ -16,7 +16,9 @@ from database.models import(
     NonDividendCompanies,
     StockDailyWatchlist,
     StockDailyFlat,
-    StockDailySegmented
+    StockDailySegmented,
+    DailySnapshotActionSignal,
+    DailySnapshotWatchlist
 )
 
 class StockRepository:
@@ -988,6 +990,97 @@ class NonDividendCompaniesRepo:
         self.session.delete(nondividendcompany)
 
 
+class DailySnapshotWatchlistRepo:
+    def __inti__(self, session:Session):
+        self.session = session 
+
+    def save(self, dailysnapshotwatchlist: DailySnapshotWatchlist)-> None:
+        """
+        Adding a single stock watchlist snapshot objects to the current session.
+        Note: This method does not commit the transaction.
+        """
+
+        self.session.add(dailysnapshotwatchlist)
+
+
+    def save_many(self, records: list[DailySnapshotWatchlist], batch_size:int=2000)-> int:
+        """
+        Adding multiple stock watchlist snapshot to the current session.
+        Note: This method does not commit to the transaction.
+        """
+
+        if not records:
+            return 0
+
+        total_processed = 0
+        for i in range(0, len(records), batch_size):
+            chunk = records[i : i + batch_size]
+
+            stmt = insert(DailySnapshotWatchlist).values(chunk)
+            upsert_stmt = stmt.on_conflict_do_update(
+                index_elements=['ticker', 'latest_date'],
+                set_={
+                    'name': stmt.excluded.name,
+                    'market_cap':stmt.excluded.market_cap,
+                    'current_adjclose': stmt.excluded.current_adjclose,
+                    'baseline_date':stmt.excluded.baseline_date,
+                    'historical_adjclose':stmt.excluded.historical_adjclose,
+                    'price_diff':stmt.excluded.price_diff,
+                    'pct_change':stmt.excluded.pct_change,
+                    'watchlist-status':stmt.excluded.watchlist_status,
+                    'dividend_per_share':stmt.excluded.dividend_per_share,
+                    'earnings_pershare':stmt.excluded.earnings_pershare,
+                    'raw_payout':stmt.exclued.raw_payout,
+                    'actual_days':stmt.excluded.actual_days 
+                }
+            )
+
+            result  = self.session.execute(upsert_stmt)
+            total_processed +=(result.rowcount or len(chunk))
+
+        return total_processed
+
+    def get_by_ticker(self, ticker:str, latest_date)-> None:
+        return self.session.get(
+            DailySnapshotWatchlist,
+            ticker, 
+            latest_date 
+        )
+
+    def get_all(self)-> list[DailySnapshotWatchlist]:
+
+        """
+        Retrieve all the daily snapshot watchlist."""
+
+        statement= select(DailySnapshotWatchlist)
+        return list(self.session.execute(
+            statement
+        ).scalars().all())
+
+    def exists(self, ticker:str)-> bool:
+        """
+        Checks whether a watchlist snapshot exists.
+        """
+
+        return self.get_by_ticker(ticker) is not None 
+
+    def count(self)-> int:
+        """
+        Return the total number of stocks.
+        """
+
+        statement = select(func.count()).select_from(DailySnapshotWatchlist)
+        return self.session.scalar(statement) or 0
+
+    def delete(self, dailysnapshotwatchlist:DailySnapshotWatchlist)-> None:
+        """
+        Delete a watchlist snapshot object.
+        """
+
+        self.session.delete(DailySnapshotWatchlist)
+    
+
+  
 
     
         

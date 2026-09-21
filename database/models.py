@@ -646,4 +646,201 @@ class NonDividendCompanies(Base):
         DateTime(timezone=True),
         server_default=func.now()
     )
+
+class DailySnapshotWatchlist(Base):
+    __tablename__="daily_snapshot_watchlist"
+
+    ticker: Mapped[str]= mapped_column(
+        Text,
+        primary_key=True
+    )
+
+    name: Mapped[str]= mapped_column(
+        Text,
+        nullable=False
+    )
+
+    market_cap: Mapped[Decimal]= mapped_column(
+        Numeric(20,2),
+        nullable=False 
+    )
+
+    latest_date: Mapped[date]= mapped_column(
+        Date,
+        primary_key=True
+    )
+
+    current_adjclose: Mapped[Decimal] = mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    baseline_date: Mapped[date] = mapped_column(
+        Date,
+        nullable=False
+    )
+
+    historical_adjclose: Mapped[Decimal] = mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    price_diff: Mapped[Decimal] = mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    pct_change: Mapped[Decimal] = mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    watchlist_status: Mapped[str]= mapped_column(
+        Text,
+        nullable=False 
+    )
+
+    dividend_per_share: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    earnings_pershare: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    raw_payout: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=True
+    )
+
+    actual_days: Mapped[int]= mapped_column(
+        Integer,
+        nullable=False 
+    )
+
+    created_at: Mapped[datetime]= mapped_column(
+        DateTime(timezone=True),
+        server_default=func.now()
+    )
+
+
+class DailySnapshotActionSignal(Base):
+    __tablename__="daily_snapshot_action_signal"
+
+    ticker: Mapped[str]= mapped_column(
+        Text,
+        primary_key=True
+    )
+
+    name: Mapped[str]= mapped_column(
+        Text,
+        nullable=False 
+    )
+
+    market_cap: Mapped[Decimal]= mapped_column(
+        Numeric(20,2),
+        nullable=False 
+    )
+
+    latest_date: Mapped[date]= mapped_column(
+        Date,
+        primary_key=True
+    )
+
+    current_adjclose: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    frequency: Mapped[str]= mapped_column(
+        Text,
+        nullable=True
+    )
+
+    quarter: Mapped[int]= mapped_column(
+        BigInteger,
+        nullable=True
+    )
+
+    baseline_date: Mapped[Date]= mapped_column(
+        Date,
+        nullable=False 
+    )
+
+    historical_adjclose: Mapped[Decimal] = mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    dividend_per_share: Mapped[str]= mapped_column(
+        Numeric(10,2),
+        nullable=False
+    )
+
+    dividend_status: Mapped[str]= mapped_column(
+        Text,
+        nullable=False 
+    )
+
+    raw_payout: Mapped[str]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    dividend_yield_pct: Mapped[Decimal] = mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    actual_days: Mapped[int]= mapped_column(
+        Integer,
+        nullable=False 
+    )
+
+    price_diff: Mapped[Decimal] = mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    pct_change: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    watchlist_status : Mapped[str]= mapped_column(
+        Text, 
+        nullable=False 
+    )
+
+    three_year_gain: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    five_year_gain: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    three_year_gain_pct: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    five_year_gain_pct: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    ten_year_gain_pct: Mapped[Decimal]= mapped_column(
+        Numeric(10,2),
+        nullable=False 
+    )
+
+    action_signal: Mapped[datetime]= mapped_column(
+        DateTime(timezone=True),
+        server_default=func.now()
+    )
     
