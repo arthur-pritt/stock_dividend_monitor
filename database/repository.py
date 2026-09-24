@@ -1078,6 +1078,104 @@ class DailySnapshotWatchlistRepo:
         """
 
         self.session.delete(DailySnapshotWatchlist)
+
+class DailySnapshotActionSignalRepo:
+    def __init__(self, session:Session):
+        self.session = session 
+
+    def save(self, actionsignal:DailySnapshotActionSignal)-> None:
+        """
+        Adding a single action signal object to the current sesison.
+        Note: This method does not commit the transaction.
+        """
+
+        self.session.add(actionsignal)
+
+    def save_many(self, records:list[DailySnapshotActionSignal], batch_size:int=2000)-> int:
+        """
+        Adding multiple action signal object to the current session.
+        Note: This method does not commit the transaction.
+        """
+
+        if not records:
+            return 0
+
+        total_processed = 0
+        #Chunk records to prevent large SQL payload limits
+        for i in range(0, len(records), batch_size):
+            chunk = records[i : i + batch_size]
+
+            #1. Build PostgreSQL insert statement
+            stmt = insert(DailySnapshotActionSignal).values(chunk)
+
+            #2. Adding Persistence Behavior
+            upsert_stmt = stmt.on_conflict_do_update(
+                index_elements=['ticker', 'latest_date'],
+                set_={
+                    'name': stmt.excluded.name,
+                    'market_cap': stmt.excluded.market_cap,
+                    'historical_adjclose':stmt.excluded.historical_adjclose,
+                    'dividend_per_share':stmt.excluded.dividend_per_share,
+                    'dividend_status':stmt.excluded.dividend_status,
+                    'raw_payout':stmt.excluded.raw_payout,
+                    'dividend_yield_pct': stmt.excluded.dividend_yield_pct,
+                    'actual_days':stmt.excluded.actual_days,
+                    'price_diff':stmt.excluded.price_diff,
+                    'pct_change':stmt.excluded.pct_change,
+                    'quarter':stmt.excluded.quarter,
+                    'frequency': stmt.excluded.frequency,
+                    'watchlist_status': stmt.excluded.watchlist_status,
+                    'three_year_gain': stmt.excluded.three_year_gain,
+                    'five_year_gain': stmt.excluded.five_year_gain,
+                    'ten_year_gain':stmt.excluded.ten_year_gain,
+                    'action_signal':stmt.excluded.action_signal
+                }
+            )
+
+            #3. Execute bulk statement
+            result = self.session.execute(upsert_stmt)
+            total_processed +=(result.rowcount or len(chunk))
+
+        return total_processed
+
+    def get_by_ticker(self, ticker:str)-> None:
+
+        return self.session.get(
+            DailySnapshotActionSignal, 
+            ticker 
+        )
+
+    def get_all(self)-> list[DailySnapshotActionSignal]:
+        """
+        Retrieve all the dividend yield objects.
+        """
+
+        statement = select(DailySnapshotActionSignal)
+        return list(self.session.execute(
+            statement
+        ).scalars().all())
+
+    def exists(self, ticker:str)-> bool:
+        """
+        Checks whether a stock exists.
+        """
+
+        return self.get_by_ticker(ticker) is not None 
+
+    def count(self)-> int:
+        """
+        Return the total number of stocks.
+        """
+
+        statement = select(func.count()).select_from(DailySnapshotActionSignal)
+        return self.session.scalar(statement) or 0
+
+    def delete(self, action_signal:DailySnapshotActionSignal)-> None:
+        """
+        Delete an action signal object.
+        """
+        self.session.delete(action_signal)
+        
     
 
   
