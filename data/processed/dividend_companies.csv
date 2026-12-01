@@ -1,0 +1,361 @@
+ticker,name,market_cap,recorded_date,adj_close,dividend_per_share,raw_payout,frequency,earnings_pershare,quarter,year,dividend_status
+NVDA,Nvidia,4973826000000.00,2026-07-31,200.75,1.00,0.25,Quarterly,2.39,2.00,2026.00,dividend_payer
+NVDA,Nvidia,4973826000000.00,2026-08-03,NA,1.00,0.25,Quarterly,2.39,2.00,2026.00,dividend_payer
+AAPL,Apple Inc,4802031044200.00,2026-07-31,308.91,1.04,0.26,Quarterly,2.01,1.00,2026.00,dividend_payer
+AAPL,Apple Inc,4802031044200.00,2026-08-03,NA,1.04,0.26,Quarterly,2.01,1.00,2026.00,dividend_payer
+GOOG,Alphabet Inc,4334499000000.00,2026-07-31,356.65,0.22,0.22,Unknown/Irregular,5.12,2.00,2026.00,dividend_payer
+GOOG,Alphabet Inc,4334499000000.00,2026-08-03,NA,0.22,0.22,Unknown/Irregular,5.12,2.00,2026.00,dividend_payer
+MSFT,Microsoft,2932894589833.00,2026-07-31,464.72,3.64,0.91,Quarterly,4.27,1.00,2026.00,dividend_payer
+MSFT,Microsoft,2932894589833.00,2026-08-03,NA,3.64,0.91,Quarterly,4.27,1.00,2026.00,dividend_payer
+AVGO,Broadcom Inc,1802551985418.00,2026-07-31,389.28,2.60,0.65,Quarterly,1.91,2.00,2026.00,dividend_payer
+AVGO,Broadcom Inc,1802551985418.00,2026-08-03,NA,2.60,0.65,Quarterly,1.91,2.00,2026.00,dividend_payer
+META,Meta Platforms Inc,1633272322260.00,2026-07-31,556.71,2.10,0.53,Quarterly,10.44,1.00,2026.00,dividend_payer
+META,Meta Platforms Inc,1633272322260.00,2026-08-03,NA,2.10,0.53,Quarterly,10.44,1.00,2026.00,dividend_payer
+MU,Micron Technology Inc,996671498406.00,2026-07-31,823.03,0.60,0.15,Quarterly,24.67,2.00,2026.00,dividend_payer
+MU,Micron Technology Inc,996671498406.00,2026-08-03,NA,0.60,0.15,Quarterly,24.67,2.00,2026.00,dividend_payer
+WMT,Walmart Inc,904913180715.00,2026-07-31,111.20,3.96,0.99,Quarterly,0.67,2.00,2026.00,dividend_payer
+WMT,Walmart Inc,904913180715.00,2026-08-03,NA,3.96,0.99,Quarterly,0.67,2.00,2026.00,dividend_payer
+CSCO,Cisco Systems Inc,443155206559.00,2026-07-31,115.99,1.68,0.42,Quarterly,0.85,2.00,2026.00,dividend_payer
+CSCO,Cisco Systems Inc,443155206559.00,2026-08-03,NA,1.68,0.42,Quarterly,0.85,2.00,2026.00,dividend_payer
+AMAT,Applied Materials Inc,426249029387.00,2026-07-31,507.67,2.12,0.53,Quarterly,3.51,2.00,2026.00,dividend_payer
+AMAT,Applied Materials Inc,426249029387.00,2026-08-03,NA,2.12,0.53,Quarterly,3.51,2.00,2026.00,dividend_payer
+COST,Costco Wholesale,417728207246.00,2026-07-31,951.89,5.88,1.47,Quarterly,4.93,2.00,2026.00,dividend_payer
+COST,Costco Wholesale,417728207246.00,2026-08-03,NA,5.88,1.47,Quarterly,4.93,2.00,2026.00,dividend_payer
+LRCX,Lam Research,390603346140.00,2026-07-31,293.02,1.04,0.26,Quarterly,1.45,1.00,2026.00,dividend_payer
+LRCX,Lam Research,390603346140.00,2026-08-03,NA,1.04,0.26,Quarterly,1.45,1.00,2026.00,dividend_payer
+KLAC,Kla,276146579394.00,2026-07-31,182.82,7.60,1.90,Quarterly,9.12,1.00,2026.00,dividend_payer
+KLAC,Kla,276146579394.00,2026-08-03,NA,7.60,1.90,Quarterly,9.12,1.00,2026.00,dividend_payer
+TXN,Texas Instruments Incorporated,263244339797.00,2026-07-31,275.74,5.68,1.42,Quarterly,1.68,1.00,2026.00,dividend_payer
+TXN,Texas Instruments Incorporated,263244339797.00,2026-08-03,NA,5.68,1.42,Quarterly,1.68,1.00,2026.00,dividend_payer
+LIN,Linde Plc,238288029436.00,2026-07-31,478.38,6.40,1.60,Quarterly,3.98,1.00,2026.00,dividend_payer
+LIN,Linde Plc,238288029436.00,2026-08-03,NA,6.40,1.60,Quarterly,3.98,1.00,2026.00,dividend_payer
+TMUS,T-Mobile Us Inc,209103595419.00,2026-07-31,172.71,4.08,1.02,Quarterly,2.27,1.00,2026.00,dividend_payer
+TMUS,T-Mobile Us Inc,209103595419.00,2026-08-03,NA,4.08,1.02,Quarterly,2.27,1.00,2026.00,dividend_payer
+AMGN,Amgen Inc,197311947892.00,2026-07-31,385.16,10.08,2.52,Quarterly,3.34,1.00,2026.00,dividend_payer
+AMGN,Amgen Inc,197311947892.00,2026-08-03,NA,10.08,2.52,Quarterly,3.34,1.00,2026.00,dividend_payer
+PEP,Pepsico Inc,185775389959.00,2026-07-31,139.56,5.92,1.48,Quarterly,2.18,2.00,2026.00,dividend_payer
+PEP,Pepsico Inc,185775389959.00,2026-08-03,NA,5.92,1.48,Quarterly,2.18,2.00,2026.00,dividend_payer
+ADI,Analog Devices Inc,184800822976.00,2026-07-31,367.41,4.40,1.10,Quarterly,2.40,2.00,2026.00,dividend_payer
+ADI,Analog Devices Inc,184800822976.00,2026-08-03,NA,4.40,1.10,Quarterly,2.40,2.00,2026.00,dividend_payer
+STX,Seagate Technology Holdings Plc  (Ireland),183070639373.00,2026-07-31,856.13,2.96,0.74,Quarterly,3.27,2.00,2026.00,dividend_payer
+STX,Seagate Technology Holdings Plc  (Ireland),183070639373.00,2026-08-03,NA,2.96,0.74,Quarterly,3.27,2.00,2026.00,dividend_payer
+QCOM,Qualcomm Incorporated,181024500000.00,2026-07-31,147.61,3.56,0.89,Quarterly,6.88,1.00,2026.00,dividend_payer
+QCOM,Qualcomm Incorporated,181024500000.00,2026-08-03,NA,3.56,0.89,Quarterly,6.88,1.00,2026.00,dividend_payer
+WDC,Western Digital,173199324006.00,2026-07-31,544.84,0.60,0.15,Quarterly,8.20,2.00,2026.00,dividend_payer
+WDC,Western Digital,173199324006.00,2026-08-03,NA,0.60,0.15,Quarterly,8.20,2.00,2026.00,dividend_payer
+MRVL,Marvell Technology Inc,172876291900.00,2026-07-31,187.56,0.24,0.06,Quarterly,0.04,2.00,2026.00,dividend_payer
+MRVL,Marvell Technology Inc,172876291900.00,2026-08-03,NA,0.24,0.06,Quarterly,0.04,2.00,2026.00,dividend_payer
+GILD,Gilead Sciences Inc,165432977861.00,2026-07-31,130.21,3.28,0.82,Quarterly,1.61,1.00,2026.00,dividend_payer
+GILD,Gilead Sciences Inc,165432977861.00,2026-08-03,NA,3.28,0.82,Quarterly,1.61,1.00,2026.00,dividend_payer
+BKNG,Booking Holdings Inc,138168573923.00,2026-07-31,192.90,0.42,0.42,Unknown/Irregular,1.36,2.00,2026.00,dividend_payer
+BKNG,Booking Holdings Inc,138168573923.00,2026-08-03,NA,0.42,0.42,Unknown/Irregular,1.36,2.00,2026.00,dividend_payer
+SBUX,Starbucks,120409305000.00,2026-07-31,105.25,2.48,0.62,Quarterly,0.45,1.00,2026.00,dividend_payer
+SBUX,Starbucks,120409305000.00,2026-08-03,NA,2.48,0.62,Quarterly,0.45,1.00,2026.00,dividend_payer
+ADP,Automatic Data Processing Inc,101554961488.00,2026-07-31,266.46,6.80,1.70,Quarterly,3.38,1.00,2026.00,dividend_payer
+ADP,Automatic Data Processing Inc,101554961488.00,2026-08-03,NA,6.80,1.70,Quarterly,3.38,1.00,2026.00,dividend_payer
+EQIX,Equinix Inc,100473452650.00,2026-07-31,1019.28,20.64,5.16,Quarterly,4.20,2.00,2026.00,dividend_payer
+EQIX,Equinix Inc,100473452650.00,2026-08-03,NA,20.64,5.16,Quarterly,4.20,2.00,2026.00,dividend_payer
+CSX,Csx,93743291099.00,2026-07-31,50.40,0.56,0.14,Quarterly,0.43,1.00,2026.00,dividend_payer
+CSX,Csx,93743291099.00,2026-08-03,NA,0.56,0.14,Quarterly,0.43,1.00,2026.00,dividend_payer
+CEG,Constellation Energy,91390115691.00,2026-07-31,262.75,1.71,0.43,Quarterly,4.49,1.00,2026.00,dividend_payer
+CEG,Constellation Energy,91390115691.00,2026-08-03,NA,1.71,0.43,Quarterly,4.49,1.00,2026.00,dividend_payer
+CMCSA,Comcast,84431532229.00,2026-07-31,23.96,1.32,0.33,Quarterly,0.60,1.00,2026.00,dividend_payer
+CMCSA,Comcast,84431532229.00,2026-08-03,NA,1.32,0.33,Quarterly,0.60,1.00,2026.00,dividend_payer
+CTAS,Cintas,80203436428.00,2026-07-31,204.63,1.80,0.45,Quarterly,1.24,1.00,2026.00,dividend_payer
+CTAS,Cintas,80203436428.00,2026-08-03,NA,1.80,0.45,Quarterly,1.24,1.00,2026.00,dividend_payer
+INTU,Intuit Inc,77519018115.00,2026-07-31,316.07,1.20,1.20,Unknown/Irregular,11.09,2.00,2026.00,dividend_payer
+INTU,Intuit Inc,77519018115.00,2026-08-03,NA,1.20,1.20,Unknown/Irregular,11.09,2.00,2026.00,dividend_payer
+MDLZ,Mondelez International Inc,77083168448.00,2026-07-31,62.31,2.00,0.50,Quarterly,0.44,1.00,2026.00,dividend_payer
+MDLZ,Mondelez International Inc,77083168448.00,2026-08-03,NA,2.00,0.50,Quarterly,0.44,1.00,2026.00,dividend_payer
+ROST,Ross Stores Inc,75590456654.00,2026-07-31,251.07,1.78,0.45,Quarterly,2.02,2.00,2026.00,dividend_payer
+ROST,Ross Stores Inc,75590456654.00,2026-08-03,NA,1.78,0.45,Quarterly,2.02,2.00,2026.00,dividend_payer
+AEP,American Electric Power Co Inc,72099357790.00,2026-07-31,127.85,3.80,0.95,Quarterly,1.60,1.00,2026.00,dividend_payer
+AEP,American Electric Power Co Inc,72099357790.00,2026-08-03,NA,3.80,0.95,Quarterly,1.60,1.00,2026.00,dividend_payer
+REGN,Regeneron Pharmaceuticals Inc,70590217026.00,2026-07-31,762.63,0.94,0.94,Unknown/Irregular,6.75,2.00,2026.00,dividend_payer
+REGN,Regeneron Pharmaceuticals Inc,70590217026.00,2026-08-03,NA,0.94,0.94,Unknown/Irregular,6.75,2.00,2026.00,dividend_payer
+NXPI,Nxp Semiconductors N,68266917406.00,2026-07-31,229.16,4.06,1.01,Quarterly,4.43,1.00,2026.00,dividend_payer
+NXPI,Nxp Semiconductors N,68266917406.00,2026-08-03,NA,4.06,1.01,Quarterly,4.43,1.00,2026.00,dividend_payer
+MPWR,Monolithic Power Systems Inc,66498683250.00,2026-07-31,1426.03,8.00,2.00,Quarterly,3.92,1.00,2026.00,dividend_payer
+MPWR,Monolithic Power Systems Inc,66498683250.00,2026-08-03,NA,8.00,2.00,Quarterly,3.92,1.00,2026.00,dividend_payer
+PCAR,Paccar Inc,65969978805.00,2026-07-31,132.68,1.32,0.33,Quarterly,NA,1.00,2026.00,dividend_payer
+PCAR,Paccar Inc,65969978805.00,2026-08-03,NA,1.32,0.33,Quarterly,NA,1.00,2026.00,dividend_payer
+FANG,Diamondback Energy Inc,55399027578.00,2026-07-31,202.95,17.60,4.40,Quarterly,0.08,2.00,2026.00,dividend_payer
+FANG,Diamondback Energy Inc,55399027578.00,2026-08-03,NA,17.60,4.40,Quarterly,0.08,2.00,2026.00,dividend_payer
+BKR,Baker Hughes Co Class A,55307829858.00,2026-07-31,60.49,0.92,0.23,Quarterly,0.93,1.00,2026.00,dividend_payer
+BKR,Baker Hughes Co Class A,55307829858.00,2026-08-03,NA,0.92,0.23,Quarterly,0.93,1.00,2026.00,dividend_payer
+EA,Electronic Arts Inc,52419597730.00,2026-07-31,209.86,0.76,0.19,Quarterly,-0.08,4.00,2025.00,dividend_payer
+EA,Electronic Arts Inc,52419597730.00,2026-08-03,NA,0.76,0.19,Quarterly,-0.08,4.00,2025.00,dividend_payer
+NDAQ,Nasdaq Inc,51882712809.00,2026-07-31,94.19,0.31,0.31,Unknown/Irregular,0.91,2.00,2026.00,dividend_payer
+NDAQ,Nasdaq Inc,51882712809.00,2026-08-03,NA,0.31,0.31,Unknown/Irregular,0.91,2.00,2026.00,dividend_payer
+FAST,Fastenal Co,51461135158.00,2026-07-31,47.71,1.04,0.26,Quarterly,0.63,3.00,2026.00,dividend_payer
+FAST,Fastenal Co,51461135158.00,2026-08-03,NA,1.04,0.26,Quarterly,0.63,3.00,2026.00,dividend_payer
+EBAY,Ebay Inc,50370815577.00,2026-07-31,114.01,0.31,0.31,Unknown/Irregular,1.12,2.00,2026.00,dividend_payer
+EBAY,Ebay Inc,50370815577.00,2026-08-03,NA,0.31,0.31,Unknown/Irregular,1.12,2.00,2026.00,dividend_payer
+XEL,Xcel Energy Inc,49670007541.00,2026-07-31,78.20,2.36,0.59,Quarterly,0.89,1.00,2026.00,dividend_payer
+XEL,Xcel Energy Inc,49670007541.00,2026-08-03,NA,2.36,0.59,Quarterly,0.89,1.00,2026.00,dividend_payer
+PYPL,Paypal Holdings Inc,49181791762.00,2026-07-31,57.21,0.56,0.14,Quarterly,1.21,1.00,2026.00,dividend_payer
+PYPL,Paypal Holdings Inc,49181791762.00,2026-08-03,NA,0.56,0.14,Quarterly,1.21,1.00,2026.00,dividend_payer
+ODFL,Old Dominion Freight Line Inc,48217446414.00,2026-07-31,212.14,1.16,0.29,Quarterly,1.14,1.00,2026.00,dividend_payer
+ODFL,Old Dominion Freight Line Inc,48217446414.00,2026-08-03,NA,1.16,0.29,Quarterly,1.14,1.00,2026.00,dividend_payer
+EXC,Exelon,47395001137.00,2026-07-31,45.82,1.68,0.42,Quarterly,0.90,1.00,2026.00,dividend_payer
+EXC,Exelon,47395001137.00,2026-08-03,NA,1.68,0.42,Quarterly,0.90,1.00,2026.00,dividend_payer
+MCHP,Microchip Technology Incorporated,44605965562.00,2026-07-31,74.29,1.82,0.46,Quarterly,0.06,1.00,2026.00,dividend_payer
+MCHP,Microchip Technology Incorporated,44605965562.00,2026-08-03,NA,1.82,0.46,Quarterly,0.06,1.00,2026.00,dividend_payer
+KDP,Keurig Dr Pepper Inc,41912034504.00,2026-07-31,31.12,0.92,0.23,Quarterly,0.20,1.00,2026.00,dividend_payer
+KDP,Keurig Dr Pepper Inc,41912034504.00,2026-08-03,NA,0.92,0.23,Quarterly,0.20,1.00,2026.00,dividend_payer
+PAYX,Paychex Inc,40554944820.00,2026-07-31,116.84,4.32,1.08,Quarterly,1.56,1.00,2026.00,dividend_payer
+PAYX,Paychex Inc,40554944820.00,2026-08-03,NA,4.32,1.08,Quarterly,1.56,1.00,2026.00,dividend_payer
+HBAN,Huntington Bancshares Incorporated,36640385360.00,2026-07-31,17.04,0.62,0.15,Quarterly,0.25,1.00,2026.00,dividend_payer
+HBAN,Huntington Bancshares Incorporated,36640385360.00,2026-08-03,NA,0.62,0.15,Quarterly,0.25,1.00,2026.00,dividend_payer
+ROP,Roper Technologies Inc,36245478658.00,2026-07-31,391.97,3.64,0.91,Quarterly,4.87,1.00,2026.00,dividend_payer
+ROP,Roper Technologies Inc,36245478658.00,2026-08-03,NA,3.64,0.91,Quarterly,4.87,1.00,2026.00,dividend_payer
+KMB,Kimberly-Clark,35979015295.00,2026-07-31,109.31,5.12,1.28,Quarterly,2.00,1.00,2026.00,dividend_payer
+KMB,Kimberly-Clark,35979015295.00,2026-08-03,NA,5.12,1.28,Quarterly,2.00,1.00,2026.00,dividend_payer
+NTRS,Northern Trust,33952470898.00,2026-07-31,182.19,3.20,0.80,Quarterly,2.71,1.00,2026.00,dividend_payer
+NTRS,Northern Trust,33952470898.00,2026-08-03,NA,3.20,0.80,Quarterly,2.71,1.00,2026.00,dividend_payer
+STLD,Steel Dynamics Inc,33565524778.00,2026-07-31,251.26,2.12,0.53,Quarterly,2.78,1.00,2026.00,dividend_payer
+STLD,Steel Dynamics Inc,33565524778.00,2026-08-03,NA,2.12,0.53,Quarterly,2.78,1.00,2026.00,dividend_payer
+NTAP,Netapp Inc,31949881856.00,2026-07-31,178.50,2.08,0.52,Quarterly,1.67,1.00,2026.00,dividend_payer
+NTAP,Netapp Inc,31949881856.00,2026-08-03,NA,2.08,0.52,Quarterly,1.67,1.00,2026.00,dividend_payer
+EXPE,Expedia Group Inc,31924672261.00,2026-07-31,294.74,1.92,0.48,Quarterly,-0.05,2.00,2026.00,dividend_payer
+EXPE,Expedia Group Inc,31924672261.00,2026-08-03,NA,1.92,0.48,Quarterly,-0.05,2.00,2026.00,dividend_payer
+KHC,The Kraft Heinz Co,30658280830.00,2026-07-31,25.85,1.60,0.40,Quarterly,0.67,1.00,2026.00,dividend_payer
+KHC,The Kraft Heinz Co,30658280830.00,2026-08-03,NA,1.60,0.40,Quarterly,0.67,1.00,2026.00,dividend_payer
+AGNC,Agnc Investment,29341072192.00,2026-07-31,10.66,1.44,0.36,Quarterly,-0.17,1.00,2026.00,dividend_payer
+AGNC,Agnc Investment,29341072192.00,2026-08-03,NA,1.44,0.36,Quarterly,-0.17,1.00,2026.00,dividend_payer
+GEHC,Ge Healthcare Technologies Inc,28569478620.00,2026-07-31,68.02,0.14,0.04,Quarterly,0.85,1.00,2026.00,dividend_payer
+GEHC,Ge Healthcare Technologies Inc,28569478620.00,2026-08-03,NA,0.14,0.04,Quarterly,0.85,1.00,2026.00,dividend_payer
+CINF,Cincinnati Financial,28001394037.00,2026-07-31,177.68,3.76,0.94,Quarterly,1.75,1.00,2026.00,dividend_payer
+CINF,Cincinnati Financial,28001394037.00,2026-08-03,NA,3.76,0.94,Quarterly,1.75,1.00,2026.00,dividend_payer
+JBHT,J,27509434995.00,2026-07-31,271.75,1.80,0.45,Quarterly,1.49,2.00,2026.00,dividend_payer
+JBHT,J,27509434995.00,2026-08-03,NA,1.80,0.45,Quarterly,1.49,2.00,2026.00,dividend_payer
+WTW,Willis Towers Watson Public Limited Co,27480583097.00,2026-07-31,335.92,3.84,0.96,Quarterly,3.10,1.00,2026.00,dividend_payer
+WTW,Willis Towers Watson Public Limited Co,27480583097.00,2026-08-03,NA,3.84,0.96,Quarterly,3.10,1.00,2026.00,dividend_payer
+VRSK,Verisk Analytics Inc,26010455677.00,2026-07-31,194.85,0.50,0.50,Unknown/Irregular,1.73,2.00,2029.00,dividend_payer
+VRSK,Verisk Analytics Inc,26010455677.00,2026-08-03,NA,0.50,0.50,Unknown/Irregular,1.73,2.00,2029.00,dividend_payer
+LPLA,Lpl Financial Holdings Inc,25969635138.00,2026-07-31,353.70,1.20,0.30,Quarterly,4.43,1.00,2026.00,dividend_payer
+LPLA,Lpl Financial Holdings Inc,25969635138.00,2026-08-03,NA,1.20,0.30,Quarterly,4.43,1.00,2026.00,dividend_payer
+VRSN,Verisign Inc,25157860000.00,2026-07-31,290.02,0.81,0.81,Unknown/Irregular,NA,2.00,2026.00,dividend_payer
+VRSN,Verisign Inc,25157860000.00,2026-08-03,NA,0.81,0.81,Unknown/Irregular,NA,2.00,2026.00,dividend_payer
+CHRW,C,24430956050.00,2026-07-31,147.73,2.52,0.63,Quarterly,1.22,1.00,2026.00,dividend_payer
+CHRW,C,24430956050.00,2026-08-03,NA,2.52,0.63,Quarterly,1.22,1.00,2026.00,dividend_payer
+FOX,Fox,24412824902.00,2026-07-31,51.94,1.12,0.28,Quarterly,0.38,1.00,2026.00,dividend_payer
+FOX,Fox,24412824902.00,2026-08-03,NA,1.12,0.28,Quarterly,0.38,1.00,2026.00,dividend_payer
+PFG,Principal Financial Group Inc,24396438649.00,2026-07-31,113.70,3.20,0.80,Quarterly,1.93,1.00,2026.00,dividend_payer
+PFG,Principal Financial Group Inc,24396438649.00,2026-08-03,NA,3.20,0.80,Quarterly,1.93,1.00,2026.00,dividend_payer
+FCNCA,First Citizens Bancshares Inc,24151772736.00,2026-07-31,2186.65,8.40,2.10,Quarterly,42.63,1.00,2026.00,dividend_payer
+FCNCA,First Citizens Bancshares Inc,24151772736.00,2026-08-03,NA,8.40,2.10,Quarterly,42.63,1.00,2026.00,dividend_payer
+TW,Tradeweb Markets Inc,23563657807.00,2026-07-31,100.50,0.56,0.14,Quarterly,0.96,2.00,2026.00,dividend_payer
+TW,Tradeweb Markets Inc,23563657807.00,2026-08-03,NA,0.56,0.14,Quarterly,0.96,2.00,2026.00,dividend_payer
+MKSI,Mks Inc,22279093230.00,2026-07-31,297.45,1.00,0.25,Quarterly,1.18,1.00,2026.00,dividend_payer
+MKSI,Mks Inc,22279093230.00,2026-08-03,NA,1.00,0.25,Quarterly,1.18,1.00,2026.00,dividend_payer
+FTAI,Ftai Aviation Ltd,20994631050.00,2026-07-31,206.00,1.80,0.45,Quarterly,1.29,2.00,2026.00,dividend_payer
+FTAI,Ftai Aviation Ltd,20994631050.00,2026-08-03,NA,1.80,0.45,Quarterly,1.29,2.00,2026.00,dividend_payer
+ENTG,Entegris Inc,20936725000.00,2026-07-31,119.05,0.40,0.10,Quarterly,0.60,2.00,2026.00,dividend_payer
+ENTG,Entegris Inc,20936725000.00,2026-08-03,NA,0.40,0.10,Quarterly,0.60,2.00,2026.00,dividend_payer
+EXE,Expand Energy,20810517575.00,2026-07-31,94.03,2.30,0.57,Quarterly,4.81,2.00,2026.00,dividend_payer
+EXE,Expand Energy,20810517575.00,2026-08-03,NA,2.30,0.57,Quarterly,4.81,2.00,2026.00,dividend_payer
+CTSH,Cognizant Technology Solutions,20577781691.00,2026-07-31,55.35,1.32,0.33,Quarterly,1.39,2.00,2026.00,dividend_payer
+CTSH,Cognizant Technology Solutions,20577781691.00,2026-08-03,NA,1.32,0.33,Quarterly,1.39,2.00,2026.00,dividend_payer
+EVRG,Evergy Inc,19874833016.00,2026-07-31,83.01,2.78,0.69,Quarterly,0.64,2.00,2026.00,dividend_payer
+EVRG,Evergy Inc,19874833016.00,2026-08-03,NA,2.78,0.69,Quarterly,0.64,2.00,2026.00,dividend_payer
+LNT,Alliant Energy,19360446694.00,2026-07-31,70.78,2.14,0.54,Quarterly,0.87,1.00,2026.00,dividend_payer
+LNT,Alliant Energy,19360446694.00,2026-08-03,NA,2.14,0.54,Quarterly,0.87,1.00,2026.00,dividend_payer
+EWBC,East West Bancorp Inc,18328729893.00,2026-07-31,130.20,3.20,0.80,Quarterly,2.57,1.00,2026.00,dividend_payer
+EWBC,East West Bancorp Inc,18328729893.00,2026-08-03,NA,3.20,0.80,Quarterly,2.57,1.00,2026.00,dividend_payer
+NWS,News,17720851621.00,2026-07-31,31.27,0.40,0.10,Quarterly,0.16,1.00,2026.00,dividend_payer
+NWS,News,17720851621.00,2026-08-03,NA,0.40,0.10,Quarterly,0.16,1.00,2026.00,dividend_payer
+SSNC,Ss&C Technologies Holdings Inc,16611527840.00,2026-07-31,77.05,1.08,0.27,Quarterly,0.91,1.00,2026.00,dividend_payer
+SSNC,Ss&C Technologies Holdings Inc,16611527840.00,2026-08-03,NA,1.08,0.27,Quarterly,0.91,1.00,2026.00,dividend_payer
+HST,Host Hotels & Resorts Inc,16457649122.00,2026-07-31,25.13,3.68,0.92,Quarterly,0.72,2.00,2026.00,dividend_payer
+HST,Host Hotels & Resorts Inc,16457649122.00,2026-08-03,NA,3.68,0.92,Quarterly,0.72,2.00,2026.00,dividend_payer
+LAMR,Lamar Advertising Co Class A,16364889538.00,2026-07-31,159.96,6.40,1.60,Quarterly,1.00,1.00,2026.00,dividend_payer
+LAMR,Lamar Advertising Co Class A,16364889538.00,2026-08-03,NA,6.40,1.60,Quarterly,1.00,1.00,2026.00,dividend_payer
+TPG,Tpg Inc,16294843386.00,2026-07-31,43.66,2.44,0.61,Quarterly,-0.22,1.00,2026.00,dividend_payer
+TPG,Tpg Inc,16294843386.00,2026-08-03,NA,2.44,0.61,Quarterly,-0.22,1.00,2026.00,dividend_payer
+CG,The Carlyle Group Inc,16217747872.00,2026-07-31,46.02,0.35,0.35,Unknown/Irregular,-0.37,2.00,2026.00,dividend_payer
+CG,The Carlyle Group Inc,16217747872.00,2026-08-03,NA,0.35,0.35,Unknown/Irregular,-0.37,2.00,2026.00,dividend_payer
+NDSN,Nordson,15970435435.00,2026-07-31,297.78,3.28,0.82,Quarterly,2.09,2.00,2026.00,dividend_payer
+NDSN,Nordson,15970435435.00,2026-08-03,NA,3.28,0.82,Quarterly,2.09,2.00,2026.00,dividend_payer
+VNOM,Viper Energy Inc,15943100123.00,2026-07-31,44.61,2.72,0.68,Quarterly,0.53,2.00,2026.00,dividend_payer
+VNOM,Viper Energy Inc,15943100123.00,2026-08-03,NA,2.72,0.68,Quarterly,0.53,2.00,2026.00,dividend_payer
+GEN,Gen Digital Inc,15913290253.00,2026-07-31,27.45,0.50,0.12,Quarterly,0.31,1.00,2026.00,dividend_payer
+GEN,Gen Digital Inc,15913290253.00,2026-08-03,NA,0.50,0.12,Quarterly,0.31,1.00,2026.00,dividend_payer
+TSCO,Tractor Supply Co,15903934605.00,2026-07-31,30.77,0.96,0.24,Quarterly,0.31,1.00,2026.00,dividend_payer
+TSCO,Tractor Supply Co,15903934605.00,2026-08-03,NA,0.96,0.24,Quarterly,0.31,1.00,2026.00,dividend_payer
+RGLD,Royal Gold Inc,15894665889.00,2026-07-31,198.35,1.90,0.47,Quarterly,3.30,1.00,2026.00,dividend_payer
+RGLD,Royal Gold Inc,15894665889.00,2026-08-03,NA,1.90,0.47,Quarterly,3.30,1.00,2026.00,dividend_payer
+AMKR,Amkor Technology Inc,15670500588.00,2026-07-31,49.87,0.33,0.08,Quarterly,0.33,1.00,2026.00,dividend_payer
+AMKR,Amkor Technology Inc,15670500588.00,2026-08-03,NA,0.33,0.08,Quarterly,0.33,1.00,2026.00,dividend_payer
+REG,Regency Centers,15129287758.00,2026-07-31,80.29,3.02,0.76,Quarterly,NA,1.00,2026.00,dividend_payer
+REG,Regency Centers,15129287758.00,2026-08-03,NA,3.02,0.76,Quarterly,NA,1.00,2026.00,dividend_payer
+WMG,Warner Music Group,14777367908.00,2026-07-31,25.96,0.76,0.19,Quarterly,0.34,2.00,2026.00,dividend_payer
+WMG,Warner Music Group,14777367908.00,2026-08-03,NA,0.76,0.19,Quarterly,0.34,2.00,2026.00,dividend_payer
+LOGI,Logitech International S,14600687727.00,2026-07-31,102.48,1.58,1.58,Unknown/Irregular,1.69,4.00,2025.00,dividend_payer
+LOGI,Logitech International S,14600687727.00,2026-08-03,NA,1.58,1.58,Unknown/Irregular,1.69,4.00,2025.00,dividend_payer
+VLY,Valley National Bancorp,14278472033.00,2026-07-31,14.29,0.44,0.11,Quarterly,0.28,1.00,2026.00,dividend_payer
+VLY,Valley National Bancorp,14278472033.00,2026-08-03,NA,0.44,0.11,Quarterly,0.28,1.00,2026.00,dividend_payer
+SLM,Slm,14076581147.00,2026-07-31,26.00,0.52,0.13,Quarterly,1.54,1.00,2026.00,dividend_payer
+SLM,Slm,14076581147.00,2026-08-03,NA,0.52,0.13,Quarterly,1.54,1.00,2026.00,dividend_payer
+LECO,Lincoln Electric Holdings Inc,13725814668.00,2026-07-31,261.31,3.16,0.79,Quarterly,2.47,1.00,2026.00,dividend_payer
+LECO,Lincoln Electric Holdings Inc,13725814668.00,2026-08-03,NA,3.16,0.79,Quarterly,2.47,1.00,2026.00,dividend_payer
+ARCC,Ares Capital,13656794512.00,2026-07-31,18.76,1.92,0.48,Quarterly,0.13,1.00,2026.00,dividend_payer
+ARCC,Ares Capital,13656794512.00,2026-08-03,NA,1.92,0.48,Quarterly,0.13,1.00,2026.00,dividend_payer
+TXRH,Texas Roadhouse Inc,12938874713.00,2026-07-31,205.44,3.00,0.75,Quarterly,1.87,1.00,2026.00,dividend_payer
+TXRH,Texas Roadhouse Inc,12938874713.00,2026-08-03,NA,3.00,0.75,Quarterly,1.87,1.00,2026.00,dividend_payer
+GLPI,Gaming And Leisure Properties Inc,12776610836.00,2026-07-31,44.79,3.12,0.78,Quarterly,0.82,1.00,2026.00,dividend_payer
+GLPI,Gaming And Leisure Properties Inc,12776610836.00,2026-08-03,NA,3.12,0.78,Quarterly,0.82,1.00,2026.00,dividend_payer
+APA,Apa,12318437411.00,2026-07-31,37.32,1.00,0.25,Quarterly,1.26,1.00,2026.00,dividend_payer
+APA,Apa,12318437411.00,2026-08-03,NA,1.00,0.25,Quarterly,1.26,1.00,2026.00,dividend_payer
+COKE,Coca-Cola Consolidated Inc,12165290371.00,2026-07-31,187.90,1.00,0.25,Quarterly,1.67,2.00,2026.00,dividend_payer
+COKE,Coca-Cola Consolidated Inc,12165290371.00,2026-08-03,NA,1.00,0.25,Quarterly,1.67,2.00,2026.00,dividend_payer
+CSGP,Costar Group Inc,11846317621.00,2026-07-31,28.76,0.35,0.09,Quarterly,0.01,3.00,2025.00,dividend_payer
+CSGP,Costar Group Inc,11846317621.00,2026-08-03,NA,0.35,0.09,Quarterly,0.01,3.00,2025.00,dividend_payer
+DRS,Leonardo Drs Inc,11828230938.00,2026-07-31,46.05,0.36,0.09,Quarterly,0.01,1.00,2026.00,dividend_payer
+DRS,Leonardo Drs Inc,11828230938.00,2026-08-03,NA,0.36,0.09,Quarterly,0.01,1.00,2026.00,dividend_payer
+HAS,Hasbro Inc,11567571524.00,2026-07-31,93.94,2.80,0.70,Quarterly,1.39,1.00,2026.00,dividend_payer
+HAS,Hasbro Inc,11567571524.00,2026-08-03,NA,2.80,0.70,Quarterly,1.39,1.00,2026.00,dividend_payer
+TECH,Bio-Techne,11225979447.00,2026-07-31,72.09,0.32,0.08,Quarterly,0.32,1.00,2026.00,dividend_payer
+TECH,Bio-Techne,11225979447.00,2026-08-03,NA,0.32,0.08,Quarterly,0.32,1.00,2026.00,dividend_payer
+DPZ,Domino'S Pizza Inc,11040778818.00,2026-07-31,347.44,7.96,1.99,Quarterly,4.07,3.00,2026.00,dividend_payer
+DPZ,Domino'S Pizza Inc,11040778818.00,2026-08-03,NA,7.96,1.99,Quarterly,4.07,3.00,2026.00,dividend_payer
+BPOP,Popular Inc,11031430599.00,2026-07-31,175.21,3.00,0.75,Quarterly,3.78,1.00,2026.00,dividend_payer
+BPOP,Popular Inc,11031430599.00,2026-08-03,NA,3.00,0.75,Quarterly,3.78,1.00,2026.00,dividend_payer
+WTFC,Wintrust Financial,10957562440.00,2026-07-31,159.54,2.20,0.55,Quarterly,3.22,1.00,2026.00,dividend_payer
+WTFC,Wintrust Financial,10957562440.00,2026-08-03,NA,2.20,0.55,Quarterly,3.22,1.00,2026.00,dividend_payer
+AEIS,Advanced Energy Industries Inc,10862696559.00,2026-07-31,289.52,0.40,0.10,Quarterly,1.58,1.00,2026.00,dividend_payer
+AEIS,Advanced Energy Industries Inc,10862696559.00,2026-08-03,NA,0.40,0.10,Quarterly,1.58,1.00,2026.00,dividend_payer
+JKHY,Jack Henry & Associates Inc,10590118759.00,2026-07-31,154.04,2.44,0.61,Quarterly,1.71,1.00,2026.00,dividend_payer
+JKHY,Jack Henry & Associates Inc,10590118759.00,2026-08-03,NA,2.44,0.61,Quarterly,1.71,1.00,2026.00,dividend_payer
+CGNX,Cognex,10567635139.00,2026-07-31,65.24,0.34,0.09,Quarterly,0.31,2.00,2026.00,dividend_payer
+CGNX,Cognex,10567635139.00,2026-08-03,NA,0.34,0.09,Quarterly,0.31,2.00,2026.00,dividend_payer
+ERIE,Erie Indemnity Co Class A,10414822307.00,2026-07-31,242.04,5.85,1.46,Quarterly,2.88,1.00,2026.00,dividend_payer
+ERIE,Erie Indemnity Co Class A,10414822307.00,2026-08-03,NA,5.85,1.46,Quarterly,2.88,1.00,2026.00,dividend_payer
+SIRI,Siriusxm Holdings Inc,10315717939.00,2026-07-31,29.62,1.08,0.27,Quarterly,0.72,2.00,2026.00,dividend_payer
+SIRI,Siriusxm Holdings Inc,10315717939.00,2026-08-03,NA,1.08,0.27,Quarterly,0.72,2.00,2026.00,dividend_payer
+ONB,Old National Bancorp,10204110930.00,2026-07-31,26.64,0.58,0.14,Quarterly,0.59,1.00,2026.00,dividend_payer
+ONB,Old National Bancorp,10204110930.00,2026-08-03,NA,0.58,0.14,Quarterly,0.59,1.00,2026.00,dividend_payer
+SFD,Smithfield Foods Inc,10084822251.00,2026-07-31,26.04,1.25,0.31,Quarterly,0.62,1.00,2026.00,dividend_payer
+SFD,Smithfield Foods Inc,10084822251.00,2026-08-03,NA,1.25,0.31,Quarterly,0.62,1.00,2026.00,dividend_payer
+ENSG,The Ensign Group Inc,10057868886.00,2026-07-31,178.16,0.26,0.07,Quarterly,1.67,1.00,2026.00,dividend_payer
+ENSG,The Ensign Group Inc,10057868886.00,2026-08-03,NA,0.26,0.07,Quarterly,1.67,1.00,2026.00,dividend_payer
+LINE,Lineage Inc,9956199981.00,2026-07-31,42.37,2.12,0.53,Quarterly,-0.18,1.00,2026.00,dividend_payer
+LINE,Lineage Inc,9956199981.00,2026-08-03,NA,2.12,0.53,Quarterly,-0.18,1.00,2026.00,dividend_payer
+PSKY,Paramount Skydance,9787168392.00,2026-07-31,7.96,0.20,0.05,Quarterly,0.15,1.00,2026.00,dividend_payer
+PSKY,Paramount Skydance,9787168392.00,2026-08-03,NA,0.20,0.05,Quarterly,0.15,1.00,2026.00,dividend_payer
+MTCH,Match Group Inc,9117222169.00,2026-07-31,39.41,0.80,0.20,Quarterly,0.68,1.00,2026.00,dividend_payer
+MTCH,Match Group Inc,9117222169.00,2026-08-03,NA,0.80,0.20,Quarterly,0.68,1.00,2026.00,dividend_payer
+SWKS,Skyworks Solutions Inc,8955171037.00,2026-07-31,62.28,2.84,0.71,Quarterly,0.24,2.00,2026.00,dividend_payer
+SWKS,Skyworks Solutions Inc,8955171037.00,2026-08-03,NA,2.84,0.71,Quarterly,0.24,2.00,2026.00,dividend_payer
+AAON,Aaon Inc,8559773695.00,2026-07-31,89.06,0.40,0.10,Quarterly,0.48,1.00,2026.00,dividend_payer
+AAON,Aaon Inc,8559773695.00,2026-08-03,NA,0.40,0.10,Quarterly,0.48,1.00,2026.00,dividend_payer
+BOKF,Bok Financial,8527207160.00,2026-07-31,141.29,2.52,0.63,Quarterly,2.58,1.00,2026.00,dividend_payer
+BOKF,Bok Financial,8527207160.00,2026-08-03,NA,2.52,0.63,Quarterly,2.58,1.00,2026.00,dividend_payer
+POWL,Powell Industries Inc,8518448169.00,2026-07-31,208.68,0.36,0.09,Quarterly,1.25,2.00,2026.00,dividend_payer
+POWL,Powell Industries Inc,8518448169.00,2026-08-03,NA,0.36,0.09,Quarterly,1.25,2.00,2026.00,dividend_payer
+TTEK,Tetra Tech Inc,8072515762.00,2026-07-31,33.16,0.29,0.07,Quarterly,0.36,2.00,2026.00,dividend_payer
+TTEK,Tetra Tech Inc,8072515762.00,2026-08-03,NA,0.29,0.07,Quarterly,0.36,2.00,2026.00,dividend_payer
+CHRD,Chord Energy,7264002087.00,2026-07-31,140.38,5.20,1.30,Quarterly,1.90,2.00,2026.00,dividend_payer
+CHRD,Chord Energy,7264002087.00,2026-08-03,NA,5.20,1.30,Quarterly,1.90,2.00,2026.00,dividend_payer
+LSTR,Landstar System Inc,7205333958.00,2026-07-31,174.77,1.60,0.40,Quarterly,1.16,1.00,2026.00,dividend_payer
+LSTR,Landstar System Inc,7205333958.00,2026-08-03,NA,1.60,0.40,Quarterly,1.16,1.00,2026.00,dividend_payer
+AVT,Avnet Inc,6990912424.00,2026-07-31,88.84,1.40,0.35,Quarterly,1.14,1.00,2026.00,dividend_payer
+AVT,Avnet Inc,6990912424.00,2026-08-03,NA,1.40,0.35,Quarterly,1.14,1.00,2026.00,dividend_payer
+RRR,Red Rock Resorts Inc,6802670243.00,2026-07-31,64.44,1.04,0.26,Quarterly,0.73,2.00,2026.00,dividend_payer
+RRR,Red Rock Resorts Inc,6802670243.00,2026-08-03,NA,1.04,0.26,Quarterly,0.73,2.00,2026.00,dividend_payer
+IDCC,Interdigital Inc,6636744997.00,2026-07-31,304.83,2.80,0.70,Quarterly,2.14,1.00,2026.00,dividend_payer
+IDCC,Interdigital Inc,6636744997.00,2026-08-03,NA,2.80,0.70,Quarterly,2.14,1.00,2026.00,dividend_payer
+CPB,The Campbell'S Co,6488967848.00,2026-07-31,21.98,1.56,0.39,Quarterly,1.55,2.00,2026.00,dividend_payer
+CPB,The Campbell'S Co,6488967848.00,2026-08-03,NA,1.56,0.39,Quarterly,1.55,2.00,2026.00,dividend_payer
+MORN,Morningstar Inc,6433199805.00,2026-07-31,192.57,2.00,0.50,Quarterly,2.73,1.00,2026.00,dividend_payer
+MORN,Morningstar Inc,6433199805.00,2026-08-03,NA,2.00,0.50,Quarterly,2.73,1.00,2026.00,dividend_payer
+HWC,Hancock Whitney,6243482478.00,2026-07-31,77.00,2.00,0.50,Quarterly,0.57,1.00,2026.00,dividend_payer
+HWC,Hancock Whitney,6243482478.00,2026-08-03,NA,2.00,0.50,Quarterly,0.57,1.00,2026.00,dividend_payer
+VCTR,Victory Capital Holdings Inc,6138053365.00,2026-07-31,99.03,0.50,0.50,Unknown/Irregular,1.33,2.00,2026.00,dividend_payer
+VCTR,Victory Capital Holdings Inc,6138053365.00,2026-08-03,NA,0.50,0.50,Unknown/Irregular,1.33,2.00,2026.00,dividend_payer
+RUSHA,Rush Enterprises Inc,5944601700.00,2026-07-31,79.79,0.76,0.19,Quarterly,0.77,1.00,2026.00,dividend_payer
+RUSHA,Rush Enterprises Inc,5944601700.00,2026-08-03,NA,0.76,0.19,Quarterly,0.77,1.00,2026.00,dividend_payer
+GTX,Garrett Motion Inc,5933875545.00,2026-07-31,31.15,0.32,0.08,Quarterly,0.49,2.00,2026.00,dividend_payer
+GTX,Garrett Motion Inc,5933875545.00,2026-08-03,NA,0.32,0.08,Quarterly,0.49,2.00,2026.00,dividend_payer
+SIGI,Selective Insurance Group Inc,5810336916.00,2026-07-31,94.79,1.72,0.43,Quarterly,1.58,1.00,2026.00,dividend_payer
+SIGI,Selective Insurance Group Inc,5810336916.00,2026-08-03,NA,1.72,0.43,Quarterly,1.58,1.00,2026.00,dividend_payer
+OTEX,Open Text,5757598802.00,2026-07-31,25.34,1.10,0.28,Quarterly,0.70,2.00,2026.00,dividend_payer
+OTEX,Open Text,5757598802.00,2026-08-03,NA,1.10,0.28,Quarterly,0.70,2.00,2026.00,dividend_payer
+WFRD,Weatherford International Plc,5704398081.00,2026-07-31,87.79,1.10,0.28,Quarterly,1.49,2.00,2026.00,dividend_payer
+WFRD,Weatherford International Plc,5704398081.00,2026-08-03,NA,1.10,0.28,Quarterly,1.49,2.00,2026.00,dividend_payer
+PSMT,Pricesmart Inc,5670004075.00,2026-07-31,193.91,5.60,1.40,Quarterly,1.28,1.00,2026.00,dividend_payer
+PSMT,Pricesmart Inc,5670004075.00,2026-08-03,NA,5.60,1.40,Quarterly,1.28,1.00,2026.00,dividend_payer
+NXST,Nexstar Media Group Inc,5599166538.00,2026-07-31,190.53,7.44,1.86,Quarterly,5.09,2.00,2026.00,dividend_payer
+NXST,Nexstar Media Group Inc,5599166538.00,2026-08-03,NA,7.44,1.86,Quarterly,5.09,2.00,2026.00,dividend_payer
+VSEC,Vse,5581689819.00,2026-07-31,194.39,0.40,0.10,Quarterly,1.04,1.00,2026.00,dividend_payer
+VSEC,Vse,5581689819.00,2026-08-03,NA,0.40,0.10,Quarterly,1.04,1.00,2026.00,dividend_payer
+PECO,Phillips Edison & Co Inc,5549040000.00,2026-07-31,42.49,1.30,0.32,Quarterly,0.24,1.00,2026.00,dividend_payer
+PECO,Phillips Edison & Co Inc,5549040000.00,2026-08-03,NA,1.30,0.32,Quarterly,0.24,1.00,2026.00,dividend_payer
+REYN,Reynolds Consumer Products Inc,5513674582.00,2026-07-31,24.94,0.92,0.23,Quarterly,0.28,2.00,2026.00,dividend_payer
+REYN,Reynolds Consumer Products Inc,5513674582.00,2026-08-03,NA,0.92,0.23,Quarterly,0.28,2.00,2026.00,dividend_payer
+BGC,Bgc Group Inc,5377410750.00,2026-07-31,11.52,0.08,0.02,Quarterly,0.17,2.00,2026.00,dividend_payer
+BGC,Bgc Group Inc,5377410750.00,2026-08-03,NA,0.08,0.02,Quarterly,0.17,2.00,2026.00,dividend_payer
+EBC,Eastern Bankshares Inc,5272374088.00,2026-07-31,22.96,0.52,0.13,Quarterly,0.29,1.00,2026.00,dividend_payer
+EBC,Eastern Bankshares Inc,5272374088.00,2026-08-03,NA,0.52,0.13,Quarterly,0.29,1.00,2026.00,dividend_payer
+KLIC,Kulicke And Soffa Industries Inc,5240090974.00,2026-07-31,89.20,0.82,0.20,Quarterly,0.66,2.00,2026.00,dividend_payer
+KLIC,Kulicke And Soffa Industries Inc,5240090974.00,2026-08-03,NA,0.82,0.20,Quarterly,0.66,2.00,2026.00,dividend_payer
+PEGA,Pegasystems Inc,5195638026.00,2026-07-31,30.55,0.12,0.03,Quarterly,0.08,2.00,2026.00,dividend_payer
+PEGA,Pegasystems Inc,5195638026.00,2026-08-03,NA,0.12,0.03,Quarterly,0.08,2.00,2026.00,dividend_payer
+GNTX,Gentex,5165992899.00,2026-07-31,23.36,0.48,0.12,Quarterly,0.46,1.00,2026.00,dividend_payer
+GNTX,Gentex,5165992899.00,2026-08-03,NA,0.48,0.12,Quarterly,0.46,1.00,2026.00,dividend_payer
+STEP,Stepstone Group Inc,5150905556.00,2026-07-31,43.86,1.12,0.28,Quarterly,-1.55,1.00,2026.00,dividend_payer
+STEP,Stepstone Group Inc,5150905556.00,2026-08-03,NA,1.12,0.28,Quarterly,-1.55,1.00,2026.00,dividend_payer
+VSNT,Versant Media Group Inc,5099588461.00,2026-07-31,35.99,1.50,0.38,Quarterly,1.99,2.00,2026.00,dividend_payer
+VSNT,Versant Media Group Inc,5099588461.00,2026-08-03,NA,1.50,0.38,Quarterly,1.99,2.00,2026.00,dividend_payer
+SBRA,Sabra Health Care Reit Inc,5061455207.00,2026-07-31,21.17,1.20,0.30,Quarterly,0.16,2.00,2026.00,dividend_payer
+SBRA,Sabra Health Care Reit Inc,5061455207.00,2026-08-03,NA,1.20,0.30,Quarterly,0.16,2.00,2026.00,dividend_payer
+FFIN,First Financial Bankshares Inc,4977614248.00,2026-07-31,35.14,0.76,0.19,Quarterly,0.50,1.00,2026.00,dividend_payer
+FFIN,First Financial Bankshares Inc,4977614248.00,2026-08-03,NA,0.76,0.19,Quarterly,0.50,1.00,2026.00,dividend_payer
+IRDM,Iridium Communications Inc,4960745748.00,2026-07-31,47.34,0.60,0.15,Quarterly,0.09,1.00,2026.00,dividend_payer
+IRDM,Iridium Communications Inc,4960745748.00,2026-08-03,NA,0.60,0.15,Quarterly,0.09,1.00,2026.00,dividend_payer
+SAIC,Science Applications International,4843866537.00,2026-07-31,117.13,1.48,0.37,Quarterly,2.61,2.00,2026.00,dividend_payer
+SAIC,Science Applications International,4843866537.00,2026-08-03,NA,1.48,0.37,Quarterly,2.61,2.00,2026.00,dividend_payer
+UFPI,Ufp Industries Inc,4832251067.00,2026-07-31,86.74,1.44,0.36,Quarterly,0.89,1.00,2026.00,dividend_payer
+UFPI,Ufp Industries Inc,4832251067.00,2026-08-03,NA,1.44,0.36,Quarterly,0.89,1.00,2026.00,dividend_payer
+IBOC,International Bancshares,4714271014.00,2026-07-31,76.54,2.92,0.73,Quarterly,1.64,1.00,2026.00,dividend_payer
+IBOC,International Bancshares,4714271014.00,2026-08-03,NA,2.92,0.73,Quarterly,1.64,1.00,2026.00,dividend_payer
+FULT,Fulton Financial,4686595529.00,2026-07-31,24.33,0.76,0.19,Quarterly,0.51,1.00,2026.00,dividend_payer
+FULT,Fulton Financial,4686595529.00,2026-08-03,NA,0.76,0.19,Quarterly,0.51,1.00,2026.00,dividend_payer
+HLNE,Hamilton Lane Incorporated Class A,4627910390.00,2026-07-31,88.91,2.16,0.54,Quarterly,1.37,1.00,2026.00,dividend_payer
+HLNE,Hamilton Lane Incorporated Class A,4627910390.00,2026-08-03,NA,2.16,0.54,Quarterly,1.37,1.00,2026.00,dividend_payer
+NWE,Northwestern Energy Group Inc,4472862924.00,2026-07-31,68.74,2.68,0.67,Quarterly,1.03,1.00,2026.00,dividend_payer
+NWE,Northwestern Energy Group Inc,4472862924.00,2026-08-03,NA,2.68,0.67,Quarterly,1.03,1.00,2026.00,dividend_payer
+CAKE,Cheesecake Factory Incorporated (The),4290827949.00,2026-07-31,101.42,1.20,0.30,Quarterly,1.02,2.00,2026.00,dividend_payer
+CAKE,Cheesecake Factory Incorporated (The),4290827949.00,2026-08-03,NA,1.20,0.30,Quarterly,1.02,2.00,2026.00,dividend_payer
+IBCP,Independent Bank,4051503267.00,2026-07-31,38.20,1.12,0.28,Quarterly,0.81,1.00,2026.00,dividend_payer
+IBCP,Independent Bank,4051503267.00,2026-08-03,NA,1.12,0.28,Quarterly,0.81,1.00,2026.00,dividend_payer
+MKTX,Marketaxess Holdings Inc,4011338060.00,2026-07-31,162.30,3.12,0.78,Quarterly,2.20,1.00,2026.00,dividend_payer
+MKTX,Marketaxess Holdings Inc,4011338060.00,2026-08-03,NA,3.12,0.78,Quarterly,2.20,1.00,2026.00,dividend_payer
+IPAR,Interparfums Inc,3979523547.00,2026-07-31,124.55,3.20,0.80,Quarterly,1.35,1.00,2026.00,dividend_payer
+IPAR,Interparfums Inc,3979523547.00,2026-08-03,NA,3.20,0.80,Quarterly,1.35,1.00,2026.00,dividend_payer
+CVBF,Cvb Financial,3972006462.00,2026-07-31,22.37,0.80,0.20,Quarterly,0.38,1.00,2026.00,dividend_payer
+CVBF,Cvb Financial,3972006462.00,2026-08-03,NA,0.80,0.20,Quarterly,0.38,1.00,2026.00,dividend_payer
+OTTR,Otter Tail,3899697773.00,2026-07-31,88.42,2.31,0.58,Quarterly,1.73,1.00,2026.00,dividend_payer
+OTTR,Otter Tail,3899697773.00,2026-08-03,NA,2.31,0.58,Quarterly,1.73,1.00,2026.00,dividend_payer
+WSBC,Wesbanco Inc,3878000179.00,2026-07-31,41.38,1.52,0.38,Quarterly,0.88,1.00,2026.00,dividend_payer
+WSBC,Wesbanco Inc,3878000179.00,2026-08-03,NA,1.52,0.38,Quarterly,0.88,1.00,2026.00,dividend_payer
+BANF,Bancfirst,3874525604.00,2026-07-31,112.82,1.96,0.49,Quarterly,1.85,1.00,2026.00,dividend_payer
+BANF,Bancfirst,3874525604.00,2026-08-03,NA,1.96,0.49,Quarterly,1.85,1.00,2026.00,dividend_payer
+WING,Wingstop Inc,3833662649.00,2026-07-31,129.49,0.30,0.30,Unknown/Irregular,1.08,2.00,2026.00,dividend_payer
+WING,Wingstop Inc,3833662649.00,2026-08-03,NA,0.30,0.30,Unknown/Irregular,1.08,2.00,2026.00,dividend_payer
+PTEN,Patterson-Uti Energy Inc,3822749766.00,2026-07-31,10.48,0.40,0.10,Quarterly,-0.06,2.00,2026.00,dividend_payer
+PTEN,Patterson-Uti Energy Inc,3822749766.00,2026-08-03,NA,0.40,0.10,Quarterly,-0.06,2.00,2026.00,dividend_payer
+OLED,Universal Display,3757836619.00,2026-07-31,80.16,2.00,0.50,Quarterly,0.76,2.00,2026.00,dividend_payer
+OLED,Universal Display,3757836619.00,2026-08-03,NA,2.00,0.50,Quarterly,0.76,2.00,2026.00,dividend_payer
+FIBK,First Interstate Bancsystem Inc,3748743701.00,2026-07-31,38.02,1.88,0.47,Quarterly,0.61,1.00,2026.00,dividend_payer
+FIBK,First Interstate Bancsystem Inc,3748743701.00,2026-08-03,NA,1.88,0.47,Quarterly,0.61,1.00,2026.00,dividend_payer
+MCHB,Mechanics Bancorp Class A,3573413431.00,2026-07-31,16.79,1.60,0.40,Quarterly,0.19,1.00,2026.00,dividend_payer
+MCHB,Mechanics Bancorp Class A,3573413431.00,2026-08-03,NA,1.60,0.40,Quarterly,0.19,1.00,2026.00,dividend_payer
+ARCB,Arcbest,3539607063.00,2026-07-31,144.35,0.12,0.12,Unknown/Irregular,-0.05,2.00,2026.00,dividend_payer
+ARCB,Arcbest,3539607063.00,2026-08-03,NA,0.12,0.12,Unknown/Irregular,-0.05,2.00,2026.00,dividend_payer
+FHB,First Hawaiian Inc,3528428462.00,2026-07-31,27.79,1.04,0.26,Quarterly,0.55,1.00,2026.00,dividend_payer
+FHB,First Hawaiian Inc,3528428462.00,2026-08-03,NA,1.04,0.26,Quarterly,0.55,1.00,2026.00,dividend_payer
+BELFA,Bel Fuse Inc,3489329622.00,2026-07-31,223.13,0.24,0.06,Quarterly,0.91,1.00,2026.00,dividend_payer
+BELFA,Bel Fuse Inc,3489329622.00,2026-08-03,NA,0.24,0.06,Quarterly,0.91,1.00,2026.00,dividend_payer
+GBDC,Golub Capital Bdc Inc,3368202690.00,2026-07-31,12.83,1.32,0.33,Quarterly,-0.18,1.00,2026.00,dividend_payer
+GBDC,Golub Capital Bdc Inc,3368202690.00,2026-08-03,NA,1.32,0.33,Quarterly,-0.18,1.00,2026.00,dividend_payer

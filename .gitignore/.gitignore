@@ -17,6 +17,8 @@ env/
 
 # Environment variables
 .env
+.env.*
+.streamlit/secrets.toml
 
 # IDE
 .vscode/

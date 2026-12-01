@@ -1,0 +1,383 @@
+2026-07-02 10:49:33 - INFO - <module> - =====Starting to split dividend_status column
+2026-07-02 10:49:33 - INFO - validating_classified_stock - File segmented_ticker_table.csv parsed successfully. VALIDATION COMPLETE
+2026-07-02 10:49:33 - INFO - split_dividend_status - Total Expected rows: 600
+2026-07-02 10:49:33 - INFO - split_dividend_status -  PIPELINE PROCEEDS......
+2026-07-02 10:49:33 - WARNING - split_dividend_status - Tickers with null values written corrupted_data.csv
+2026-07-02 10:49:33 - INFO - split_dividend_status - Splitting of dividend_status column COMPLETE
+2026-07-02 10:54:18 - INFO - <module> - =====Starting to split dividend_status column
+2026-07-02 10:54:18 - INFO - validating_classified_stock - File segmented_ticker_table.csv parsed successfully. VALIDATION COMPLETE
+2026-07-02 10:54:18 - INFO - split_dividend_status - Total Expected rows: 600
+2026-07-02 10:54:18 - INFO - split_dividend_status -  PIPELINE PROCEEDS......
+2026-07-02 10:54:18 - INFO - split_dividend_status - Splitting of dividend_status column COMPLETE
+2026-07-02 11:09:13 - INFO - <module> - ====Starting to classify the tickers===
+2026-07-02 11:09:13 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-02 11:09:13 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-02 11:09:13 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-02 11:09:47 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-02 11:09:47 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-02 11:09:47 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-02 11:09:47 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-07-02 11:09:47 - INFO - get_price_data -  File exists but data is out of date.
+2026-07-02 11:09:47 - INFO - get_price_data -  Fetching fresh daily stock prices from API...
+2026-07-02 11:09:47 - INFO - validate_tickers - Pandera validation successfully passed
+2026-07-02 11:09:47 - INFO - validate_tickers - Final validated dataset: 300 rows after dropping NaNs
+2026-07-02 11:09:47 - INFO - count_nyse_trading_days - Counting trading days from 2025-01-01 to 2026-07-10 | inclusive=True | calendar=NYSE
+2026-07-02 11:09:48 - INFO - count_nyse_trading_days - Final trading days count: 380
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ====  1 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ====  2 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ====  3 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ====  4 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ====  5 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ====  6 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ====  7 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ====  8 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ====  9 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 10 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 11 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 12 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 13 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 14 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 15 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 16 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 17 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 18 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 19 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 20 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 21 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 22 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 23 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 24 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 25 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 26 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 27 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 28 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 29 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - Generated Batch ==== 30 | Size: 10
+2026-07-02 11:09:48 - INFO - generate_batches - COMPLETED: Generated 30 batches
+2026-07-02 11:09:48 - INFO - fetch_adjusted_close - Starting download for 30 batches...
+
+2026-07-02 11:09:55 - INFO - fetch_adjusted_close -  Batch 1 succesful
+2026-07-02 11:10:02 - INFO - fetch_adjusted_close -  Batch 2 succesful
+2026-07-02 11:10:10 - INFO - fetch_adjusted_close -  Batch 3 succesful
+2026-07-02 11:10:18 - INFO - fetch_adjusted_close -  Batch 4 succesful
+2026-07-02 11:10:26 - INFO - fetch_adjusted_close -  Batch 5 succesful
+2026-07-02 11:10:35 - INFO - fetch_adjusted_close -  Batch 6 succesful
+2026-07-02 11:10:42 - INFO - fetch_adjusted_close -  Batch 7 succesful
+2026-07-02 11:10:50 - INFO - fetch_adjusted_close -  Batch 8 succesful
+2026-07-02 11:10:59 - INFO - fetch_adjusted_close -  Batch 9 succesful
+2026-07-02 11:11:06 - INFO - fetch_adjusted_close -  Batch 10 succesful
+2026-07-02 11:11:14 - INFO - fetch_adjusted_close -  Batch 11 succesful
+2026-07-02 11:11:21 - INFO - fetch_adjusted_close -  Batch 12 succesful
+2026-07-02 11:11:29 - INFO - fetch_adjusted_close -  Batch 13 succesful
+2026-07-02 11:11:36 - ERROR - history - $BK: possibly delisted; no price data found  (1d 2026-06-30 00:00:00 -> 2026-07-02 00:00:00)
+2026-07-02 11:11:38 - ERROR - _download_impl - 
+1 Failed download:
+2026-07-02 11:11:38 - ERROR - _download_impl - ['BK']: possibly delisted; no price data found  (1d 2026-06-30 00:00:00 -> 2026-07-02 00:00:00)
+2026-07-02 11:11:38 - INFO - fetch_adjusted_close -  Batch 14 succesful
+2026-07-02 11:11:46 - INFO - fetch_adjusted_close -  Batch 15 succesful
+2026-07-02 11:11:54 - INFO - fetch_adjusted_close -  Batch 16 succesful
+2026-07-02 11:12:01 - INFO - fetch_adjusted_close -  Batch 17 succesful
+2026-07-02 11:12:09 - INFO - fetch_adjusted_close -  Batch 18 succesful
+2026-07-02 11:12:18 - INFO - fetch_adjusted_close -  Batch 19 succesful
+2026-07-02 11:12:26 - INFO - fetch_adjusted_close -  Batch 20 succesful
+2026-07-02 11:12:35 - INFO - fetch_adjusted_close -  Batch 21 succesful
+2026-07-02 11:12:43 - INFO - fetch_adjusted_close -  Batch 22 succesful
+2026-07-02 11:12:50 - INFO - fetch_adjusted_close -  Batch 23 succesful
+2026-07-02 11:12:58 - INFO - fetch_adjusted_close -  Batch 24 succesful
+2026-07-02 11:13:06 - INFO - fetch_adjusted_close -  Batch 25 succesful
+2026-07-02 11:13:14 - INFO - fetch_adjusted_close -  Batch 26 succesful
+2026-07-02 11:13:22 - INFO - fetch_adjusted_close -  Batch 27 succesful
+2026-07-02 11:13:30 - INFO - fetch_adjusted_close -  Batch 28 succesful
+2026-07-02 11:13:38 - INFO - fetch_adjusted_close -  Batch 29 succesful
+2026-07-02 11:13:47 - INFO - fetch_adjusted_close -  Batch 30 succesful
+2026-07-02 11:13:50 - INFO - fetch_adjusted_close - 
+== COMPLETED! 3
+2026-07-02 11:13:50 - INFO - fetch_adjusted_close - 
+ Donwload Completed
+2026-07-02 11:13:50 - INFO - fetch_adjusted_close -  Successful batches: 30/30
+2026-07-02 11:13:50 - INFO - validating_clean_tickers - VALIDATION OF TICKER ADJUST CLOSE COMPLETED
+2026-07-02 11:13:50 - INFO - save_pipeline_state - Pipeline state updated to: PARTIAL_NAN
+2026-07-02 11:13:50 - INFO - get_price_data -  Saving fresh data to C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\daily_price_list.csv
+2026-07-02 11:13:50 - INFO - get_price_data - Pipeline Executed successfuly. FRESH Stock Price Data is READY
+2026-07-02 11:14:22 - INFO - <module> - =====Starting to split dividend_status column
+2026-07-02 11:14:22 - INFO - validating_classified_stock - File segmented_ticker_table.csv parsed successfully. VALIDATION COMPLETE
+2026-07-02 11:14:22 - INFO - split_dividend_status - Total Expected rows: 600
+2026-07-02 11:14:22 - INFO - split_dividend_status -  PIPELINE PROCEEDS......
+2026-07-02 11:14:22 - INFO - split_dividend_status - Splitting of dividend_status column COMPLETE
+2026-07-02 11:14:36 - INFO - <module> - ====Starting to classify the tickers===
+2026-07-02 11:14:36 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-02 11:14:36 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-02 11:14:36 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-02 11:14:56 - INFO - <module> - ====Starting to classify the tickers===
+2026-07-02 11:14:56 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-02 11:14:56 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-02 11:14:56 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-02 11:15:03 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-07-02 11:15:03 - INFO - <module> - ====Starting to merge all four files===
+2026-07-02 11:15:03 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-07-02 11:15:03 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-02 11:15:03 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-02 11:15:03 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-02 11:15:03 - INFO - validate_data_list - Pandera validation successfully passed
+2026-07-02 11:15:03 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-07-02 11:15:03 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-07-02 11:15:03 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-07-02 12:13:50 UTC
+2026-07-02 11:15:03 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-07-02 11:15:03 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-07-02 11:15:03 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-07-02 11:15:03 - INFO - validating_stock_table -  VALIDATION OF STOCK TABLE COMPLETE
+2026-07-02 11:15:03 - INFO - get_stock_table - Stock Table Executed Successfuly. FRESH Stock Table Data READY.
+2026-07-02 11:15:21 - INFO - <module> - ====Starting to classify the tickers===
+2026-07-02 11:15:21 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-02 11:15:21 - INFO - get_classified_ticker_df - Cache missing or stale. Rebuilding classification dataset.
+2026-07-02 11:15:21 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-07-02 11:15:21 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-07-02 11:15:21 - INFO - classify_stock_table - 
+==================Dividend status row counts===============
+2026-07-02 11:15:21 - INFO - classify_stock_table - dividend_status
+dividend_payer       398
+no_dividend_payer    202
+Name: count, dtype: int64
+2026-07-02 11:15:21 - INFO - classify_stock_table - Unique ticker counts by dividend status:
+2026-07-02 11:15:21 - INFO - classify_stock_table - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-02 11:15:21 - INFO - validated_segmented_tickers -  VALIDATION OF CLASSIFICATION TABLE COMPLETE
+2026-07-02 11:15:42 - INFO - <module> - =====Starting to split dividend_status column
+2026-07-02 11:15:42 - INFO - validating_classified_stock - File segmented_ticker_table.csv parsed successfully. VALIDATION COMPLETE
+2026-07-02 11:15:42 - INFO - split_dividend_status - Total Expected rows: 600
+2026-07-02 11:15:42 - INFO - split_dividend_status -  PIPELINE PROCEEDS......
+2026-07-02 11:15:42 - INFO - split_dividend_status - Splitting of dividend_status column COMPLETE
+2026-07-02 11:35:43 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-02 11:35:43 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-02 11:35:43 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-02 11:35:43 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-02 11:35:43 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-02 11:35:43 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-02 11:35:43 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-02 11:35:43 - INFO - fetch_raw_data - Fetching last 63 trading days: 2026-04-02 to 2026-07-02
+2026-07-02 11:35:43 - INFO - fetch_raw_data - Note: end date 2026-07-02 may not be available yet if market is open or data unpublished
+2026-07-02 11:35:43 - INFO - fetch_raw_data - Processing=======Batch 1
+2026-07-02 11:35:52 - INFO - fetch_raw_data - Batch 1: successful on attempt 1
+2026-07-02 11:35:53 - INFO - fetch_raw_data - Processing=======Batch 2
+2026-07-02 11:36:00 - INFO - fetch_raw_data - Batch 2: successful on attempt 1
+2026-07-02 11:36:01 - INFO - fetch_raw_data - Processing=======Batch 3
+2026-07-02 11:36:09 - INFO - fetch_raw_data - Batch 3: successful on attempt 1
+2026-07-02 11:36:10 - INFO - fetch_raw_data - Processing=======Batch 4
+2026-07-02 11:36:17 - INFO - fetch_raw_data - Batch 4: successful on attempt 1
+2026-07-02 11:36:18 - INFO - fetch_raw_data - Processing=======Batch 5
+2026-07-02 11:36:26 - INFO - fetch_raw_data - Batch 5: successful on attempt 1
+2026-07-02 11:36:27 - INFO - fetch_raw_data - Processing=======Batch 6
+2026-07-02 11:36:36 - INFO - fetch_raw_data - Batch 6: successful on attempt 1
+2026-07-02 11:36:37 - INFO - fetch_raw_data - Processing=======Batch 7
+2026-07-02 11:36:47 - INFO - fetch_raw_data - Batch 7: successful on attempt 1
+2026-07-02 11:36:48 - INFO - fetch_raw_data - Processing=======Batch 8
+2026-07-02 11:36:56 - INFO - fetch_raw_data - Batch 8: successful on attempt 1
+2026-07-02 11:36:57 - INFO - fetch_raw_data - Processing=======Batch 9
+2026-07-02 11:37:05 - INFO - fetch_raw_data - Batch 9: successful on attempt 1
+2026-07-02 11:37:06 - INFO - fetch_raw_data - Processing=======Batch 10
+2026-07-02 11:37:13 - INFO - fetch_raw_data - Batch 10: successful on attempt 1
+2026-07-02 11:37:14 - INFO - fetch_raw_data - Processing=======Batch 11
+2026-07-02 11:37:22 - INFO - fetch_raw_data - Batch 11: successful on attempt 1
+2026-07-02 11:37:23 - INFO - fetch_raw_data - Processing=======Batch 12
+2026-07-02 11:37:31 - INFO - fetch_raw_data - Batch 12: successful on attempt 1
+2026-07-02 11:37:32 - INFO - fetch_raw_data - Processing=======Batch 13
+2026-07-02 11:37:41 - INFO - fetch_raw_data - Batch 13: successful on attempt 1
+2026-07-02 11:37:42 - INFO - fetch_raw_data - Processing=======Batch 14
+2026-07-02 11:37:50 - INFO - fetch_raw_data - Batch 14: successful on attempt 1
+2026-07-02 11:37:51 - INFO - fetch_raw_data - Processing=======Batch 15
+2026-07-02 11:37:59 - INFO - fetch_raw_data - Batch 15: successful on attempt 1
+2026-07-02 11:38:00 - INFO - fetch_raw_data - Processing=======Batch 16
+2026-07-02 11:38:08 - INFO - fetch_raw_data - Batch 16: successful on attempt 1
+2026-07-02 11:38:09 - INFO - fetch_raw_data - Processing=======Batch 17
+2026-07-02 11:38:17 - INFO - fetch_raw_data - Batch 17: successful on attempt 1
+2026-07-02 11:38:18 - INFO - fetch_raw_data - Processing=======Batch 18
+2026-07-02 11:38:26 - INFO - fetch_raw_data - Batch 18: successful on attempt 1
+2026-07-02 11:38:27 - INFO - fetch_raw_data - Processing=======Batch 19
+2026-07-02 11:38:34 - INFO - fetch_raw_data - Batch 19: successful on attempt 1
+2026-07-02 11:38:35 - INFO - fetch_raw_data - Processing=======Batch 20
+2026-07-02 11:38:44 - INFO - fetch_raw_data - Batch 20: successful on attempt 1
+2026-07-02 11:38:45 - INFO - fetch_raw_data - Processing=======Batch 21
+2026-07-02 11:38:53 - INFO - fetch_raw_data - Batch 21: successful on attempt 1
+2026-07-02 11:38:54 - INFO - fetch_raw_data - Processing=======Batch 22
+2026-07-02 11:39:01 - INFO - fetch_raw_data - Batch 22: successful on attempt 1
+2026-07-02 11:39:02 - INFO - fetch_raw_data - Processing=======Batch 23
+2026-07-02 11:39:10 - INFO - fetch_raw_data - Batch 23: successful on attempt 1
+2026-07-02 11:39:11 - INFO - fetch_raw_data - Processing=======Batch 24
+2026-07-02 11:39:19 - INFO - fetch_raw_data - Batch 24: successful on attempt 1
+2026-07-02 11:39:20 - INFO - fetch_raw_data - Processing=======Batch 25
+2026-07-02 11:39:28 - INFO - fetch_raw_data - Batch 25: successful on attempt 1
+2026-07-02 11:39:29 - INFO - fetch_raw_data - Processing=======Batch 26
+2026-07-02 11:39:37 - INFO - fetch_raw_data - Batch 26: successful on attempt 1
+2026-07-02 11:39:38 - INFO - fetch_raw_data - Processing=======Batch 27
+2026-07-02 11:39:46 - INFO - fetch_raw_data - Batch 27: successful on attempt 1
+2026-07-02 11:39:47 - INFO - fetch_raw_data - Processing=======Batch 28
+2026-07-02 11:39:55 - INFO - fetch_raw_data - Batch 28: successful on attempt 1
+2026-07-02 11:39:56 - INFO - fetch_raw_data - Processing=======Batch 29
+2026-07-02 11:40:04 - INFO - fetch_raw_data - Batch 29: successful on attempt 1
+2026-07-02 11:40:05 - INFO - fetch_raw_data - Processing=======Batch 30
+2026-07-02 11:40:12 - INFO - fetch_raw_data - Batch 30: successful on attempt 1
+2026-07-02 11:40:13 - INFO - fetch_raw_data - Glueing all batches together.......
+2026-07-02 11:40:13 - INFO - fetch_raw_data - fetch_raw_data completed → 18595 rows, 300 unique tickers
+2026-07-02 11:40:14 - INFO - validate_data_out - VALIDATION OF HISTORICAL DATA COMPLETE
+2026-07-02 11:40:14 - INFO - get_historical_data - Pipeline Executed successfully. Historical Data is ready
+2026-07-02 15:27:52 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-02 15:27:52 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-02 15:27:52 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-02 15:27:52 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-07-02 15:50:14 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-02 15:50:14 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-02 15:50:14 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-02 15:50:14 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-02 15:50:14 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-02 15:50:14 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-02 15:50:14 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-02 15:50:14 - INFO - fetch_raw_data - Fetching last 63 trading days: 2026-04-02 to 2026-07-02
+2026-07-02 15:50:14 - INFO - fetch_raw_data - Note: end date 2026-07-02 may not be available yet if market is open or data unpublished
+2026-07-02 15:50:14 - INFO - fetch_raw_data - Processing=======Batch 1
+2026-07-02 15:50:23 - INFO - fetch_raw_data - Batch 1: successful on attempt 1
+2026-07-02 15:50:24 - INFO - fetch_raw_data - Processing=======Batch 2
+2026-07-02 15:50:33 - INFO - fetch_raw_data - Batch 2: successful on attempt 1
+2026-07-02 15:50:34 - INFO - fetch_raw_data - Processing=======Batch 3
+2026-07-02 15:50:42 - INFO - fetch_raw_data - Batch 3: successful on attempt 1
+2026-07-02 15:50:43 - INFO - fetch_raw_data - Processing=======Batch 4
+2026-07-02 15:50:52 - INFO - fetch_raw_data - Batch 4: successful on attempt 1
+2026-07-02 15:50:53 - INFO - fetch_raw_data - Processing=======Batch 5
+2026-07-02 15:51:02 - INFO - fetch_raw_data - Batch 5: successful on attempt 1
+2026-07-02 15:51:03 - INFO - fetch_raw_data - Processing=======Batch 6
+2026-07-02 15:51:13 - INFO - fetch_raw_data - Batch 6: successful on attempt 1
+2026-07-02 15:51:14 - INFO - fetch_raw_data - Processing=======Batch 7
+2026-07-02 15:51:22 - INFO - fetch_raw_data - Batch 7: successful on attempt 1
+2026-07-02 15:51:23 - INFO - fetch_raw_data - Processing=======Batch 8
+2026-07-02 15:51:31 - INFO - fetch_raw_data - Batch 8: successful on attempt 1
+2026-07-02 15:51:32 - INFO - fetch_raw_data - Processing=======Batch 9
+2026-07-02 15:51:40 - INFO - fetch_raw_data - Batch 9: successful on attempt 1
+2026-07-02 15:51:41 - INFO - fetch_raw_data - Processing=======Batch 10
+2026-07-02 15:51:50 - INFO - fetch_raw_data - Batch 10: successful on attempt 1
+2026-07-02 15:51:51 - INFO - fetch_raw_data - Processing=======Batch 11
+2026-07-02 15:51:59 - INFO - fetch_raw_data - Batch 11: successful on attempt 1
+2026-07-02 15:52:00 - INFO - fetch_raw_data - Processing=======Batch 12
+2026-07-02 15:52:08 - INFO - fetch_raw_data - Batch 12: successful on attempt 1
+2026-07-02 15:52:09 - INFO - fetch_raw_data - Processing=======Batch 13
+2026-07-02 15:52:18 - INFO - fetch_raw_data - Batch 13: successful on attempt 1
+2026-07-02 15:52:19 - INFO - fetch_raw_data - Processing=======Batch 14
+2026-07-02 15:52:27 - INFO - fetch_raw_data - Batch 14: successful on attempt 1
+2026-07-02 15:52:28 - INFO - fetch_raw_data - Processing=======Batch 15
+2026-07-02 15:52:36 - INFO - fetch_raw_data - Batch 15: successful on attempt 1
+2026-07-02 15:52:37 - INFO - fetch_raw_data - Processing=======Batch 16
+2026-07-02 15:52:46 - INFO - fetch_raw_data - Batch 16: successful on attempt 1
+2026-07-02 15:52:47 - INFO - fetch_raw_data - Processing=======Batch 17
+2026-07-02 15:52:55 - INFO - fetch_raw_data - Batch 17: successful on attempt 1
+2026-07-02 15:52:56 - INFO - fetch_raw_data - Processing=======Batch 18
+2026-07-02 15:53:05 - INFO - fetch_raw_data - Batch 18: successful on attempt 1
+2026-07-02 15:53:06 - INFO - fetch_raw_data - Processing=======Batch 19
+2026-07-02 15:53:14 - INFO - fetch_raw_data - Batch 19: successful on attempt 1
+2026-07-02 15:53:15 - INFO - fetch_raw_data - Processing=======Batch 20
+2026-07-02 15:53:23 - INFO - fetch_raw_data - Batch 20: successful on attempt 1
+2026-07-02 15:53:24 - INFO - fetch_raw_data - Processing=======Batch 21
+2026-07-02 15:53:35 - INFO - fetch_raw_data - Batch 21: successful on attempt 1
+2026-07-02 15:53:36 - INFO - fetch_raw_data - Processing=======Batch 22
+2026-07-02 15:53:45 - INFO - fetch_raw_data - Batch 22: successful on attempt 1
+2026-07-02 15:53:46 - INFO - fetch_raw_data - Processing=======Batch 23
+2026-07-02 15:53:55 - INFO - fetch_raw_data - Batch 23: successful on attempt 1
+2026-07-02 15:53:56 - INFO - fetch_raw_data - Processing=======Batch 24
+2026-07-02 15:54:04 - INFO - fetch_raw_data - Batch 24: successful on attempt 1
+2026-07-02 15:54:05 - INFO - fetch_raw_data - Processing=======Batch 25
+2026-07-02 15:54:14 - INFO - fetch_raw_data - Batch 25: successful on attempt 1
+2026-07-02 15:54:15 - INFO - fetch_raw_data - Processing=======Batch 26
+2026-07-02 15:54:24 - INFO - fetch_raw_data - Batch 26: successful on attempt 1
+2026-07-02 15:54:25 - INFO - fetch_raw_data - Processing=======Batch 27
+2026-07-02 15:54:33 - INFO - fetch_raw_data - Batch 27: successful on attempt 1
+2026-07-02 15:54:34 - INFO - fetch_raw_data - Processing=======Batch 28
+2026-07-02 15:54:42 - INFO - fetch_raw_data - Batch 28: successful on attempt 1
+2026-07-02 15:54:43 - INFO - fetch_raw_data - Processing=======Batch 29
+2026-07-02 15:54:51 - INFO - fetch_raw_data - Batch 29: successful on attempt 1
+2026-07-02 15:54:52 - INFO - fetch_raw_data - Processing=======Batch 30
+2026-07-02 15:55:00 - INFO - fetch_raw_data - Batch 30: successful on attempt 1
+2026-07-02 15:55:01 - INFO - fetch_raw_data - Glueing all batches together.......
+2026-07-02 15:55:01 - INFO - fetch_raw_data - fetch_raw_data completed → 18595 rows, 300 unique tickers
+2026-07-02 15:55:02 - INFO - validate_data_out - VALIDATION OF HISTORICAL DATA COMPLETE
+2026-07-02 15:55:02 - INFO - get_historical_data - Pipeline Executed successfully. Historical Data is ready
+2026-07-02 15:55:18 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-02 15:55:18 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-02 15:55:18 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-02 15:55:18 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-02 15:55:19 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-02 15:55:21 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-02 15:55:21 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-02 15:55:21 - INFO - fetch_raw_data - Fetching last 63 trading days: 2026-04-02 to 2026-07-02
+2026-07-02 15:55:21 - INFO - fetch_raw_data - Note: end date 2026-07-02 may not be available yet if market is open or data unpublished
+2026-07-02 15:55:21 - INFO - fetch_raw_data - Processing=======Batch 1
+2026-07-02 15:55:30 - INFO - fetch_raw_data - Batch 1: successful on attempt 1
+2026-07-02 15:55:31 - INFO - fetch_raw_data - Processing=======Batch 2
+2026-07-02 15:55:43 - INFO - fetch_raw_data - Batch 2: successful on attempt 1
+2026-07-02 15:55:44 - INFO - fetch_raw_data - Processing=======Batch 3
+2026-07-02 15:55:52 - INFO - fetch_raw_data - Batch 3: successful on attempt 1
+2026-07-02 15:55:53 - INFO - fetch_raw_data - Processing=======Batch 4
+2026-07-02 15:56:02 - INFO - fetch_raw_data - Batch 4: successful on attempt 1
+2026-07-02 15:56:03 - INFO - fetch_raw_data - Processing=======Batch 5
+2026-07-02 15:56:11 - INFO - fetch_raw_data - Batch 5: successful on attempt 1
+2026-07-02 15:56:12 - INFO - fetch_raw_data - Processing=======Batch 6
+2026-07-02 15:56:20 - INFO - fetch_raw_data - Batch 6: successful on attempt 1
+2026-07-02 15:56:21 - INFO - fetch_raw_data - Processing=======Batch 7
+2026-07-02 15:56:30 - INFO - fetch_raw_data - Batch 7: successful on attempt 1
+2026-07-02 15:56:31 - INFO - fetch_raw_data - Processing=======Batch 8
+2026-07-02 15:56:41 - INFO - fetch_raw_data - Batch 8: successful on attempt 1
+2026-07-02 15:56:42 - INFO - fetch_raw_data - Processing=======Batch 9
+2026-07-02 15:56:52 - INFO - fetch_raw_data - Batch 9: successful on attempt 1
+2026-07-02 15:56:53 - INFO - fetch_raw_data - Processing=======Batch 10
+2026-07-02 15:57:02 - INFO - fetch_raw_data - Batch 10: successful on attempt 1
+2026-07-02 15:57:03 - INFO - fetch_raw_data - Processing=======Batch 11
+2026-07-02 15:57:14 - INFO - fetch_raw_data - Batch 11: successful on attempt 1
+2026-07-02 15:57:15 - INFO - fetch_raw_data - Processing=======Batch 12
+2026-07-02 15:57:24 - INFO - fetch_raw_data - Batch 12: successful on attempt 1
+2026-07-02 15:57:25 - INFO - fetch_raw_data - Processing=======Batch 13
+2026-07-02 15:57:35 - INFO - fetch_raw_data - Batch 13: successful on attempt 1
+2026-07-02 15:57:36 - INFO - fetch_raw_data - Processing=======Batch 14
+2026-07-02 15:57:45 - INFO - fetch_raw_data - Batch 14: successful on attempt 1
+2026-07-02 15:57:46 - INFO - fetch_raw_data - Processing=======Batch 15
+2026-07-02 15:57:56 - INFO - fetch_raw_data - Batch 15: successful on attempt 1
+2026-07-02 15:57:57 - INFO - fetch_raw_data - Processing=======Batch 16
+2026-07-02 15:58:07 - INFO - fetch_raw_data - Batch 16: successful on attempt 1
+2026-07-02 15:58:08 - INFO - fetch_raw_data - Processing=======Batch 17
+2026-07-02 15:58:16 - INFO - fetch_raw_data - Batch 17: successful on attempt 1
+2026-07-02 15:58:17 - INFO - fetch_raw_data - Processing=======Batch 18
+2026-07-02 15:58:25 - INFO - fetch_raw_data - Batch 18: successful on attempt 1
+2026-07-02 15:58:26 - INFO - fetch_raw_data - Processing=======Batch 19
+2026-07-02 15:58:35 - INFO - fetch_raw_data - Batch 19: successful on attempt 1
+2026-07-02 15:58:36 - INFO - fetch_raw_data - Processing=======Batch 20
+2026-07-02 15:58:45 - INFO - fetch_raw_data - Batch 20: successful on attempt 1
+2026-07-02 15:58:46 - INFO - fetch_raw_data - Processing=======Batch 21
+2026-07-02 15:58:54 - INFO - fetch_raw_data - Batch 21: successful on attempt 1
+2026-07-02 15:58:55 - INFO - fetch_raw_data - Processing=======Batch 22
+2026-07-02 15:59:04 - INFO - fetch_raw_data - Batch 22: successful on attempt 1
+2026-07-02 15:59:05 - INFO - fetch_raw_data - Processing=======Batch 23
+2026-07-02 15:59:14 - INFO - fetch_raw_data - Batch 23: successful on attempt 1
+2026-07-02 15:59:15 - INFO - fetch_raw_data - Processing=======Batch 24
+2026-07-02 15:59:24 - INFO - fetch_raw_data - Batch 24: successful on attempt 1
+2026-07-02 15:59:25 - INFO - fetch_raw_data - Processing=======Batch 25
+2026-07-02 15:59:33 - INFO - fetch_raw_data - Batch 25: successful on attempt 1
+2026-07-02 15:59:34 - INFO - fetch_raw_data - Processing=======Batch 26
+2026-07-02 15:59:44 - INFO - fetch_raw_data - Batch 26: successful on attempt 1
+2026-07-02 15:59:45 - INFO - fetch_raw_data - Processing=======Batch 27
+2026-07-02 15:59:55 - INFO - fetch_raw_data - Batch 27: successful on attempt 1
+2026-07-02 15:59:56 - INFO - fetch_raw_data - Processing=======Batch 28
+2026-07-02 16:00:05 - INFO - fetch_raw_data - Batch 28: successful on attempt 1
+2026-07-02 16:00:06 - INFO - fetch_raw_data - Processing=======Batch 29
+2026-07-02 16:00:15 - INFO - fetch_raw_data - Batch 29: successful on attempt 1
+2026-07-02 16:00:16 - INFO - fetch_raw_data - Processing=======Batch 30
+2026-07-02 16:00:25 - INFO - fetch_raw_data - Batch 30: successful on attempt 1
+2026-07-02 16:00:26 - INFO - fetch_raw_data - Glueing all batches together.......
+2026-07-02 16:00:26 - INFO - fetch_raw_data - fetch_raw_data completed → 18595 rows, 300 unique tickers
+2026-07-02 16:00:26 - INFO - validate_data_out - VALIDATION OF HISTORICAL DATA COMPLETE
+2026-07-02 16:00:26 - INFO - get_historical_data - Pipeline Executed successfully. Historical Data is ready

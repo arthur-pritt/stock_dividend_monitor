@@ -1,0 +1,725 @@
+2026-09-09 08:42:44 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-09-09 08:42:44 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-09-09 08:42:44 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 600 list is ready and fresh
+2026-09-09 08:42:44 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-09-09 08:42:45 - INFO - get_price_data - Data Quality Passed: Missing data is 1.4%. Loading fule file from the disk...
+2026-09-09 08:42:45 - INFO - get_price_data -  Fetching fresh daily stock prices from API...
+2026-09-09 08:42:45 - INFO - validate_tickers - Pandera validation successfully passed
+2026-09-09 08:42:45 - INFO - validate_tickers - Final validated dataset: 600 rows after dropping NaNs
+2026-09-09 08:42:45 - INFO - count_nyse_trading_days - Counting trading days from 2025-01-01 to 2026-07-10 | inclusive=True | calendar=NYSE
+2026-09-09 08:42:45 - INFO - count_nyse_trading_days - Final trading days count: 380
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ====  1 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ====  2 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ====  3 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ====  4 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ====  5 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ====  6 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ====  7 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ====  8 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ====  9 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 10 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 11 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 12 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 13 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 14 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 15 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 16 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 17 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 18 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 19 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 20 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 21 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 22 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 23 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 24 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 25 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 26 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 27 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 28 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 29 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 30 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 31 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 32 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 33 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 34 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 35 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 36 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 37 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 38 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 39 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 40 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 41 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 42 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 43 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 44 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 45 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 46 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 47 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 48 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 49 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 50 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 51 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 52 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 53 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 54 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 55 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 56 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 57 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 58 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 59 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - Generated Batch ==== 60 | Size: 10
+2026-09-09 08:42:45 - INFO - generate_batches - COMPLETED: Generated 60 batches
+2026-09-09 08:42:45 - INFO - fetch_adjusted_close - Starting download for 60 batches...
+
+2026-09-09 08:42:51 - INFO - fetch_adjusted_close -  Batch 1 succesful
+2026-09-09 08:42:59 - INFO - fetch_adjusted_close -  Batch 2 succesful
+2026-09-09 08:43:06 - INFO - fetch_adjusted_close -  Batch 3 succesful
+2026-09-09 08:43:13 - INFO - fetch_adjusted_close -  Batch 4 succesful
+2026-09-09 08:43:19 - INFO - fetch_adjusted_close -  Batch 5 succesful
+2026-09-09 08:43:26 - INFO - fetch_adjusted_close -  Batch 6 succesful
+2026-09-09 08:43:33 - INFO - fetch_adjusted_close -  Batch 7 succesful
+2026-09-09 08:43:40 - INFO - fetch_adjusted_close -  Batch 8 succesful
+2026-09-09 08:43:45 - ERROR - history - $EA: possibly delisted; no price data found  (1d 2026-09-04 00:00:00 -> 2026-09-09 00:00:00)
+2026-09-09 08:43:47 - ERROR - _download_impl - 
+1 Failed download:
+2026-09-09 08:43:47 - ERROR - _download_impl - ['EA']: possibly delisted; no price data found  (1d 2026-09-04 00:00:00 -> 2026-09-09 00:00:00)
+2026-09-09 08:43:47 - INFO - fetch_adjusted_close -  Batch 9 succesful
+2026-09-09 08:43:54 - INFO - fetch_adjusted_close -  Batch 10 succesful
+2026-09-09 08:44:01 - INFO - fetch_adjusted_close -  Batch 11 succesful
+2026-09-09 08:44:07 - INFO - fetch_adjusted_close -  Batch 12 succesful
+2026-09-09 08:44:14 - INFO - fetch_adjusted_close -  Batch 13 succesful
+2026-09-09 08:44:20 - INFO - fetch_adjusted_close -  Batch 14 succesful
+2026-09-09 08:44:28 - INFO - fetch_adjusted_close -  Batch 15 succesful
+2026-09-09 08:44:35 - INFO - fetch_adjusted_close -  Batch 16 succesful
+2026-09-09 08:44:42 - INFO - fetch_adjusted_close -  Batch 17 succesful
+2026-09-09 08:44:49 - INFO - fetch_adjusted_close -  Batch 18 succesful
+2026-09-09 08:44:56 - INFO - fetch_adjusted_close -  Batch 19 succesful
+2026-09-09 08:45:03 - INFO - fetch_adjusted_close -  Batch 20 succesful
+2026-09-09 08:45:09 - INFO - fetch_adjusted_close -  Batch 21 succesful
+2026-09-09 08:45:15 - INFO - fetch_adjusted_close -  Batch 22 succesful
+2026-09-09 08:45:23 - INFO - fetch_adjusted_close -  Batch 23 succesful
+2026-09-09 08:45:30 - INFO - fetch_adjusted_close -  Batch 24 succesful
+2026-09-09 08:45:38 - INFO - fetch_adjusted_close -  Batch 25 succesful
+2026-09-09 08:45:44 - INFO - fetch_adjusted_close -  Batch 26 succesful
+2026-09-09 08:45:51 - INFO - fetch_adjusted_close -  Batch 27 succesful
+2026-09-09 08:45:59 - INFO - fetch_adjusted_close -  Batch 28 succesful
+2026-09-09 08:46:06 - INFO - fetch_adjusted_close -  Batch 29 succesful
+2026-09-09 08:46:12 - ERROR - history - $APGE: possibly delisted; no price data found  (1d 2026-09-04 00:00:00 -> 2026-09-09 00:00:00)
+2026-09-09 08:46:12 - ERROR - _download_impl - 
+1 Failed download:
+2026-09-09 08:46:12 - ERROR - _download_impl - ['APGE']: possibly delisted; no price data found  (1d 2026-09-04 00:00:00 -> 2026-09-09 00:00:00)
+2026-09-09 08:46:12 - INFO - fetch_adjusted_close -  Batch 30 succesful
+2026-09-09 08:46:19 - INFO - fetch_adjusted_close -  Batch 31 succesful
+2026-09-09 08:46:25 - INFO - fetch_adjusted_close -  Batch 32 succesful
+2026-09-09 08:46:29 - ERROR - history - $CRNX: possibly delisted; no price data found  (1d 2026-09-04 00:00:00 -> 2026-09-09 00:00:00)
+2026-09-09 08:46:31 - ERROR - _download_impl - 
+1 Failed download:
+2026-09-09 08:46:31 - ERROR - _download_impl - ['CRNX']: possibly delisted; no price data found  (1d 2026-09-04 00:00:00 -> 2026-09-09 00:00:00)
+2026-09-09 08:46:31 - INFO - fetch_adjusted_close -  Batch 33 succesful
+2026-09-09 08:46:39 - INFO - fetch_adjusted_close -  Batch 34 succesful
+2026-09-09 08:46:46 - INFO - fetch_adjusted_close -  Batch 35 succesful
+2026-09-09 08:46:53 - INFO - fetch_adjusted_close -  Batch 36 succesful
+2026-09-09 08:47:00 - INFO - fetch_adjusted_close -  Batch 37 succesful
+2026-09-09 08:47:07 - INFO - fetch_adjusted_close -  Batch 38 succesful
+2026-09-09 08:47:14 - INFO - fetch_adjusted_close -  Batch 39 succesful
+2026-09-09 08:47:22 - INFO - fetch_adjusted_close -  Batch 40 succesful
+2026-09-09 08:47:29 - INFO - fetch_adjusted_close -  Batch 41 succesful
+2026-09-09 08:47:36 - INFO - fetch_adjusted_close -  Batch 42 succesful
+2026-09-09 08:47:42 - INFO - fetch_adjusted_close -  Batch 43 succesful
+2026-09-09 08:47:49 - INFO - fetch_adjusted_close -  Batch 44 succesful
+2026-09-09 08:47:57 - INFO - fetch_adjusted_close -  Batch 45 succesful
+2026-09-09 08:48:05 - INFO - fetch_adjusted_close -  Batch 46 succesful
+2026-09-09 08:48:12 - INFO - fetch_adjusted_close -  Batch 47 succesful
+2026-09-09 08:48:18 - INFO - fetch_adjusted_close -  Batch 48 succesful
+2026-09-09 08:48:25 - INFO - fetch_adjusted_close -  Batch 49 succesful
+2026-09-09 08:48:32 - INFO - fetch_adjusted_close -  Batch 50 succesful
+2026-09-09 08:48:36 - ERROR - history - $LBRDA: possibly delisted; no price data found  (1d 2026-09-04 00:00:00 -> 2026-09-09 00:00:00)
+2026-09-09 08:48:39 - ERROR - _download_impl - 
+1 Failed download:
+2026-09-09 08:48:39 - ERROR - _download_impl - ['LBRDA']: possibly delisted; no price data found  (1d 2026-09-04 00:00:00 -> 2026-09-09 00:00:00)
+2026-09-09 08:48:39 - INFO - fetch_adjusted_close -  Batch 51 succesful
+2026-09-09 08:48:46 - INFO - fetch_adjusted_close -  Batch 52 succesful
+2026-09-09 08:48:52 - INFO - fetch_adjusted_close -  Batch 53 succesful
+2026-09-09 08:48:58 - INFO - fetch_adjusted_close -  Batch 54 succesful
+2026-09-09 08:49:04 - INFO - fetch_adjusted_close -  Batch 55 succesful
+2026-09-09 08:49:12 - INFO - fetch_adjusted_close -  Batch 56 succesful
+2026-09-09 08:49:20 - INFO - fetch_adjusted_close -  Batch 57 succesful
+2026-09-09 08:49:27 - INFO - fetch_adjusted_close -  Batch 58 succesful
+2026-09-09 08:49:35 - INFO - fetch_adjusted_close -  Batch 59 succesful
+2026-09-09 08:49:42 - INFO - fetch_adjusted_close -  Batch 60 succesful
+2026-09-09 08:49:45 - INFO - fetch_adjusted_close - 
+== COMPLETED! 3
+2026-09-09 08:49:45 - INFO - fetch_adjusted_close - 
+ Donwload Completed
+2026-09-09 08:49:45 - INFO - fetch_adjusted_close -  Successful batches: 60/60
+2026-09-09 08:49:45 - INFO - validating_clean_tickers - VALIDATION OF TICKER ADJUST CLOSE COMPLETED
+2026-09-09 08:49:45 - INFO - save_pipeline_state - Pipeline state updated to: PARTIAL_NAN
+2026-09-09 08:49:45 - INFO - get_price_data -  Saving fresh data to C:\Users\Admin\desktop\stock_dividend_monitor\data\raw\daily_stock_price.csv
+2026-09-09 08:49:45 - INFO - get_price_data - Pipeline Executed successfuly. FRESH Stock Price Data is READY
+2026-09-09 08:51:33 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-09-09 08:51:33 - INFO - <module> - ====Starting to merge all four files===
+2026-09-09 08:51:33 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-09-09 08:51:33 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-09-09 08:51:33 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-09-09 08:51:33 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 600 list is ready and fresh
+2026-09-09 08:51:33 - INFO - validate_data_list - Pandera validation successfully passed
+2026-09-09 08:51:33 - INFO - validate_data_list - Final validated dataset: 600 rows after dropping NaNs
+2026-09-09 08:51:33 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-09-09 08:51:33 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-09-09 09:49:45 UTC
+2026-09-09 08:51:33 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-09-09 08:51:33 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-09-09 08:51:33 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-09-09 08:51:33 - INFO - validating_stock_table -  VALIDATION OF STOCK TABLE COMPLETE
+2026-09-09 08:51:33 - INFO - get_stock_table - Stock Table Executed Successfuly. FRESH Stock Table Data READY.
+2026-09-09 12:06:30 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:06:30 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:06:30 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:06:35 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:06:35 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:06:35 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:06:35 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:06:35 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:06:37 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:06:37 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:06:37 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:06:37 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:06:37 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:06:37 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:06:37 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:06:37 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:06:37 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:06:37 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:06:38 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:07:36 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:07:36 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:07:36 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:07:41 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:07:41 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:07:41 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:07:41 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:07:41 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:07:43 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:07:43 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:07:43 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:07:43 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:07:43 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:07:43 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:07:44 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:07:44 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:07:44 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:07:44 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:07:44 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:12:27 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:12:27 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:12:27 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:12:32 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:12:32 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:12:32 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:12:32 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:12:32 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:12:33 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:12:33 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:12:33 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:12:33 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:12:33 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:12:33 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:12:34 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:12:34 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:12:34 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:12:34 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:12:34 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:22:38 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:22:38 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:22:38 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:22:43 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:22:43 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:22:43 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:22:43 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:22:43 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:22:45 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:22:45 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:22:45 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:22:45 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:22:45 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:22:45 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:22:45 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:22:45 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:22:45 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:22:45 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:22:45 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:25:33 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:25:33 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:25:33 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:25:38 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:25:38 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:25:38 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:25:38 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:25:38 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:25:39 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:25:39 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:25:39 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:25:39 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:25:39 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:25:39 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:25:39 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:25:39 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:25:39 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:25:39 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:25:40 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:27:17 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:27:17 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:27:17 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:27:22 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:27:22 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:27:22 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:27:22 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:27:22 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:27:23 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:27:23 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:27:23 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:27:23 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:27:23 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:27:23 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:27:23 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:27:23 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:27:23 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:27:23 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:27:24 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:28:47 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:28:47 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:28:47 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:28:52 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:28:52 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:28:52 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:28:52 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:28:52 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:28:53 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:28:53 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:28:53 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:28:53 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:28:53 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:28:53 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:28:54 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:28:54 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:28:54 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:28:54 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:28:54 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:31:59 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:31:59 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:31:59 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:32:04 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:32:04 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:32:04 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:32:04 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:32:04 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:32:05 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:32:05 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:32:05 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:32:05 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:32:05 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:32:05 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:32:06 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:32:06 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:32:06 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:32:06 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:32:06 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:32:38 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:32:38 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:32:38 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:32:43 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:32:43 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:32:43 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:32:43 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:32:43 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:32:49 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:32:49 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:32:49 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:32:49 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:32:49 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:32:49 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:32:51 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:32:51 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:32:51 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:32:51 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:32:51 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:37:11 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:37:11 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:37:11 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:37:16 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:37:16 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:37:16 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:37:16 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:37:16 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:37:17 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:37:17 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:37:17 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:37:17 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:37:17 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:37:17 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:37:17 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:37:17 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:37:17 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:37:17 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:37:18 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 12:37:55 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 12:37:55 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 12:37:55 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 12:38:00 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 12:38:00 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 12:38:00 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 12:38:00 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:38:00 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:38:01 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:38:01 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:38:01 - INFO - get_data_for_date - rows : 590
+2026-09-09 12:38:01 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 12:38:01 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 12:38:01 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 12:38:02 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 12:38:02 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 12:38:02 - INFO - get_data_for_date - rows : 179
+2026-09-09 12:38:02 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 12:38:02 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:06:42 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:06:42 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:06:42 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:06:43 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:06:43 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:06:43 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:06:43 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:06:43 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:06:45 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:06:45 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:06:45 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:06:45 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:06:45 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:06:45 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:06:45 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:06:45 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:06:45 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:06:45 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:06:45 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:06:52 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:06:52 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:06:52 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:06:53 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:06:53 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:06:53 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:06:53 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:06:53 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:06:55 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:06:55 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:06:55 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:06:55 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:06:55 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:06:55 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:06:55 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:06:55 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:06:55 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:06:55 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:06:55 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:21:55 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:21:55 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:21:55 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:22:00 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:22:00 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:22:00 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:22:00 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:22:00 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:22:01 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:22:01 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:22:01 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:22:01 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:22:01 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:22:01 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:22:02 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:22:02 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:22:02 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:22:02 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:22:02 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:23:54 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:23:54 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:23:54 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:23:59 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:23:59 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:23:59 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:23:59 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:23:59 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:24:00 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:24:00 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:24:00 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:24:00 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:24:00 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:24:00 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:24:00 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:24:00 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:24:00 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:24:00 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:24:01 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:25:38 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:25:38 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:25:38 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:25:43 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:25:43 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:25:43 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:25:43 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:25:43 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:25:44 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:25:44 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:25:44 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:25:44 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:25:44 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:25:44 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:25:45 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:25:45 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:25:45 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:25:45 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:25:45 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:28:56 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:28:56 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:28:56 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:29:01 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:29:01 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:29:01 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:29:01 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:29:01 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:29:02 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:29:02 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:29:02 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:29:02 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:29:02 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:29:02 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:29:03 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:29:03 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:29:03 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:29:03 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:29:03 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:31:02 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:31:02 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:31:02 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:31:08 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:31:08 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:31:08 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:31:08 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:31:08 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:31:09 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:31:09 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:31:09 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:31:09 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:31:09 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:31:09 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:31:09 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:31:09 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:31:09 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:31:09 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:31:10 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:32:24 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:32:24 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:32:24 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:32:29 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:32:29 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:32:29 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:32:29 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:32:29 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:32:30 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:32:30 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:32:30 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:32:30 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:32:30 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:32:30 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:32:31 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:32:31 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:32:31 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:32:31 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:32:31 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:33:13 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:33:13 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:33:13 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:33:18 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:33:18 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:33:18 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:33:18 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:33:18 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:33:20 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:33:20 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:33:20 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:33:20 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:33:20 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:33:20 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:33:20 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:33:20 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:33:20 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:33:20 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:33:20 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:35:42 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:35:42 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:35:42 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:35:47 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:35:47 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:35:47 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:35:47 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:35:47 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:35:48 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:35:48 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:35:48 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:35:48 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:35:48 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:35:48 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:35:48 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:35:48 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:35:48 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:35:48 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:35:49 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:54:48 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:54:48 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:54:48 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:54:49 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:54:49 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:54:49 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:54:49 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:54:49 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:54:51 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:54:51 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:54:51 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:54:51 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:54:51 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:54:51 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:54:51 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:54:51 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:54:51 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:54:51 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:54:51 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready
+2026-09-09 13:57:47 - INFO - load_streamlit_data - COMPLETE: Retry working
+2026-09-09 13:57:47 - INFO - load_data_once - 
+STARTING:Receiving data to be consuming by streamlit
+2026-09-09 13:57:47 - INFO - get_available_dates - Getting All the Available Dates For Streamlit
+2026-09-09 13:57:49 - INFO - get_available_dates - Completed Getting Common Dates in the Two Datasets
+2026-09-09 13:57:49 - INFO - resolve_target_date - 
+Getting the target dates===
+2026-09-09 13:57:49 - INFO - resolve_target_date - Latest available ETL date is: 2026-09-04
+2026-09-09 13:57:49 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:57:49 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:57:50 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:57:50 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:57:50 - INFO - get_data_for_date - rows : 590
+2026-09-09 13:57:50 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-09-09 13:57:50 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-09-09 13:57:50 - INFO - get_data_for_date - Expected Date:2026-09-04
+2026-09-09 13:57:50 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-09-09 13:57:50 - INFO - get_data_for_date - The data matches expected columns and records
+2026-09-09 13:57:50 - INFO - get_data_for_date - rows : 179
+2026-09-09 13:57:50 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-09-09 13:57:51 - INFO - load_data_once - 
+COMPLETE: ALL data received and Ready

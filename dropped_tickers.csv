@@ -1,0 +1,3 @@
+ticker,name,market_cap,current_date,current_adjclose,dividend_per_share,raw_payout,frequency,earnings_pershare,quarter,year,dividend_status,historical_date,historical_adjclose,_merge,actual_days
+SKHY,Sk Hynix Inc,1145485019800.0,2026-09-23,189.28,0.0,,,0.0,3.0,2026.0,no_dividend_payer,2026-07-10,168.00999450683594,both,75
+VCRE,Vicore Pharma Holding Ab American Depositary Shares,3279773158.0,2026-09-23,9.8,0.0,,,0.0,3.0,2026.0,no_dividend_payer,2026-07-06,16.25,both,79

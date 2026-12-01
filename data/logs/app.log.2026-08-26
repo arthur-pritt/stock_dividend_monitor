@@ -1,0 +1,282 @@
+2026-08-26 08:53:20 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 08:53:20 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 08:53:27 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 08:53:27 - WARNING - get_todays_data - The dataset contains missing columns
+2026-08-26 08:53:27 - INFO - get_todays_data - rows : 587
+2026-08-26 08:53:27 - INFO - get_todays_data - Columns : Index(['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose',
+       'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change',
+       'watchlist_status', 'dividend_per_share', 'earnings_pershare',
+       'raw_payout', 'actual_days', 'created_at'],
+      dtype='str')
+2026-08-26 08:53:27 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-26 08:53:27 - INFO - get_todays_data -     ticker                         name        market_cap latest_date current_adjclose  ... dividend_per_share earnings_pershare raw_payout actual_days                       created_at
+0     VEON                     Veon Ltd     3814880363.00  2026-08-24            61.15  ...               0.00              0.00        NaN          89 2026-08-25 07:42:18.140023+00:00
+1      AAL  American Airlines Group Inc     9963767089.00  2026-08-24            13.63  ...               0.00             -0.58        NaN          89 2026-08-25 07:42:18.140023+00:00
+2     AAOI  Applied Optoelectronics Inc     8474037409.00  2026-08-24           107.63  ...               0.00             -0.19        NaN          89 2026-08-25 07:42:18.140023+00:00
+3     AAON                     Aaon Inc     8559773695.00  2026-08-24            76.10  ...               0.40              0.48       0.10          89 2026-08-25 07:42:18.140023+00:00
+4     AAPL                    Apple Inc  4802031044200.00  2026-08-24           310.34  ...               1.04              2.01       0.26          89 2026-08-25 07:42:18.140023+00:00
+..     ...                          ...               ...         ...              ...  ...                ...               ...        ...         ...                              ...
+582   XENE    Xenon Pharmaceuticals Inc     6492058338.00  2026-08-24            60.56  ...               0.00             -1.17        NaN          89 2026-08-25 07:42:18.140023+00:00
+583   XMTR                  Xometry Inc     5163624000.00  2026-08-24            84.58  ...               0.00             -0.10        NaN          89 2026-08-25 07:42:18.140023+00:00
+584     XP                       Xp Inc     8705049016.00  2026-08-24            17.07  ...               0.00              0.00        NaN          89 2026-08-25 07:42:18.140023+00:00
+585   ZBRA           Zebra Technologies    12451130502.00  2026-08-24           363.30  ...               0.00              2.72        NaN          89 2026-08-25 07:42:18.140023+00:00
+586   ZION       Zions Bancorporation N    10522948588.00  2026-08-24            67.87  ...               0.00              1.56        NaN          89 2026-08-25 07:42:18.140023+00:00
+
+[587 rows x 15 columns]
+2026-08-26 08:53:27 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 08:53:28 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 08:53:28 - WARNING - get_todays_data - The dataset contains missing columns
+2026-08-26 08:53:28 - INFO - get_todays_data - rows : 179
+2026-08-26 08:53:28 - INFO - get_todays_data - Columns : Index(['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose',
+       'frequency', 'quarter', 'baseline_date', 'historical_adjclose',
+       'dividend_per_share', 'dividend_status', 'raw_payout',
+       'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change',
+       'watchlist_status', 'three_year_gain', 'five_year_gain',
+       'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct',
+       'ten_year_gain_pct', 'action_signal', 'created_at'],
+      dtype='str')
+2026-08-26 08:53:28 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-26 08:53:28 - INFO - get_todays_data -     ticker                                    name        market_cap latest_date  ... five_year_gain_pct ten_year_gain_pct                action_signal                       created_at
+0     AAON                                Aaon Inc     8559773695.00  2026-08-19  ...               2.47              4.94                         HOLD 2026-08-21 09:25:48.637125+00:00
+1     AAPL                               Apple Inc  4802031044200.00  2026-08-19  ...               1.64              3.28  SELL_PARTIAL_STAGE_3_20_PCT 2026-08-21 09:25:48.637125+00:00
+2      ADI                      Analog Devices Inc   184800822976.00  2026-08-19  ...               5.89             11.79                         HOLD 2026-08-21 09:25:48.637125+00:00
+3      ADP           Automatic Data Processing Inc   101554961488.00  2026-08-19  ...              12.26             24.53  SELL_PARTIAL_STAGE_2_30_PCT 2026-08-21 09:25:48.637125+00:00
+4     AEIS          Advanced Energy Industries Inc    10862696559.00  2026-08-19  ...               0.68              1.36                         HOLD 2026-08-21 09:25:48.637125+00:00
+..     ...                                     ...               ...         ...  ...                ...               ...                          ...                              ...
+174    WMT                             Walmart Inc   904913180715.00  2026-08-19  ...              17.32             34.65                         HOLD 2026-08-21 09:25:48.637125+00:00
+175   WSBC                            Wesbanco Inc     3878000179.00  2026-08-19  ...              18.46             36.93  SELL_PARTIAL_STAGE_1_30_PCT 2026-08-21 09:25:48.637125+00:00
+176   WTFC                      Wintrust Financial    10957562440.00  2026-08-19  ...               7.17             14.34                         HOLD 2026-08-21 09:25:48.637125+00:00
+177    WTW  Willis Towers Watson Public Limited Co    27480583097.00  2026-08-19  ...               5.72             11.45  SELL_PARTIAL_STAGE_3_20_PCT 2026-08-21 09:25:48.637125+00:00
+178    XEL                         Xcel Energy Inc    49670007541.00  2026-08-19  ...              14.86             29.72                         HOLD 2026-08-21 09:25:48.637125+00:00
+
+[179 rows x 25 columns]
+2026-08-26 09:35:25 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 09:35:25 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 09:35:32 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 09:35:32 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 09:35:32 - INFO - get_todays_data - rows : 587
+2026-08-26 09:35:32 - INFO - get_todays_data - Columns: True
+2026-08-26 09:35:32 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 09:35:33 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 09:35:33 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 09:35:33 - INFO - get_todays_data - rows : 179
+2026-08-26 09:35:33 - INFO - get_todays_data - Columns: True
+2026-08-26 09:37:00 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 09:37:00 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 09:37:06 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 09:37:06 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 09:37:06 - INFO - get_todays_data - rows : 587
+2026-08-26 09:37:06 - INFO - get_todays_data - Columns: True
+2026-08-26 09:37:06 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 09:37:06 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 09:37:06 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 09:37:06 - INFO - get_todays_data - rows : 179
+2026-08-26 09:37:06 - INFO - get_todays_data - Columns: True
+2026-08-26 09:38:07 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 09:38:07 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 09:38:11 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 09:38:15 - WARNING - get_todays_data - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:25:23 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:25:23 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:25:29 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:25:29 - WARNING - get_todays_data - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:25:54 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:25:54 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:26:00 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:26:00 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 12:26:00 - INFO - get_todays_data - rows : 587
+2026-08-26 12:26:00 - INFO - get_todays_data - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 12:26:00 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:26:01 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:26:01 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 12:26:01 - INFO - get_todays_data - rows : 179
+2026-08-26 12:26:01 - INFO - get_todays_data - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-08-26 12:26:27 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:26:27 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:26:34 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:26:34 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 12:26:34 - INFO - get_todays_data - rows : 587
+2026-08-26 12:26:34 - INFO - get_todays_data - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 12:26:34 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:26:34 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:26:34 - WARNING - get_todays_data - Number of columns don't match. Model has: 25 Final dataframe has: 0
+2026-08-26 12:29:50 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:29:50 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:29:50 - INFO - get_todays_data - 
+Investigating the target date:::::
+2026-08-26 12:29:50 - INFO - get_todays_data - Expected Date:2026-08-19
+2026-08-26 12:29:56 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:29:56 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 12:29:56 - INFO - get_todays_data - rows : 587
+2026-08-26 12:29:56 - INFO - get_todays_data - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 12:29:56 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:29:56 - INFO - get_todays_data - 
+Investigating the target date:::::
+2026-08-26 12:29:56 - INFO - get_todays_data - Expected Date:2026-08-20
+2026-08-26 12:29:56 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:29:56 - WARNING - get_todays_data - Number of columns don't match. Model has: 25 Final dataframe has: 0
+2026-08-26 12:30:20 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:30:20 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:30:20 - INFO - get_todays_data - 
+Investigating the target date:::::
+2026-08-26 12:30:20 - INFO - get_todays_data - Expected Date:2026-08-24
+2026-08-26 12:30:26 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:30:26 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 12:30:26 - INFO - get_todays_data - rows : 587
+2026-08-26 12:30:26 - INFO - get_todays_data - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 12:30:26 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:30:26 - INFO - get_todays_data - 
+Investigating the target date:::::
+2026-08-26 12:30:26 - INFO - get_todays_data - Expected Date:2026-08-24
+2026-08-26 12:30:26 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:30:26 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 12:30:26 - INFO - get_todays_data - rows : 179
+2026-08-26 12:30:26 - INFO - get_todays_data - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-08-26 12:31:14 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:31:14 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:31:14 - INFO - get_todays_data - Expected Date:2026-08-24
+2026-08-26 12:31:20 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:31:20 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 12:31:20 - INFO - get_todays_data - rows : 587
+2026-08-26 12:31:20 - INFO - get_todays_data - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 12:31:20 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-26 12:31:20 - INFO - get_todays_data - Expected Date:2026-08-24
+2026-08-26 12:31:21 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-26 12:31:21 - INFO - get_todays_data - The data matches expected columns and records
+2026-08-26 12:31:21 - INFO - get_todays_data - rows : 179
+2026-08-26 12:31:21 - INFO - get_todays_data - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-08-26 12:38:30 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:38:30 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:38:30 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 12:38:36 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:38:36 - WARNING - get_data_for_date - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:41:28 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:41:28 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:41:28 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 12:41:34 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:41:34 - WARNING - get_data_for_date - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:43:13 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:43:13 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:43:13 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 12:43:19 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:43:19 - WARNING - get_data_for_date - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:44:00 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:44:00 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:44:00 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 12:44:05 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:44:05 - WARNING - get_data_for_date - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:45:04 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:45:04 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:45:04 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 12:45:09 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:45:09 - WARNING - get_data_for_date - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:47:40 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:47:40 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:47:40 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 12:47:46 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:47:46 - WARNING - get_data_for_date - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:49:48 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:49:48 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:49:48 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 12:49:53 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:49:53 - WARNING - get_data_for_date - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:50:30 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:50:30 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:50:30 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 12:50:35 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:50:35 - WARNING - get_data_for_date - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-26 12:52:53 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:52:53 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:52:53 - INFO - get_data_for_date - Expected Date:2026-08-24
+2026-08-26 12:52:59 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:52:59 - INFO - get_data_for_date - The data matches expected columns and records
+2026-08-26 12:52:59 - INFO - get_data_for_date - rows : 587
+2026-08-26 12:52:59 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 12:52:59 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:52:59 - INFO - get_data_for_date - Expected Date:2026-08-24
+2026-08-26 12:53:00 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:53:00 - INFO - get_data_for_date - The data matches expected columns and records
+2026-08-26 12:53:00 - INFO - get_data_for_date - rows : 179
+2026-08-26 12:53:00 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-08-26 12:53:17 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 12:53:17 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:53:17 - INFO - get_data_for_date - Expected Date:2026-08-24
+2026-08-26 12:53:23 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:53:23 - INFO - get_data_for_date - The data matches expected columns and records
+2026-08-26 12:53:23 - INFO - get_data_for_date - rows : 587
+2026-08-26 12:53:23 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 12:53:23 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 12:53:23 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 12:53:23 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 12:53:23 - WARNING - get_data_for_date - Number of columns don't match. Model has: 25 Final dataframe has: 0
+2026-08-26 13:03:42 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 13:03:42 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 13:03:42 - INFO - get_data_for_date - Expected Date:2026-08-24
+2026-08-26 13:03:48 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 13:03:48 - INFO - get_data_for_date - The data matches expected columns and records
+2026-08-26 13:03:48 - INFO - get_data_for_date - rows : 587
+2026-08-26 13:03:48 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 13:03:48 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 13:03:48 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 13:03:48 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 13:03:48 - WARNING - get_data_for_date - Number of columns don't match. Model has: 25 Final dataframe has: 0
+2026-08-26 13:07:23 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 13:07:23 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 13:07:23 - INFO - get_data_for_date - Expected Date:2026-08-24
+2026-08-26 13:07:29 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 13:07:29 - WARNING - get_data_for_date - Number of columns don't match. Model has: 0 Final dataframe has: 15
+2026-08-26 13:07:29 - INFO - get_data_for_date - The data matches expected columns and records
+2026-08-26 13:07:29 - INFO - get_data_for_date - rows : 587
+2026-08-26 13:07:29 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 13:07:29 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 13:07:29 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 13:07:29 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 13:12:31 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-26 13:12:31 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 13:12:31 - INFO - get_data_for_date - Expected Date:2026-08-24
+2026-08-26 13:12:37 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 13:12:37 - INFO - get_data_for_date - The data matches expected columns and records
+2026-08-26 13:12:37 - INFO - get_data_for_date - rows : 587
+2026-08-26 13:12:37 - INFO - get_data_for_date - Columns: ['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'baseline_date', 'historical_adjclose', 'price_diff', 'pct_change', 'watchlist_status', 'dividend_per_share', 'earnings_pershare', 'raw_payout', 'actual_days', 'created_at']
+2026-08-26 13:12:37 - INFO - get_data_for_date - STARTING: Getting today's data===
+2026-08-26 13:12:37 - INFO - get_data_for_date - Expected Date:2026-08-20
+2026-08-26 13:12:37 - INFO - get_data_for_date - 
+Validating the final dataframe===
+2026-08-26 13:12:37 - WARNING - get_data_for_date - Data structure is valid but no records return
+2026-08-26 13:12:37 - WARNING - get_data_for_date - Columns :['ticker', 'name', 'market_cap', 'latest_date', 'current_adjclose', 'frequency', 'quarter', 'baseline_date', 'historical_adjclose', 'dividend_per_share', 'dividend_status', 'raw_payout', 'dividend_yield_pct', 'actual_days', 'price_diff', 'pct_change', 'watchlist_status', 'three_year_gain', 'five_year_gain', 'ten_year_gain', 'three_year_gain_pct', 'five_year_gain_pct', 'ten_year_gain_pct', 'action_signal', 'created_at']
+2026-08-26 13:12:37 - WARNING - get_data_for_date - rows : 0

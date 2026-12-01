@@ -1,0 +1,5 @@
+2026-09-16 10:01:48 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-09-16 10:01:48 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-09-16 10:01:48 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-09-16 10:01:48 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-09-16 10:01:48 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created

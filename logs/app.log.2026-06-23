@@ -1,0 +1,506 @@
+2026-06-23 08:24:08 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 08:24:08 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 08:24:09 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 08:24:09 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-23 08:24:09 - INFO - get_price_data - Data Quality Passed: Missing data is 0.0%. Loading fule file from the disk...
+2026-06-23 08:24:09 - INFO - get_price_data -  Fetching fresh daily stock prices from API...
+2026-06-23 08:24:09 - INFO - validate_tickers - Pandera validation successfully passed
+2026-06-23 08:24:09 - INFO - validate_tickers - Final validated dataset: 300 rows after dropping NaNs
+2026-06-23 08:24:09 - INFO - count_nyse_trading_days - Counting trading days from 2025-01-01 to 2026-07-10 | inclusive=True | calendar=NYSE
+2026-06-23 08:24:10 - INFO - count_nyse_trading_days - Final trading days count: 380
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ====  1 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ====  2 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ====  3 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ====  4 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ====  5 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ====  6 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ====  7 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ====  8 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ====  9 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 10 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 11 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 12 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 13 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 14 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 15 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 16 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 17 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 18 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 19 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 20 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 21 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 22 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 23 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 24 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 25 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 26 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 27 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 28 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 29 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - Generated Batch ==== 30 | Size: 10
+2026-06-23 08:24:10 - INFO - generate_batches - COMPLETED: Generated 30 batches
+2026-06-23 08:24:10 - INFO - fetch_adjusted_close - Starting download for 30 batches...
+
+2026-06-23 08:24:16 - INFO - fetch_adjusted_close -  Batch 1 succesful
+2026-06-23 08:24:24 - INFO - fetch_adjusted_close -  Batch 2 succesful
+2026-06-23 08:24:37 - INFO - fetch_adjusted_close -  Batch 3 succesful
+2026-06-23 08:24:45 - INFO - fetch_adjusted_close -  Batch 4 succesful
+2026-06-23 08:24:52 - INFO - fetch_adjusted_close -  Batch 5 succesful
+2026-06-23 08:25:00 - INFO - fetch_adjusted_close -  Batch 6 succesful
+2026-06-23 08:25:06 - INFO - fetch_adjusted_close -  Batch 7 succesful
+2026-06-23 08:25:13 - INFO - fetch_adjusted_close -  Batch 8 succesful
+2026-06-23 08:25:20 - INFO - fetch_adjusted_close -  Batch 9 succesful
+2026-06-23 08:25:34 - INFO - fetch_adjusted_close -  Batch 10 succesful
+2026-06-23 08:25:40 - INFO - fetch_adjusted_close -  Batch 11 succesful
+2026-06-23 08:25:48 - INFO - fetch_adjusted_close -  Batch 12 succesful
+2026-06-23 08:25:55 - INFO - fetch_adjusted_close -  Batch 13 succesful
+2026-06-23 08:26:01 - INFO - fetch_adjusted_close -  Batch 14 succesful
+2026-06-23 08:26:07 - INFO - fetch_adjusted_close -  Batch 15 succesful
+2026-06-23 08:26:15 - INFO - fetch_adjusted_close -  Batch 16 succesful
+2026-06-23 08:26:23 - INFO - fetch_adjusted_close -  Batch 17 succesful
+2026-06-23 08:26:31 - INFO - fetch_adjusted_close -  Batch 18 succesful
+2026-06-23 08:26:39 - INFO - fetch_adjusted_close -  Batch 19 succesful
+2026-06-23 08:26:45 - INFO - fetch_adjusted_close -  Batch 20 succesful
+2026-06-23 08:26:53 - INFO - fetch_adjusted_close -  Batch 21 succesful
+2026-06-23 08:26:59 - INFO - fetch_adjusted_close -  Batch 22 succesful
+2026-06-23 08:27:06 - INFO - fetch_adjusted_close -  Batch 23 succesful
+2026-06-23 08:27:15 - INFO - fetch_adjusted_close -  Batch 24 succesful
+2026-06-23 08:27:23 - INFO - fetch_adjusted_close -  Batch 25 succesful
+2026-06-23 08:27:30 - INFO - fetch_adjusted_close -  Batch 26 succesful
+2026-06-23 08:27:37 - INFO - fetch_adjusted_close -  Batch 27 succesful
+2026-06-23 08:27:45 - INFO - fetch_adjusted_close -  Batch 28 succesful
+2026-06-23 08:27:52 - INFO - fetch_adjusted_close -  Batch 29 succesful
+2026-06-23 08:27:58 - INFO - fetch_adjusted_close -  Batch 30 succesful
+2026-06-23 08:28:01 - INFO - fetch_adjusted_close - 
+== COMPLETED! 3
+2026-06-23 08:28:01 - INFO - fetch_adjusted_close - 
+ Donwload Completed
+2026-06-23 08:28:01 - INFO - fetch_adjusted_close -  Successful batches: 30/30
+2026-06-23 08:28:01 - INFO - validating_clean_tickers - VALIDATION OF TICKER ADJUST CLOSE COMPLETED
+2026-06-23 08:28:01 - INFO - save_pipeline_state - Pipeline state updated to: PARTIAL_NAN
+2026-06-23 08:28:01 - INFO - get_price_data -  Saving fresh data to C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\daily_price_list.csv
+2026-06-23 08:28:01 - INFO - get_price_data - Pipeline Executed successfuly. FRESH Stock Price Data is READY
+2026-06-23 08:33:29 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 08:33:29 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 08:33:29 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 08:33:29 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-23 08:33:29 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-06-23 09:28:01 UTC
+2026-06-23 08:33:29 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-06-23 09:05:29 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:05:29 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:05:29 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:05:29 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 09:05:29 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 09:05:29 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 09:05:29 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-23 09:05:29 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-23 09:05:29 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-23 09:05:29 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-06-23 09:28:01 UTC
+2026-06-23 09:05:29 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-06-23 09:05:29 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-23 09:05:29 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-23 09:05:29 - ERROR - <module> - Merging FAILED: The dataframe has less than 300 rows which represent less than 100n tickers
+2026-06-23 09:08:12 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:08:12 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:08:12 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:08:12 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 09:08:12 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 09:08:12 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 09:08:12 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-23 09:08:12 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-23 09:08:12 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-23 09:08:12 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-06-23 09:28:01 UTC
+2026-06-23 09:08:12 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-06-23 09:08:12 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-23 09:08:12 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-23 09:08:12 - ERROR - <module> - Merging FAILED: The dataframe has less than 300 rows which represent less than 100n tickers
+2026-06-23 09:09:23 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:09:23 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:09:23 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:09:23 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 09:09:23 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 09:09:23 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 09:09:23 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-23 09:09:23 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-23 09:09:23 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-23 09:09:23 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-06-23 09:28:01 UTC
+2026-06-23 09:09:23 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-06-23 09:09:23 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-23 09:09:23 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-23 09:09:23 - ERROR - <module> - Merging FAILED: 0
+2026-06-23 09:10:07 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:10:07 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:10:07 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:10:07 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 09:10:07 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 09:10:07 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 09:10:07 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-23 09:10:07 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-23 09:10:07 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-23 09:10:07 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-06-23 09:28:01 UTC
+2026-06-23 09:10:07 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-06-23 09:10:07 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-23 09:10:07 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-23 09:10:07 - ERROR - <module> - Merging FAILED: The dataframe has less than 300 rows which represent less than 100n tickers
+2026-06-23 09:11:17 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:11:17 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:11:17 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:11:17 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 09:11:17 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 09:11:17 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 09:11:17 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-23 09:11:17 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-23 09:11:17 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-23 09:11:17 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-06-23 09:28:01 UTC
+2026-06-23 09:11:17 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-06-23 09:11:17 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-23 09:11:17 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-23 09:11:17 - ERROR - <module> - Merging FAILED: The dataframe has less than 300 rows which represent less than 100n tickers
+2026-06-23 09:11:42 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:11:42 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:11:42 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:11:42 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 09:11:42 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 09:11:42 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 09:11:42 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-23 09:11:42 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-23 09:11:42 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-23 09:11:42 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-06-23 09:28:01 UTC
+2026-06-23 09:11:42 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-06-23 09:11:42 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-23 09:11:42 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-23 09:11:42 - ERROR - <module> - Merging FAILED: The dataframe has less than 300 rows which represent less than 100n tickers
+2026-06-23 09:13:47 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:13:47 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:13:47 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:13:47 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 09:13:47 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 09:13:47 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 09:13:47 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-23 09:13:47 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-23 09:13:47 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-23 09:13:47 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-06-23 09:28:01 UTC
+2026-06-23 09:13:47 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-06-23 09:13:47 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-23 09:13:47 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-23 09:13:47 - INFO - validating_stock_table -  VALIDATION OF STOCK TABLE COMPLETE
+2026-06-23 09:13:47 - INFO - get_stock_table - Stock Table Executed Successfuly. FRESH Stock Table Data READY.
+2026-06-23 09:13:49 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:13:49 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:13:49 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:13:49 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-23 09:14:23 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:14:23 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:14:23 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:14:23 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-23 09:14:56 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-23 09:14:56 - INFO - <module> - ====Starting to merge all four files===
+2026-06-23 09:14:56 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:14:56 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-23 09:15:07 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-23 09:15:07 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-23 09:15:07 - INFO - get_classified_ticker_df - Cache missing or stale. Rebuilding classification dataset.
+2026-06-23 09:15:07 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-23 09:15:07 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-23 09:15:07 - INFO - classify_stock_table - 
+==================Dividend status row counts===============
+2026-06-23 09:15:07 - INFO - classify_stock_table - dividend_status
+dividend_payer       398
+no_dividend_payer    202
+Name: count, dtype: int64
+2026-06-23 09:15:07 - INFO - classify_stock_table - Unique ticker counts by dividend status:
+2026-06-23 09:15:07 - INFO - classify_stock_table - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-06-23 09:15:07 - INFO - validated_segmented_tickers -  VALIDATION OF CLASSIFICATION TABLE COMPLETE
+2026-06-23 09:15:49 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-06-23 09:15:49 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 09:15:49 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 09:15:49 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 09:15:49 - INFO - fetch_raw_data - Fetching last 63 trading days: 2026-03-24 to 2026-06-23
+2026-06-23 09:15:49 - INFO - fetch_raw_data - Note: end date 2026-06-23 may not be available yet if market is open or data unpublished
+2026-06-23 09:15:49 - INFO - fetch_raw_data - Processing=======Batch 1
+2026-06-23 09:15:55 - INFO - fetch_raw_data - Batch 1: successful on attempt 1
+2026-06-23 09:15:56 - INFO - fetch_raw_data - Processing=======Batch 2
+2026-06-23 09:16:01 - INFO - fetch_raw_data - Batch 2: successful on attempt 1
+2026-06-23 09:16:02 - INFO - fetch_raw_data - Processing=======Batch 3
+2026-06-23 09:16:08 - INFO - fetch_raw_data - Batch 3: successful on attempt 1
+2026-06-23 09:16:09 - INFO - fetch_raw_data - Processing=======Batch 4
+2026-06-23 09:16:15 - INFO - fetch_raw_data - Batch 4: successful on attempt 1
+2026-06-23 09:16:16 - INFO - fetch_raw_data - Processing=======Batch 5
+2026-06-23 09:16:21 - INFO - fetch_raw_data - Batch 5: successful on attempt 1
+2026-06-23 09:16:22 - INFO - fetch_raw_data - Processing=======Batch 6
+2026-06-23 09:16:28 - INFO - fetch_raw_data - Batch 6: successful on attempt 1
+2026-06-23 09:16:29 - INFO - fetch_raw_data - Processing=======Batch 7
+2026-06-23 09:16:35 - INFO - fetch_raw_data - Batch 7: successful on attempt 1
+2026-06-23 09:16:36 - INFO - fetch_raw_data - Processing=======Batch 8
+2026-06-23 09:16:41 - INFO - fetch_raw_data - Batch 8: successful on attempt 1
+2026-06-23 09:16:42 - INFO - fetch_raw_data - Processing=======Batch 9
+2026-06-23 09:16:49 - INFO - fetch_raw_data - Batch 9: successful on attempt 1
+2026-06-23 09:16:50 - INFO - fetch_raw_data - Processing=======Batch 10
+2026-06-23 09:16:56 - INFO - fetch_raw_data - Batch 10: successful on attempt 1
+2026-06-23 09:16:57 - INFO - fetch_raw_data - Processing=======Batch 11
+2026-06-23 09:17:03 - INFO - fetch_raw_data - Batch 11: successful on attempt 1
+2026-06-23 09:17:04 - INFO - fetch_raw_data - Processing=======Batch 12
+2026-06-23 09:17:09 - INFO - fetch_raw_data - Batch 12: successful on attempt 1
+2026-06-23 09:17:10 - INFO - fetch_raw_data - Processing=======Batch 13
+2026-06-23 09:17:16 - INFO - fetch_raw_data - Batch 13: successful on attempt 1
+2026-06-23 09:17:17 - INFO - fetch_raw_data - Processing=======Batch 14
+2026-06-23 09:17:22 - INFO - fetch_raw_data - Batch 14: successful on attempt 1
+2026-06-23 09:17:23 - INFO - fetch_raw_data - Processing=======Batch 15
+2026-06-23 09:17:29 - INFO - fetch_raw_data - Batch 15: successful on attempt 1
+2026-06-23 09:17:30 - INFO - fetch_raw_data - Processing=======Batch 16
+2026-06-23 09:17:35 - INFO - fetch_raw_data - Batch 16: successful on attempt 1
+2026-06-23 09:17:36 - INFO - fetch_raw_data - Processing=======Batch 17
+2026-06-23 09:17:42 - INFO - fetch_raw_data - Batch 17: successful on attempt 1
+2026-06-23 09:17:43 - INFO - fetch_raw_data - Processing=======Batch 18
+2026-06-23 09:17:48 - INFO - fetch_raw_data - Batch 18: successful on attempt 1
+2026-06-23 09:17:49 - INFO - fetch_raw_data - Processing=======Batch 19
+2026-06-23 09:17:55 - INFO - fetch_raw_data - Batch 19: successful on attempt 1
+2026-06-23 09:17:56 - INFO - fetch_raw_data - Processing=======Batch 20
+2026-06-23 09:18:02 - INFO - fetch_raw_data - Batch 20: successful on attempt 1
+2026-06-23 09:18:03 - INFO - fetch_raw_data - Processing=======Batch 21
+2026-06-23 09:18:08 - INFO - fetch_raw_data - Batch 21: successful on attempt 1
+2026-06-23 09:18:09 - INFO - fetch_raw_data - Processing=======Batch 22
+2026-06-23 09:18:15 - INFO - fetch_raw_data - Batch 22: successful on attempt 1
+2026-06-23 09:18:16 - INFO - fetch_raw_data - Processing=======Batch 23
+2026-06-23 09:18:23 - INFO - fetch_raw_data - Batch 23: successful on attempt 1
+2026-06-23 09:18:24 - INFO - fetch_raw_data - Processing=======Batch 24
+2026-06-23 09:18:29 - INFO - fetch_raw_data - Batch 24: successful on attempt 1
+2026-06-23 09:18:30 - INFO - fetch_raw_data - Processing=======Batch 25
+2026-06-23 09:18:36 - INFO - fetch_raw_data - Batch 25: successful on attempt 1
+2026-06-23 09:18:37 - INFO - fetch_raw_data - Processing=======Batch 26
+2026-06-23 09:18:42 - INFO - fetch_raw_data - Batch 26: successful on attempt 1
+2026-06-23 09:18:43 - INFO - fetch_raw_data - Processing=======Batch 27
+2026-06-23 09:18:49 - INFO - fetch_raw_data - Batch 27: successful on attempt 1
+2026-06-23 09:18:50 - INFO - fetch_raw_data - Processing=======Batch 28
+2026-06-23 09:18:55 - INFO - fetch_raw_data - Batch 28: successful on attempt 1
+2026-06-23 09:18:56 - INFO - fetch_raw_data - Processing=======Batch 29
+2026-06-23 09:19:02 - INFO - fetch_raw_data - Batch 29: successful on attempt 1
+2026-06-23 09:19:03 - INFO - fetch_raw_data - Processing=======Batch 30
+2026-06-23 09:19:08 - INFO - fetch_raw_data - Batch 30: successful on attempt 1
+2026-06-23 09:19:09 - INFO - fetch_raw_data - Glueing all batches together.......
+2026-06-23 09:19:09 - INFO - fetch_raw_data - fetch_raw_data completed → 18598 rows, 300 unique tickers
+2026-06-23 09:19:09 - INFO - validate_data_out - VALIDATION OF HISTORICAL DATA COMPLETE
+2026-06-23 09:19:10 - INFO - get_historical_data - Pipeline Executed successfully. Historical Data is ready
+2026-06-23 09:19:10 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-23 09:19:10 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-06-23 09:19:10 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-06-23 09:19:10 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-06-23 09:19:10 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-06-23 09:19:10 - INFO - price_change_calculation -                     name ticker    market_cap        date  adj_close  dividend_per_share  quarter  year  earnings_pershare    dividend_status
+0                 Nvidia   NVDA  4.505463e+12  2026-06-18     210.69                0.25        2  2026               2.39     dividend_payer
+1                 Nvidia   NVDA  4.505463e+12  2026-06-22     208.65                0.25        2  2026               2.39     dividend_payer
+2              Apple Inc   AAPL  4.083119e+12  2026-06-18     298.01                0.26        1  2026               2.01     dividend_payer
+3              Apple Inc   AAPL  4.083119e+12  2026-06-22     297.01                0.26        1  2026               2.01     dividend_payer
+4           Alphabet Inc   GOOG  3.898848e+12  2026-06-18     367.46                0.22        2  2026               5.12     dividend_payer
+..                   ...    ...           ...         ...        ...                 ...      ...   ...                ...                ...
+595       Nrg Energy Inc    NRG  3.291436e+10  2026-06-22     138.91                0.47        1  2026               0.52     dividend_payer
+596  Axon Enterprise Inc   AXON  3.287856e+10  2026-06-18     423.40                0.00        2  2026               2.05  no_dividend_payer
+597  Axon Enterprise Inc   AXON  3.287856e+10  2026-06-22     410.03                0.00        2  2026               2.05  no_dividend_payer
+598          Coupang Inc   CPNG  3.236819e+10  2026-06-18      18.00                0.00        2  2026              -0.15  no_dividend_payer
+599          Coupang Inc   CPNG  3.236819e+10  2026-06-22      17.31                0.00        2  2026              -0.15  no_dividend_payer
+
+[600 rows x 10 columns]
+2026-06-23 09:23:59 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-06-23 09:23:59 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 09:23:59 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 09:23:59 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 09:24:00 - INFO - fetch_raw_data - Fetching last 63 trading days: 2026-03-24 to 2026-06-23
+2026-06-23 09:24:00 - INFO - fetch_raw_data - Note: end date 2026-06-23 may not be available yet if market is open or data unpublished
+2026-06-23 09:24:00 - INFO - fetch_raw_data - Processing=======Batch 1
+2026-06-23 09:24:05 - INFO - fetch_raw_data - Batch 1: successful on attempt 1
+2026-06-23 09:24:06 - INFO - fetch_raw_data - Processing=======Batch 2
+2026-06-23 09:24:14 - INFO - fetch_raw_data - Batch 2: successful on attempt 1
+2026-06-23 09:24:15 - INFO - fetch_raw_data - Processing=======Batch 3
+2026-06-23 09:24:20 - INFO - fetch_raw_data - Batch 3: successful on attempt 1
+2026-06-23 09:24:21 - INFO - fetch_raw_data - Processing=======Batch 4
+2026-06-23 09:24:27 - INFO - fetch_raw_data - Batch 4: successful on attempt 1
+2026-06-23 09:24:28 - INFO - fetch_raw_data - Processing=======Batch 5
+2026-06-23 09:24:34 - INFO - fetch_raw_data - Batch 5: successful on attempt 1
+2026-06-23 09:24:35 - INFO - fetch_raw_data - Processing=======Batch 6
+2026-06-23 09:24:41 - INFO - fetch_raw_data - Batch 6: successful on attempt 1
+2026-06-23 09:24:42 - INFO - fetch_raw_data - Processing=======Batch 7
+2026-06-23 09:24:48 - INFO - fetch_raw_data - Batch 7: successful on attempt 1
+2026-06-23 09:24:49 - INFO - fetch_raw_data - Processing=======Batch 8
+2026-06-23 09:24:54 - INFO - fetch_raw_data - Batch 8: successful on attempt 1
+2026-06-23 09:24:55 - INFO - fetch_raw_data - Processing=======Batch 9
+2026-06-23 09:25:01 - INFO - fetch_raw_data - Batch 9: successful on attempt 1
+2026-06-23 09:25:02 - INFO - fetch_raw_data - Processing=======Batch 10
+2026-06-23 09:25:09 - INFO - fetch_raw_data - Batch 10: successful on attempt 1
+2026-06-23 09:25:10 - INFO - fetch_raw_data - Processing=======Batch 11
+2026-06-23 09:25:16 - INFO - fetch_raw_data - Batch 11: successful on attempt 1
+2026-06-23 09:25:17 - INFO - fetch_raw_data - Processing=======Batch 12
+2026-06-23 09:25:22 - INFO - fetch_raw_data - Batch 12: successful on attempt 1
+2026-06-23 09:25:23 - INFO - fetch_raw_data - Processing=======Batch 13
+2026-06-23 09:25:28 - INFO - fetch_raw_data - Batch 13: successful on attempt 1
+2026-06-23 09:25:29 - INFO - fetch_raw_data - Processing=======Batch 14
+2026-06-23 09:25:35 - INFO - fetch_raw_data - Batch 14: successful on attempt 1
+2026-06-23 09:25:36 - INFO - fetch_raw_data - Processing=======Batch 15
+2026-06-23 09:25:42 - INFO - fetch_raw_data - Batch 15: successful on attempt 1
+2026-06-23 09:25:43 - INFO - fetch_raw_data - Processing=======Batch 16
+2026-06-23 09:25:48 - INFO - fetch_raw_data - Batch 16: successful on attempt 1
+2026-06-23 09:25:49 - INFO - fetch_raw_data - Processing=======Batch 17
+2026-06-23 09:25:55 - INFO - fetch_raw_data - Batch 17: successful on attempt 1
+2026-06-23 09:25:56 - INFO - fetch_raw_data - Processing=======Batch 18
+2026-06-23 09:26:01 - INFO - fetch_raw_data - Batch 18: successful on attempt 1
+2026-06-23 09:26:02 - INFO - fetch_raw_data - Processing=======Batch 19
+2026-06-23 09:26:08 - INFO - fetch_raw_data - Batch 19: successful on attempt 1
+2026-06-23 09:26:09 - INFO - fetch_raw_data - Processing=======Batch 20
+2026-06-23 09:26:14 - INFO - fetch_raw_data - Batch 20: successful on attempt 1
+2026-06-23 09:26:15 - INFO - fetch_raw_data - Processing=======Batch 21
+2026-06-23 09:26:21 - INFO - fetch_raw_data - Batch 21: successful on attempt 1
+2026-06-23 09:26:22 - INFO - fetch_raw_data - Processing=======Batch 22
+2026-06-23 09:26:27 - INFO - fetch_raw_data - Batch 22: successful on attempt 1
+2026-06-23 09:26:28 - INFO - fetch_raw_data - Processing=======Batch 23
+2026-06-23 09:26:34 - INFO - fetch_raw_data - Batch 23: successful on attempt 1
+2026-06-23 09:26:35 - INFO - fetch_raw_data - Processing=======Batch 24
+2026-06-23 09:26:40 - INFO - fetch_raw_data - Batch 24: successful on attempt 1
+2026-06-23 09:26:41 - INFO - fetch_raw_data - Processing=======Batch 25
+2026-06-23 09:26:47 - INFO - fetch_raw_data - Batch 25: successful on attempt 1
+2026-06-23 09:26:48 - INFO - fetch_raw_data - Processing=======Batch 26
+2026-06-23 09:26:54 - INFO - fetch_raw_data - Batch 26: successful on attempt 1
+2026-06-23 09:26:55 - INFO - fetch_raw_data - Processing=======Batch 27
+2026-06-23 09:27:01 - INFO - fetch_raw_data - Batch 27: successful on attempt 1
+2026-06-23 09:27:02 - INFO - fetch_raw_data - Processing=======Batch 28
+2026-06-23 09:27:07 - INFO - fetch_raw_data - Batch 28: successful on attempt 1
+2026-06-23 09:27:08 - INFO - fetch_raw_data - Processing=======Batch 29
+2026-06-23 09:27:25 - INFO - fetch_raw_data - Batch 29: successful on attempt 1
+2026-06-23 09:27:26 - INFO - fetch_raw_data - Processing=======Batch 30
+2026-06-23 09:27:31 - INFO - fetch_raw_data - Batch 30: successful on attempt 1
+2026-06-23 09:27:32 - INFO - fetch_raw_data - Glueing all batches together.......
+2026-06-23 09:27:32 - INFO - fetch_raw_data - fetch_raw_data completed → 18598 rows, 300 unique tickers
+2026-06-23 09:27:32 - INFO - validate_data_out - VALIDATION OF HISTORICAL DATA COMPLETE
+2026-06-23 09:27:41 - INFO - get_historical_data - Pipeline Executed successfully. Historical Data is ready
+2026-06-23 09:27:41 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-23 09:27:41 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-06-23 09:27:41 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-06-23 09:27:41 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-06-23 09:27:41 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-06-23 09:27:41 - INFO - price_change_calculation -                     name ticker    market_cap        date  adj_close  dividend_per_share  quarter  year  earnings_pershare    dividend_status
+0                 Nvidia   NVDA  4.505463e+12  2026-06-18     210.69                0.25        2  2026               2.39     dividend_payer
+1                 Nvidia   NVDA  4.505463e+12  2026-06-22     208.65                0.25        2  2026               2.39     dividend_payer
+2              Apple Inc   AAPL  4.083119e+12  2026-06-18     298.01                0.26        1  2026               2.01     dividend_payer
+3              Apple Inc   AAPL  4.083119e+12  2026-06-22     297.01                0.26        1  2026               2.01     dividend_payer
+4           Alphabet Inc   GOOG  3.898848e+12  2026-06-18     367.46                0.22        2  2026               5.12     dividend_payer
+..                   ...    ...           ...         ...        ...                 ...      ...   ...                ...                ...
+595       Nrg Energy Inc    NRG  3.291436e+10  2026-06-22     138.91                0.47        1  2026               0.52     dividend_payer
+596  Axon Enterprise Inc   AXON  3.287856e+10  2026-06-18     423.40                0.00        2  2026               2.05  no_dividend_payer
+597  Axon Enterprise Inc   AXON  3.287856e+10  2026-06-22     410.03                0.00        2  2026               2.05  no_dividend_payer
+598          Coupang Inc   CPNG  3.236819e+10  2026-06-18      18.00                0.00        2  2026              -0.15  no_dividend_payer
+599          Coupang Inc   CPNG  3.236819e+10  2026-06-22      17.31                0.00        2  2026              -0.15  no_dividend_payer
+
+[600 rows x 10 columns]
+2026-06-23 10:01:04 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-06-23 10:01:05 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-23 10:01:05 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-23 10:01:05 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-23 10:01:05 - INFO - fetch_raw_data - Fetching last 63 trading days: 2026-03-24 to 2026-06-23
+2026-06-23 10:01:05 - INFO - fetch_raw_data - Note: end date 2026-06-23 may not be available yet if market is open or data unpublished
+2026-06-23 10:01:05 - INFO - fetch_raw_data - Processing=======Batch 1
+2026-06-23 10:01:10 - INFO - fetch_raw_data - Batch 1: successful on attempt 1
+2026-06-23 10:01:11 - INFO - fetch_raw_data - Processing=======Batch 2
+2026-06-23 10:01:19 - INFO - fetch_raw_data - Batch 2: successful on attempt 1
+2026-06-23 10:01:20 - INFO - fetch_raw_data - Processing=======Batch 3
+2026-06-23 10:01:26 - INFO - fetch_raw_data - Batch 3: successful on attempt 1
+2026-06-23 10:01:27 - INFO - fetch_raw_data - Processing=======Batch 4
+2026-06-23 10:01:33 - INFO - fetch_raw_data - Batch 4: successful on attempt 1
+2026-06-23 10:01:34 - INFO - fetch_raw_data - Processing=======Batch 5
+2026-06-23 10:01:40 - INFO - fetch_raw_data - Batch 5: successful on attempt 1
+2026-06-23 10:01:41 - INFO - fetch_raw_data - Processing=======Batch 6
+2026-06-23 10:01:46 - INFO - fetch_raw_data - Batch 6: successful on attempt 1
+2026-06-23 10:01:47 - INFO - fetch_raw_data - Processing=======Batch 7
+2026-06-23 10:01:53 - INFO - fetch_raw_data - Batch 7: successful on attempt 1
+2026-06-23 10:01:54 - INFO - fetch_raw_data - Processing=======Batch 8
+2026-06-23 10:02:01 - INFO - fetch_raw_data - Batch 8: successful on attempt 1
+2026-06-23 10:02:02 - INFO - fetch_raw_data - Processing=======Batch 9
+2026-06-23 10:02:08 - INFO - fetch_raw_data - Batch 9: successful on attempt 1
+2026-06-23 10:02:09 - INFO - fetch_raw_data - Processing=======Batch 10
+2026-06-23 10:02:15 - INFO - fetch_raw_data - Batch 10: successful on attempt 1
+2026-06-23 10:02:16 - INFO - fetch_raw_data - Processing=======Batch 11
+2026-06-23 10:02:22 - INFO - fetch_raw_data - Batch 11: successful on attempt 1
+2026-06-23 10:02:23 - INFO - fetch_raw_data - Processing=======Batch 12
+2026-06-23 10:02:28 - INFO - fetch_raw_data - Batch 12: successful on attempt 1
+2026-06-23 10:02:29 - INFO - fetch_raw_data - Processing=======Batch 13
+2026-06-23 10:02:36 - INFO - fetch_raw_data - Batch 13: successful on attempt 1
+2026-06-23 10:02:37 - INFO - fetch_raw_data - Processing=======Batch 14
+2026-06-23 10:02:43 - INFO - fetch_raw_data - Batch 14: successful on attempt 1
+2026-06-23 10:02:44 - INFO - fetch_raw_data - Processing=======Batch 15
+2026-06-23 10:02:52 - INFO - fetch_raw_data - Batch 15: successful on attempt 1
+2026-06-23 10:02:53 - INFO - fetch_raw_data - Processing=======Batch 16
+2026-06-23 10:03:01 - INFO - fetch_raw_data - Batch 16: successful on attempt 1
+2026-06-23 10:03:02 - INFO - fetch_raw_data - Processing=======Batch 17
+2026-06-23 10:03:09 - INFO - fetch_raw_data - Batch 17: successful on attempt 1
+2026-06-23 10:03:10 - INFO - fetch_raw_data - Processing=======Batch 18
+2026-06-23 10:03:16 - INFO - fetch_raw_data - Batch 18: successful on attempt 1
+2026-06-23 10:03:17 - INFO - fetch_raw_data - Processing=======Batch 19
+2026-06-23 10:03:23 - INFO - fetch_raw_data - Batch 19: successful on attempt 1
+2026-06-23 10:03:24 - INFO - fetch_raw_data - Processing=======Batch 20
+2026-06-23 10:03:33 - INFO - fetch_raw_data - Batch 20: successful on attempt 1
+2026-06-23 10:03:34 - INFO - fetch_raw_data - Processing=======Batch 21
+2026-06-23 10:03:40 - INFO - fetch_raw_data - Batch 21: successful on attempt 1
+2026-06-23 10:03:41 - INFO - fetch_raw_data - Processing=======Batch 22
+2026-06-23 10:03:48 - INFO - fetch_raw_data - Batch 22: successful on attempt 1
+2026-06-23 10:03:49 - INFO - fetch_raw_data - Processing=======Batch 23
+2026-06-23 10:03:55 - INFO - fetch_raw_data - Batch 23: successful on attempt 1
+2026-06-23 10:03:56 - INFO - fetch_raw_data - Processing=======Batch 24
+2026-06-23 10:04:03 - INFO - fetch_raw_data - Batch 24: successful on attempt 1
+2026-06-23 10:04:04 - INFO - fetch_raw_data - Processing=======Batch 25
+2026-06-23 10:04:11 - INFO - fetch_raw_data - Batch 25: successful on attempt 1
+2026-06-23 10:04:12 - INFO - fetch_raw_data - Processing=======Batch 26
+2026-06-23 10:04:18 - INFO - fetch_raw_data - Batch 26: successful on attempt 1
+2026-06-23 10:04:19 - INFO - fetch_raw_data - Processing=======Batch 27
+2026-06-23 10:04:25 - INFO - fetch_raw_data - Batch 27: successful on attempt 1
+2026-06-23 10:04:26 - INFO - fetch_raw_data - Processing=======Batch 28
+2026-06-23 10:04:33 - INFO - fetch_raw_data - Batch 28: successful on attempt 1
+2026-06-23 10:04:34 - INFO - fetch_raw_data - Processing=======Batch 29
+2026-06-23 10:04:40 - INFO - fetch_raw_data - Batch 29: successful on attempt 1
+2026-06-23 10:04:41 - INFO - fetch_raw_data - Processing=======Batch 30
+2026-06-23 10:04:50 - INFO - fetch_raw_data - Batch 30: successful on attempt 1
+2026-06-23 10:04:51 - INFO - fetch_raw_data - Glueing all batches together.......
+2026-06-23 10:04:51 - INFO - fetch_raw_data - fetch_raw_data completed → 18598 rows, 300 unique tickers
+2026-06-23 10:04:52 - INFO - validate_data_out - VALIDATION OF HISTORICAL DATA COMPLETE
+2026-06-23 10:04:52 - INFO - get_historical_data - Pipeline Executed successfully. Historical Data is ready
+2026-06-23 10:04:52 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-23 10:04:52 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-06-23 10:04:52 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-06-23 10:04:52 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-06-23 10:04:52 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-06-23 10:04:52 - INFO - price_change_calculation -                     name ticker    market_cap        date  adj_close  dividend_per_share  quarter  year  earnings_pershare    dividend_status
+0                 Nvidia   NVDA  4.505463e+12  2026-06-18     210.69                0.25        2  2026               2.39     dividend_payer
+1                 Nvidia   NVDA  4.505463e+12  2026-06-22     208.65                0.25        2  2026               2.39     dividend_payer
+2              Apple Inc   AAPL  4.083119e+12  2026-06-18     298.01                0.26        1  2026               2.01     dividend_payer
+3              Apple Inc   AAPL  4.083119e+12  2026-06-22     297.01                0.26        1  2026               2.01     dividend_payer
+4           Alphabet Inc   GOOG  3.898848e+12  2026-06-18     367.46                0.22        2  2026               5.12     dividend_payer
+..                   ...    ...           ...         ...        ...                 ...      ...   ...                ...                ...
+595       Nrg Energy Inc    NRG  3.291436e+10  2026-06-22     138.91                0.47        1  2026               0.52     dividend_payer
+596  Axon Enterprise Inc   AXON  3.287856e+10  2026-06-18     423.40                0.00        2  2026               2.05  no_dividend_payer
+597  Axon Enterprise Inc   AXON  3.287856e+10  2026-06-22     410.03                0.00        2  2026               2.05  no_dividend_payer
+598          Coupang Inc   CPNG  3.236819e+10  2026-06-18      18.00                0.00        2  2026              -0.15  no_dividend_payer
+599          Coupang Inc   CPNG  3.236819e+10  2026-06-22      17.31                0.00        2  2026              -0.15  no_dividend_payer
+
+[600 rows x 10 columns]
+2026-06-23 10:44:28 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-23 10:44:28 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-23 10:44:28 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-06-23 10:44:28 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-06-23 11:23:44 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-23 11:23:44 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-23 11:23:44 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-06-23 11:23:44 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64

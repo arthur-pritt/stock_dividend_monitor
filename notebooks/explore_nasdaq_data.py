@@ -16,7 +16,7 @@ def _():
 def _():
     import pandas as pd
     from config.settings import RAW_DATA_PATH
-    from etl_pipeline.src.extract._clean_nasdaq_data import _cleaned_nasdaq_list
+    from etl_pipeline.src.extract._clean_nasdaq_list import _cleaned_nasdaq_list
 
     return
 
@@ -25,7 +25,7 @@ def _():
 def _():
     import pandas as pd
     from config.settings import RAW_DATA_PATH
-    from etl_pipeline.src.extract._clean_nasdaq_data import _cleaned_nasdaq_list
+    from etl_pipeline.src.extract._clean_nasdaq_list import _cleaned_nasdaq_list
 
     df = _cleaned_nasdaq_list()
     marketcap_sort_df= df.sort_values(by= 'Market Cap', ascending=False)

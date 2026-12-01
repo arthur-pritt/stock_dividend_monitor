@@ -1,0 +1,81 @@
+2026-06-16 08:11:38 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-16 08:11:38 - INFO - <module> - ====Starting to merge all four files===
+2026-06-16 08:11:38 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 08:11:38 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 09:32:00 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-16 09:32:00 - INFO - <module> - ====Starting to merge all four files===
+2026-06-16 09:32:00 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 09:32:00 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 09:42:08 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 09:42:08 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 09:42:08 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 09:42:37 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 09:42:37 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 09:42:37 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 11:48:40 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 11:48:40 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 11:48:40 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 11:50:21 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 11:50:21 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 11:50:21 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 12:32:30 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 12:32:30 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 12:32:30 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 12:32:50 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 12:32:50 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 12:32:50 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 14:32:03 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 14:32:03 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 14:32:03 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 14:32:03 - ERROR - <module> - Classfication FAILED: Location based indexing can only have [integer, integer slice (START point is INCLUDED, END point is EXCLUDED), listlike of integers, boolean array] types
+2026-06-16 14:34:17 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 14:34:17 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 14:34:17 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 14:36:48 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 14:36:48 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 14:36:48 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 15:17:58 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 15:17:58 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 15:17:58 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 15:19:14 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 15:19:14 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 15:19:14 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 15:19:14 - ERROR - <module> - Classfication FAILED: 'dividend_status'
+2026-06-16 15:19:42 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 15:19:42 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 15:19:42 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 20:09:13 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 20:09:13 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 20:09:13 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 20:10:37 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 20:10:37 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 20:10:37 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 20:20:11 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 20:20:11 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 20:20:11 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 20:26:39 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 20:26:39 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 20:26:39 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 20:43:21 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 20:43:21 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 20:43:21 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 20:43:21 - INFO - validated_segmented_tickers -  VALIDATION OF CLASSIFICATION TABLE COMPLETE
+2026-06-16 20:44:28 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 20:44:28 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 20:44:28 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 20:44:28 - INFO - validated_segmented_tickers -  VALIDATION OF CLASSIFICATION TABLE COMPLETE
+2026-06-16 21:12:15 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 21:12:15 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-16 21:12:15 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 21:12:15 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 21:12:15 - ERROR - <module> - Classfication FAILED:  Missing columns are ['dividend_status']
+2026-06-16 21:16:12 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-16 21:16:12 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-16 21:16:12 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 21:16:12 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-16 21:16:12 - INFO - validated_segmented_tickers -  VALIDATION OF CLASSIFICATION TABLE COMPLETE
+2026-06-16 21:16:12 - INFO - get_classified_ticker_df - Pipeline Executed Successfuly. FRESJ segmented ticker data READY
+2026-06-16 21:18:33 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-16 21:18:33 - INFO - <module> - ====Starting to merge all four files===
+2026-06-16 21:18:33 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-16 21:18:33 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....

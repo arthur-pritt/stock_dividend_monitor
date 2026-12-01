@@ -1,0 +1,102 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.19.9"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "9bbefab5baa60fee9f3ef4352728c8b7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "f4f87d5a50f9a356bb789f4d250a3f6c",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "06205aae82d05937a654ffa6fd4a1a4a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "a79097e02250c026c15e1c8665ee430e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "e8b8e6c45e01be916da6fa82c10df295",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "237d867ec5a2f778d0c996897b7baa3b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "2a70973aac14302b8360c2e2943cbbec",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "729b083077e11459aad1c09ef09e894a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "0f49c2ce196f4e664b69a9042370d487",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Ffqh",
+      "code_hash": "7831ec71554163dca82a950a25f21de8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Simple Ratio: 56.25\nPartial Ratio: 100.0\nToken Set Ratio: 71.42857142857143\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "ZeSb",
+      "code_hash": "fbe04584c8cc8d1eddd1063fa6e2a972",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Original: Argan Inc., Common Stock\nCleaned:  argan inc common stock\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}

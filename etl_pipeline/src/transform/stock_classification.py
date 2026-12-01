@@ -54,7 +54,7 @@ def validating_stock_data(staging_df):
         pass 
 
     #confirm the required columns
-    required_cols=['name', 'ticker', 'market_cap', 'dividend_per_share','adj_close','earnings_pershare', 'date']
+    required_cols=['name', 'ticker', 'market_cap', 'dividend_per_share','adj_close','earnings_pershare', 'recorded_date']
     missing_col=[]
 
     for col in required_cols:
@@ -63,6 +63,24 @@ def validating_stock_data(staging_df):
     
     if missing_col:
         raise ValueError(f" The data is missing key columns{missing_col}")
+    staging_df=staging_df.rename(columns={
+        "date":"recorded_date"
+    })
+    FINAL_COLUMNS=[
+        'ticker',
+        'name',
+        'market_cap',
+        'recorded_date',
+        'adj_close',
+        'dividend_per_share',
+        'raw_payout',
+        'frequency',
+        'earnings_pershare',
+        'quarter',
+        'year'
+    ]
+
+    staging_df=staging_df[FINAL_COLUMNS]
     
     return staging_df
 
@@ -136,7 +154,7 @@ def validated_segmented_tickers(segmented_tickers_df):
         'dividend_per_share',
         'adj_close',
         'dividend_status',
-        'date']
+        'recorded_date']
     missing_col=[]
 
     for col in required_col:
@@ -145,6 +163,19 @@ def validated_segmented_tickers(segmented_tickers_df):
     
     if missing_col:
         raise ValueError(f" Missing columns are {missing_col}")
+
+    allowed=['dividend_payer', 'no_dividend_payer']
+    valid_mask = segmented_tickers_df['dividend_status'].isin(allowed)
+    invalid_rows = segmented_tickers_df[-valid_mask]
+
+    if len(invalid_rows)>0:
+        logger.warning(f"{len(invalid_rows)} tickers with unkown dividend_status dropped before load")
+        invalid_rows.to_csv(
+            CLASSIFICATION_FILEPATH.parent / "unkown_status_segmented.csv", index=False
+        )
+
+    segmented_tickers_df=segmented_tickers_df[valid_mask]
+
     
     logger.info(f" VALIDATION OF CLASSIFICATION TABLE COMPLETE")
 
@@ -157,8 +188,16 @@ def get_classified_ticker_df():
     
     logger.info("Starting to Fetch fresh segmented ticker data..")
 
-    staging_modified =os.path.getmtime(STAGING_FILEPATH)
-    classification_modified = os.path.getmtime(CLASSIFICATION_FILEPATH)
+    try:
+        classification_modified=os.path.getmtime(CLASSIFICATION_FILEPATH)
+    except FileNotFoundError:
+        classification_modified = 0
+
+    try:
+        staging_modified =os.path.getmtime(STAGING_FILEPATH)
+    except FileNotFoundError:
+        logger.error("Staging file not found!")
+        raise 
 
     if classification_modified < staging_modified:
         logger.info("Cache missing or stale. Rebuilding classification dataset.")
@@ -195,10 +234,16 @@ if __name__ == "__main__":
     try:
         logger.info("====Starting to classify the tickers===")
         segmented_tickers= get_classified_ticker_df()
+        print(segmented_tickers)
         print("\n==============PIPELINE SUCCESS===")
-        print(segmented_tickers[0:50])
 
     except Exception as e:
         logger.error(f"Classfication FAILED: {str(e)}")
+
+
+
+
+
+
     
 

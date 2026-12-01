@@ -1,0 +1,452 @@
+2026-06-13 09:00:42 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 09:00:42 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 09:00:42 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 09:00:42 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 09:00:42 - INFO - validate_tickers - Pandera validation successfully passed
+2026-06-13 09:00:42 - INFO - validate_tickers - Final validated dataset: 300 rows after dropping NaNs
+2026-06-13 09:00:42 - INFO - count_nyse_trading_days - Counting trading days from 2025-01-01 to 2026-07-10 | inclusive=True | calendar=NYSE
+2026-06-13 09:00:42 - INFO - count_nyse_trading_days - Final trading days count: 380
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ====  1 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ====  2 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ====  3 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ====  4 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ====  5 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ====  6 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ====  7 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ====  8 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ====  9 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 10 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 11 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 12 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 13 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 14 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 15 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 16 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 17 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 18 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 19 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 20 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 21 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 22 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 23 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 24 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 25 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 26 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 27 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 28 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 29 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - Generated Batch ==== 30 | Size: 10
+2026-06-13 09:00:43 - INFO - generate_batches - COMPLETED: Generated 30 batches
+2026-06-13 09:00:43 - INFO - fetch_adjusted_close - Starting download for 30 batches...
+
+2026-06-13 09:00:48 - INFO - fetch_adjusted_close -  Batch 1 succesful
+2026-06-13 09:00:55 - INFO - fetch_adjusted_close -  Batch 2 succesful
+2026-06-13 09:01:01 - INFO - fetch_adjusted_close -  Batch 3 succesful
+2026-06-13 09:01:09 - INFO - fetch_adjusted_close -  Batch 4 succesful
+2026-06-13 09:01:16 - INFO - fetch_adjusted_close -  Batch 5 succesful
+2026-06-13 09:01:23 - INFO - fetch_adjusted_close -  Batch 6 succesful
+2026-06-13 09:01:31 - INFO - fetch_adjusted_close -  Batch 7 succesful
+2026-06-13 09:01:38 - INFO - fetch_adjusted_close -  Batch 8 succesful
+2026-06-13 09:01:44 - INFO - fetch_adjusted_close -  Batch 9 succesful
+2026-06-13 09:01:51 - INFO - fetch_adjusted_close -  Batch 10 succesful
+2026-06-13 09:01:58 - INFO - fetch_adjusted_close -  Batch 11 succesful
+2026-06-13 09:02:04 - INFO - fetch_adjusted_close -  Batch 12 succesful
+2026-06-13 09:02:11 - INFO - fetch_adjusted_close -  Batch 13 succesful
+2026-06-13 09:02:18 - INFO - fetch_adjusted_close -  Batch 14 succesful
+2026-06-13 09:02:24 - INFO - fetch_adjusted_close -  Batch 15 succesful
+2026-06-13 09:02:31 - INFO - fetch_adjusted_close -  Batch 16 succesful
+2026-06-13 09:02:39 - INFO - fetch_adjusted_close -  Batch 17 succesful
+2026-06-13 09:02:46 - INFO - fetch_adjusted_close -  Batch 18 succesful
+2026-06-13 09:02:52 - INFO - fetch_adjusted_close -  Batch 19 succesful
+2026-06-13 09:02:59 - INFO - fetch_adjusted_close -  Batch 20 succesful
+2026-06-13 09:03:05 - INFO - fetch_adjusted_close -  Batch 21 succesful
+2026-06-13 09:03:11 - INFO - fetch_adjusted_close -  Batch 22 succesful
+2026-06-13 09:03:17 - INFO - fetch_adjusted_close -  Batch 23 succesful
+2026-06-13 09:03:24 - INFO - fetch_adjusted_close -  Batch 24 succesful
+2026-06-13 09:03:31 - INFO - fetch_adjusted_close -  Batch 25 succesful
+2026-06-13 09:03:38 - INFO - fetch_adjusted_close -  Batch 26 succesful
+2026-06-13 09:03:45 - INFO - fetch_adjusted_close -  Batch 27 succesful
+2026-06-13 09:03:52 - INFO - fetch_adjusted_close -  Batch 28 succesful
+2026-06-13 09:03:58 - INFO - fetch_adjusted_close -  Batch 29 succesful
+2026-06-13 09:04:04 - INFO - fetch_adjusted_close -  Batch 30 succesful
+2026-06-13 09:04:08 - INFO - fetch_adjusted_close - 
+== COMPLETED! 3
+2026-06-13 09:04:08 - INFO - fetch_adjusted_close - 
+ Donwload Completed
+2026-06-13 09:04:08 - INFO - fetch_adjusted_close -  Successful batches: 30/30
+2026-06-13 09:04:08 - INFO - validating_clean_tickers - VALIDATION OF TICKER ADJUST CLOSE COMPLETED
+2026-06-13 09:04:08 - INFO - validating_clean_tickers - ====Starting to  save daily stock price in an CSV file.
+2026-06-13 09:04:08 - INFO - validating_clean_tickers - ====DAILY STOCK PRICE SAVED====
+2026-06-13 09:04:08 - INFO - get_price_data - Pipeline Executed successfuly. Stock Price Data is READY
+2026-06-13 09:58:55 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 09:58:55 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 09:58:55 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 09:58:55 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 09:58:56 - ERROR - <module> -  Pipeline Failed: Cannot compare Timestamp with datetime.date. Use ts == pd.Timestamp(date) or ts.date() == date instead.
+2026-06-13 10:07:05 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 10:07:05 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 10:07:05 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 10:07:05 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 10:07:05 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 10:21:02 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 10:21:02 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 10:21:02 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 10:21:02 - INFO - validate_incoming_tickers - Pandera Validation successfully passed.
+2026-06-13 10:21:02 - INFO - validate_incoming_tickers - Final validated dataset: 300 rows after dropping Nans.
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  1 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  2 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  3 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  4 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  5 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  6 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  7 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  8 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  9 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 10 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 11 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 12 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 13 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 14 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 15 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 16 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 17 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 18 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 19 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 20 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 21 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 22 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 23 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 24 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 25 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 26 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 27 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 28 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 29 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 30 | Size: 10
+2026-06-13 10:21:04 - INFO - generate_cik_batches - COMPLETED: Generate 30 batches
+2026-06-13 10:22:12 - INFO - get_latest_dividend_declarations - Batch 1 successful
+2026-06-13 10:23:50 - INFO - get_latest_dividend_declarations - Batch 2 successful
+2026-06-13 10:24:31 - INFO - get_latest_dividend_declarations - Batch 3 successful
+2026-06-13 10:27:05 - INFO - get_latest_dividend_declarations - Batch 4 successful
+2026-06-13 10:28:57 - INFO - get_latest_dividend_declarations - Batch 5 successful
+2026-06-13 10:30:05 - INFO - get_latest_dividend_declarations - Batch 6 successful
+2026-06-13 10:30:24 - INFO - __init__ - ReverseIndex initialized: 2923 mappings, 206 ambiguous, 0 deprecated, 272 excluded
+2026-06-13 10:30:51 - INFO - get_latest_dividend_declarations - Batch 7 successful
+2026-06-13 10:31:33 - INFO - get_latest_dividend_declarations - Batch 8 successful
+2026-06-13 10:32:30 - INFO - get_latest_dividend_declarations - Batch 9 successful
+2026-06-13 10:33:15 - INFO - get_latest_dividend_declarations - Batch 10 successful
+2026-06-13 10:33:53 - INFO - get_latest_dividend_declarations - Batch 11 successful
+2026-06-13 10:34:22 - WARNING - from_filing - 
+Filing(company='U S GLOBAL INVESTORS INC', cik=754811, form='10-Q/A', filing_date='2026-06-05', accession_no='0001437749-26-019757')
+is an amended filing and may not contain full XBRL data e.g. some statements might be missing.
+Consider using the original filing instead if available with `get_filings(form="10-K", amendments=False)`
+
+2026-06-13 10:35:25 - INFO - get_latest_dividend_declarations - Batch 12 successful
+2026-06-13 10:36:34 - INFO - get_latest_dividend_declarations - Batch 13 successful
+2026-06-13 10:37:17 - INFO - get_latest_dividend_declarations - Batch 14 successful
+2026-06-13 10:37:50 - INFO - get_latest_dividend_declarations - Batch 15 successful
+2026-06-13 10:38:20 - INFO - get_latest_dividend_declarations - Batch 16 successful
+2026-06-13 10:39:01 - INFO - get_latest_dividend_declarations - Batch 17 successful
+2026-06-13 10:39:38 - INFO - get_latest_dividend_declarations - Batch 18 successful
+2026-06-13 10:40:09 - INFO - get_latest_dividend_declarations - Batch 19 successful
+2026-06-13 10:40:52 - INFO - get_latest_dividend_declarations - Batch 20 successful
+2026-06-13 10:41:32 - INFO - get_latest_dividend_declarations - Batch 21 successful
+2026-06-13 10:42:22 - INFO - get_latest_dividend_declarations - Batch 22 successful
+2026-06-13 10:42:55 - INFO - get_latest_dividend_declarations - Batch 23 successful
+2026-06-13 10:43:47 - INFO - get_latest_dividend_declarations - Batch 24 successful
+2026-06-13 10:44:31 - INFO - get_latest_dividend_declarations - Batch 25 successful
+2026-06-13 10:45:14 - INFO - get_latest_dividend_declarations - Batch 26 successful
+2026-06-13 10:47:11 - INFO - get_latest_dividend_declarations - Batch 27 successful
+2026-06-13 10:48:47 - INFO - get_latest_dividend_declarations - Batch 28 successful
+2026-06-13 10:50:22 - INFO - get_latest_dividend_declarations - Batch 29 successful
+2026-06-13 10:50:53 - INFO - get_latest_dividend_declarations - Batch 30 successful
+2026-06-13 10:50:53 - INFO - get_latest_dividend_declarations - 
+== COMPLETED! 300
+2026-06-13 10:50:53 - INFO - get_latest_dividend_declarations - 
+ DOWNLOAD COMPLETED
+2026-06-13 10:50:53 - INFO - get_latest_dividend_declarations -  Successful batches: 300/300
+2026-06-13 10:50:53 - INFO - validate_dividend_tickers - VALIDATION OF DIVIDEND PER SHARE COMPLETED
+2026-06-13 10:50:53 - INFO - validate_dividend_tickers - ===Starting to save dividend data results in a CSV file
+2026-06-13 10:50:53 - INFO - validate_dividend_tickers - =====DIVIDEND DATA SAVED===
+2026-06-13 10:50:53 - INFO - get_dividend_data - Pipeline Executed successfuly. Dividend price data is READY
+2026-06-13 10:52:27 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 10:52:27 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 10:52:27 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 10:52:27 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 10:52:28 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 10:53:21 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 10:53:21 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 10:53:21 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 10:53:21 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 10:53:21 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 11:31:55 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 11:31:55 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 11:31:55 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 11:31:55 - ERROR - <module> -  Pipeline Failed: 'datetime.date' object has no attribute 'quarter'
+2026-06-13 11:34:46 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 11:34:46 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 11:34:46 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 11:34:46 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 11:34:53 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 11:34:53 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 11:34:53 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 11:34:53 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 11:39:12 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 11:39:12 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 11:39:12 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 11:39:12 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 11:39:18 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 11:39:18 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 11:39:18 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 11:39:18 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 11:39:19 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 12:03:09 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 12:03:09 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 12:03:09 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 12:03:09 - INFO - validate_incoming_tickers - Pandera validation successfully passed.
+2026-06-13 12:03:09 - INFO - validate_incoming_tickers - Final validated dataset: 300 rows after dropping Nans
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  1 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  2 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  3 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  4 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  5 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  6 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  7 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  8 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  9 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 10 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 11 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 12 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 13 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 14 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 15 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 16 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 17 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 18 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 19 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 20 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 21 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 22 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 23 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 24 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 25 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 26 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 27 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 28 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 29 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - Generate Ticker CIK batch === 30 | Size:10
+2026-06-13 12:03:09 - INFO - generate_cik_batches - COMPLETED: Generate 30 batches
+2026-06-13 12:03:58 - INFO - get_latest_earnings_data - Batch 1 successful
+2026-06-13 12:06:04 - INFO - get_latest_earnings_data - Batch 2 successful
+2026-06-13 12:07:12 - INFO - get_latest_earnings_data - Batch 3 successful
+2026-06-13 12:09:12 - INFO - get_latest_earnings_data - Batch 4 successful
+2026-06-13 12:10:35 - INFO - get_latest_earnings_data - Batch 5 successful
+2026-06-13 12:11:43 - INFO - get_latest_earnings_data - Batch 6 successful
+2026-06-13 12:12:18 - INFO - __init__ - ReverseIndex initialized: 2923 mappings, 206 ambiguous, 0 deprecated, 272 excluded
+2026-06-13 12:12:50 - INFO - get_latest_earnings_data - Batch 7 successful
+2026-06-13 12:14:43 - INFO - get_latest_earnings_data - Batch 8 successful
+2026-06-13 12:15:44 - INFO - get_latest_earnings_data - Batch 9 successful
+2026-06-13 12:16:44 - INFO - get_latest_earnings_data - Batch 10 successful
+2026-06-13 12:17:36 - INFO - get_latest_earnings_data - Batch 11 successful
+2026-06-13 12:18:04 - WARNING - from_filing - 
+Filing(company='U S GLOBAL INVESTORS INC', cik=754811, form='10-Q/A', filing_date='2026-06-05', accession_no='0001437749-26-019757')
+is an amended filing and may not contain full XBRL data e.g. some statements might be missing.
+Consider using the original filing instead if available with `get_filings(form="10-K", amendments=False)`
+
+2026-06-13 12:18:44 - INFO - get_latest_earnings_data - Batch 12 successful
+2026-06-13 12:19:46 - INFO - get_latest_earnings_data - Batch 13 successful
+2026-06-13 12:20:59 - INFO - get_latest_earnings_data - Batch 14 successful
+2026-06-13 12:21:59 - INFO - get_latest_earnings_data - Batch 15 successful
+2026-06-13 12:22:59 - INFO - get_latest_earnings_data - Batch 16 successful
+2026-06-13 12:24:02 - INFO - get_latest_earnings_data - Batch 17 successful
+2026-06-13 12:25:00 - INFO - get_latest_earnings_data - Batch 18 successful
+2026-06-13 12:25:49 - INFO - get_latest_earnings_data - Batch 19 successful
+2026-06-13 12:26:50 - INFO - get_latest_earnings_data - Batch 20 successful
+2026-06-13 12:27:50 - INFO - get_latest_earnings_data - Batch 21 successful
+2026-06-13 12:28:57 - INFO - get_latest_earnings_data - Batch 22 successful
+2026-06-13 12:29:52 - INFO - get_latest_earnings_data - Batch 23 successful
+2026-06-13 12:31:45 - INFO - get_latest_earnings_data - Batch 24 successful
+2026-06-13 12:32:49 - INFO - get_latest_earnings_data - Batch 25 successful
+2026-06-13 12:34:13 - INFO - get_latest_earnings_data - Batch 26 successful
+2026-06-13 12:35:43 - INFO - get_latest_earnings_data - Batch 27 successful
+2026-06-13 12:39:37 - INFO - get_latest_earnings_data - Batch 28 successful
+2026-06-13 12:42:42 - INFO - get_latest_earnings_data - Batch 29 successful
+2026-06-13 12:43:24 - INFO - get_latest_earnings_data - Batch 30 successful
+2026-06-13 12:43:24 - ERROR - <module> -  Pipeline Failed: 'earnings_pershare_diluted'
+2026-06-13 12:45:59 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 12:45:59 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 12:45:59 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 12:45:59 - INFO - validate_incoming_tickers - Pandera validation successfully passed.
+2026-06-13 12:45:59 - INFO - validate_incoming_tickers - Final validated dataset: 300 rows after dropping Nans
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  1 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  2 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  3 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  4 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  5 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  6 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  7 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  8 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch ===  9 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 10 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 11 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 12 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 13 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 14 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 15 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 16 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 17 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 18 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 19 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 20 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 21 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 22 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 23 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 24 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 25 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 26 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 27 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 28 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 29 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - Generate Ticker CIK batch === 30 | Size:10
+2026-06-13 12:45:59 - INFO - generate_cik_batches - COMPLETED: Generate 30 batches
+2026-06-13 12:47:58 - INFO - get_latest_earnings_data - Batch 1 successful
+2026-06-13 12:49:57 - INFO - get_latest_earnings_data - Batch 2 successful
+2026-06-13 12:51:04 - INFO - get_latest_earnings_data - Batch 3 successful
+2026-06-13 12:53:07 - INFO - get_latest_earnings_data - Batch 4 successful
+2026-06-13 12:54:45 - INFO - get_latest_earnings_data - Batch 5 successful
+2026-06-13 12:55:59 - INFO - get_latest_earnings_data - Batch 6 successful
+2026-06-13 13:01:27 - INFO - get_latest_earnings_data -  Batch 7 failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-06-13 13:01:53 - INFO - __init__ - ReverseIndex initialized: 2923 mappings, 206 ambiguous, 0 deprecated, 272 excluded
+2026-06-13 15:06:43 - INFO - get_latest_earnings_data -  Batch 7 failed: [Errno 11001] getaddrinfo failed
+2026-06-13 15:46:39 - INFO - get_latest_earnings_data -  Batch 7 failed: [Errno 11001] getaddrinfo failed
+2026-06-13 15:46:48 - INFO - get_latest_earnings_data - Batch 7 successful
+2026-06-13 15:47:58 - INFO - get_latest_earnings_data - Batch 8 successful
+2026-06-13 15:49:14 - INFO - get_latest_earnings_data - Batch 9 successful
+2026-06-13 15:51:26 - INFO - get_latest_earnings_data - Batch 10 successful
+2026-06-13 15:52:27 - INFO - get_latest_earnings_data - Batch 11 successful
+2026-06-13 15:53:09 - WARNING - from_filing - 
+Filing(company='U S GLOBAL INVESTORS INC', cik=754811, form='10-Q/A', filing_date='2026-06-05', accession_no='0001437749-26-019757')
+is an amended filing and may not contain full XBRL data e.g. some statements might be missing.
+Consider using the original filing instead if available with `get_filings(form="10-K", amendments=False)`
+
+2026-06-13 15:54:35 - INFO - get_latest_earnings_data - Batch 12 successful
+2026-06-13 15:56:12 - INFO - get_latest_earnings_data - Batch 13 successful
+2026-06-13 15:57:34 - INFO - get_latest_earnings_data - Batch 14 successful
+2026-06-13 16:00:08 - INFO - get_latest_earnings_data - Batch 15 successful
+2026-06-13 16:01:02 - INFO - get_latest_earnings_data - Batch 16 successful
+2026-06-13 16:02:05 - INFO - get_latest_earnings_data - Batch 17 successful
+2026-06-13 16:03:10 - INFO - get_latest_earnings_data - Batch 18 successful
+2026-06-13 16:04:11 - INFO - get_latest_earnings_data - Batch 19 successful
+2026-06-13 16:06:16 - INFO - get_latest_earnings_data - Batch 20 successful
+2026-06-13 16:07:31 - INFO - get_latest_earnings_data - Batch 21 successful
+2026-06-13 16:08:50 - INFO - get_latest_earnings_data - Batch 22 successful
+2026-06-13 16:10:03 - INFO - get_latest_earnings_data - Batch 23 successful
+2026-06-13 16:11:49 - INFO - get_latest_earnings_data - Batch 24 successful
+2026-06-13 16:12:53 - INFO - get_latest_earnings_data - Batch 25 successful
+2026-06-13 16:13:56 - INFO - get_latest_earnings_data - Batch 26 successful
+2026-06-13 16:15:23 - INFO - get_latest_earnings_data - Batch 27 successful
+2026-06-13 16:17:22 - INFO - get_latest_earnings_data - Batch 28 successful
+2026-06-13 16:18:16 - INFO - get_latest_earnings_data - Batch 29 successful
+2026-06-13 16:19:15 - INFO - get_latest_earnings_data - Batch 30 successful
+2026-06-13 16:19:15 - INFO - get_latest_earnings_data - 
+=== COMPLETED! 288
+2026-06-13 16:19:15 - INFO - get_latest_earnings_data - 
+ DOWNLOADED COMPLETED
+2026-06-13 16:19:15 - INFO - get_latest_earnings_data -  Successful batches: 288/300
+2026-06-13 16:19:15 - INFO - get_latest_earnings_data -  Failed batches: [{'ticker': 'ISRG', 'reason': '[WinError 10054] An existing connection was forcibly closed by the remote host'}, {'ticker': 'BLK', 'reason': '[Errno 11001] getaddrinfo failed'}, {'ticker': 'DE', 'reason': '[Errno 11001] getaddrinfo failed'}]
+2026-06-13 16:19:15 - INFO - validate_earnings_tickers - VALIDATION OF EARNINGS PER SHARE DILUTED COMPLETED
+2026-06-13 16:19:15 - INFO - validate_earnings_tickers - ======Starting to save dividend data results in a CSV file
+2026-06-13 16:19:15 - INFO - validate_earnings_tickers - ====EARNING PER SHARE DATA SAVED===
+2026-06-13 16:19:15 - INFO - get_earning_data -  Pipeline Executed Successfully. Freshn Earning data is READY.
+2026-06-13 16:36:57 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 16:36:57 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 16:36:57 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 16:36:57 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-13 16:45:43 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-13 16:45:43 - INFO - <module> - ====Starting to merge all four files===
+2026-06-13 16:45:43 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 16:45:43 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 16:45:43 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 16:45:43 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-13 16:45:43 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-13 16:45:43 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 16:45:43 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 16:45:44 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 16:45:44 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-13 16:45:58 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-13 16:45:58 - INFO - <module> - ====Starting to merge all four files===
+2026-06-13 16:45:58 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 16:45:58 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 16:45:58 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 16:45:58 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-13 16:45:58 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-13 16:45:58 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 16:45:58 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 16:45:58 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 16:45:58 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-13 16:46:06 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-13 16:46:06 - INFO - <module> - ====Starting to merge all four files===
+2026-06-13 16:46:06 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 16:46:06 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 16:46:06 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 16:46:06 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-13 16:46:06 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-13 16:46:06 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 16:46:06 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 16:46:06 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 16:46:06 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-13 17:58:16 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-13 17:58:16 - INFO - <module> - ====Starting to merge all four files===
+2026-06-13 17:58:16 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 17:58:16 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 17:58:16 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 17:58:16 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-13 17:58:16 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-13 17:58:16 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 17:58:17 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 17:58:17 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 17:58:17 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-13 17:59:07 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-13 17:59:07 - INFO - <module> - ====Starting to merge all four files===
+2026-06-13 17:59:07 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 17:59:07 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 17:59:07 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 17:59:07 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-13 17:59:07 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-13 17:59:07 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 17:59:07 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 17:59:07 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 17:59:07 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-13 17:59:29 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-13 17:59:29 - INFO - <module> - ====Starting to merge all four files===
+2026-06-13 17:59:29 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 17:59:29 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 17:59:29 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 17:59:29 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-13 17:59:29 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-13 17:59:29 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 17:59:29 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 17:59:29 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 17:59:29 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-13 17:59:58 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-13 17:59:58 - INFO - <module> - ====Starting to merge all four files===
+2026-06-13 17:59:58 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 17:59:58 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 17:59:58 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 17:59:58 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-13 17:59:58 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-13 17:59:58 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 17:59:58 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 17:59:58 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 17:59:58 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-13 20:09:31 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-13 20:09:31 - INFO - <module> - ====Starting to merge all four files===
+2026-06-13 20:09:31 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-13 20:09:31 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-13 20:09:31 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-13 20:09:31 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-13 20:09:31 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-13 20:09:31 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-13 20:09:31 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-13 20:09:31 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-13 20:09:31 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....

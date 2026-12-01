@@ -1,0 +1,57 @@
+2026-07-30 14:58:03 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\desktop\stock_dividend_monitor\data\raw\nasdaq_screener_list.csv
+2026-07-30 14:58:03 - INFO - load_nasdaq_data - File exists at True
+2026-07-30 14:58:04 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 4036
+2026-07-30 14:58:04 - INFO - <module> - SUCCESS:4036 Symbol loaded successfully
+2026-07-30 14:58:04 - INFO - <module> -    ticker  ...                                           industry
+0    AACB  ...                                                NaN
+1   AACBR  ...                                                NaN
+2   AACBU  ...                                       Blank Checks
+3    AACG  ...                            Other Consumer Services
+4    AACI  ...                                       Blank Checks
+5   AACIU  ...                                       Blank Checks
+6   AACIW  ...                                       Blank Checks
+7    AACO  ...                                                NaN
+8   AACOU  ...                                                NaN
+9   AACOW  ...                                                NaN
+10   AACP  ...                                       Blank Checks
+11  AACPR  ...                                       Blank Checks
+12  AACPU  ...                                       Blank Checks
+13    AAL  ...                      Air Freight/Delivery Services
+14   AAME  ...                                     Life Insurance
+15   AAOI  ...                                     Semiconductors
+16   AAON  ...                    Industrial Machinery/Components
+17   AAPG  ...         Biotechnology: Pharmaceutical Preparations
+18   AAPL  ...                             Computer Manufacturing
+19   AARD  ...         Biotechnology: Pharmaceutical Preparations
+20   ABAT  ...                                       Metal Mining
+21   ABCL  ...         Biotechnology: Pharmaceutical Preparations
+22   ABEO  ...         Biotechnology: Pharmaceutical Preparations
+23   ABLV  ...                            Other Consumer Services
+24  ABLVW  ...                            Other Consumer Services
+25   ABNB  ...                    Diversified Commercial Services
+26   ABOS  ...  Biotechnology: Biological Products (No Diagnos...
+27   ABSI  ...  Biotechnology: Commercial Physical & Biologica...
+28   ABTC  ...                                       EDP Services
+29   ABTS  ...     Computer Software: Programming Data Processing
+30   ABUS  ...         Biotechnology: Pharmaceutical Preparations
+31   ABVC  ...         Biotechnology: Pharmaceutical Preparations
+32   ABVX  ...         Biotechnology: Pharmaceutical Preparations
+33   ACAA  ...                                       Blank Checks
+34   ACAD  ...         Biotechnology: Pharmaceutical Preparations
+35    ACB  ...        Medicinal Chemicals and Botanical Products 
+36   ACCL  ...                              Professional Services
+37   ACDC  ...                        Oilfield Services/Equipment
+38   ACET  ...         Biotechnology: Pharmaceutical Preparations
+39   ACFN  ...                      Military/Government/Technical
+40   ACGC  ...                                       Blank Checks
+41   ACGL  ...                         Property-Casualty Insurers
+42  ACGLN  ...                         Property-Casualty Insurers
+43  ACGLO  ...                         Property-Casualty Insurers
+44   ACHC  ...                               Medical Specialities
+45   ACHV  ...  Biotechnology: In Vitro & In Vivo Diagnostic S...
+46   ACIC  ...                         Property-Casualty Insurers
+47   ACIU  ...         Biotechnology: Pharmaceutical Preparations
+48   ACIW  ...            Computer Software: Prepackaged Software
+49   ACLS  ...                    Industrial Machinery/Components
+
+[50 rows x 11 columns]

@@ -1,0 +1,97 @@
+2026-07-16 15:24:27 - INFO - <module> - =====Starting to split dividend_status column
+2026-07-16 15:24:27 - INFO - validating_classified_stock - File segmented_ticker_table.csv parsed successfully. VALIDATION COMPLETE
+2026-07-16 15:24:27 - INFO - split_dividend_status - Total Expected rows: 600
+2026-07-16 15:24:27 - INFO - split_dividend_status -  PIPELINE PROCEEDS......
+2026-07-16 15:24:27 - INFO - split_dividend_status - Splitting of dividend_status column COMPLETE
+2026-07-16 15:24:27 - INFO - get_dividend_type - Pipeline Executed the split successfully. Two dataframe saved: DIVIDEND PAYING COMPANIES & NON DIVIDEND PAYING COMPANIES
+2026-07-16 16:10:49 - ERROR - <module> - DIVIDEND CALCULATION FAILED: 'date'
+2026-07-16 16:18:20 - ERROR - <module> - DIVIDEND CALCULATION FAILED: Boolean array expected for the condition, not str
+2026-07-16 16:19:12 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 16:19:12 - ERROR - <module> - DIVIDEND CALCULATION FAILED: Boolean array expected for the condition, not str
+2026-07-16 16:19:40 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 16:19:40 - ERROR - <module> - DIVIDEND CALCULATION FAILED: Boolean array expected for the condition, not str
+2026-07-16 16:19:43 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 16:19:43 - ERROR - <module> - DIVIDEND CALCULATION FAILED: Boolean array expected for the condition, not str
+2026-07-16 16:19:46 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 16:19:47 - ERROR - <module> - DIVIDEND CALCULATION FAILED: Boolean array expected for the condition, not str
+2026-07-16 16:20:21 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 16:20:27 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 16:20:54 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 16:24:24 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 16:24:25 - ERROR - <module> - DIVIDEND CALCULATION FAILED: "['CIK'] not found in axis"
+2026-07-16 16:24:42 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 16:27:35 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 17:00:44 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 17:00:56 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 17:01:03 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 19:55:52 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 19:55:53 - ERROR - <module> - DIVIDEND CALCULATION FAILED: cannot access local variable 'zero_dividend_csv' where it is not associated with a value
+2026-07-16 19:56:01 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 19:56:01 - ERROR - <module> - DIVIDEND CALCULATION FAILED: cannot access local variable 'zero_dividend_csv' where it is not associated with a value
+2026-07-16 19:57:30 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 20:02:26 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 20:05:08 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 20:08:25 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 20:10:25 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 20:11:16 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 20:16:04 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 20:16:04 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 20:16:04 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 20:33:55 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 20:33:55 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 20:33:55 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 20:33:55 - ERROR - <module> - DIVIDEND CALCULATION FAILED: bad operand type for unary ~: 'method'
+2026-07-16 21:12:57 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:12:57 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:12:57 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:12:57 - ERROR - <module> - DIVIDEND CALCULATION FAILED: bad operand type for unary ~: 'method'
+2026-07-16 21:13:16 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:13:16 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:13:16 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:13:16 - ERROR - <module> - DIVIDEND CALCULATION FAILED: bad operand type for unary ~: 'method'
+2026-07-16 21:15:55 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:15:55 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:15:55 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:15:55 - ERROR - <module> - DIVIDEND CALCULATION FAILED: bad operand type for unary ~: 'method'
+2026-07-16 21:18:31 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:18:31 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:18:31 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:18:50 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:18:50 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:18:50 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:19:11 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:19:11 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:19:11 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:21:47 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:21:47 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:21:47 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:27:22 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:27:22 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:27:22 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:27:39 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:27:39 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:27:39 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:32:52 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:32:52 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:32:52 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:32:52 - ERROR - <module> - DIVIDEND CALCULATION FAILED: 'five_year_yield_pct'
+2026-07-16 21:32:58 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:32:58 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:32:59 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:32:59 - ERROR - <module> - DIVIDEND CALCULATION FAILED: 'five_year_yield_pct'
+2026-07-16 21:34:23 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:34:23 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:34:23 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 21:34:28 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 21:34:29 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 21:34:29 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 22:04:09 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 22:04:09 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 22:04:09 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 22:04:36 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 22:04:36 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 22:04:36 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 22:09:37 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-16 22:09:37 - WARNING - calculating_dividend_yield - 101 ticker(s) failed the join.
+2026-07-16 22:09:37 - INFO - calculating_dividend_yield - SUCCESS: joining two dataset complete.
+2026-07-16 22:09:37 - ERROR - <module> - DIVIDEND CALCULATION FAILED: ('dividend_yeild', 'three_year_yield_pct')

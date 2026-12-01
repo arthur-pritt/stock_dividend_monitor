@@ -1,0 +1,601 @@
+name,ticker,market_cap
+nvidia,NVDA,4973826000000.00
+apple inc,AAPL,4802031044200.00
+alphabet inc,GOOG,4334499000000.00
+microsoft,MSFT,2932894589833.00
+amazon,AMZN,2687394864849.00
+broadcom inc,AVGO,1802551985418.00
+meta platforms inc,META,1633272322260.00
+space exploration technologies,SPCX,1590669665287.00
+tesla inc,TSLA,1408865917109.00
+sk hynix inc,SKHY,1145485019800.00
+micron technology inc,MU,996671498406.00
+walmart inc,WMT,904913180715.00
+advanced micro devices inc,AMD,840313733302.00
+asml holding n,ASML,673690807537.00
+intel,INTC,495010740000.00
+cisco systems inc,CSCO,443155206559.00
+applied materials inc,AMAT,426249029387.00
+costco wholesale,COST,417728207246.00
+lam research,LRCX,390603346140.00
+palantir technologies inc,PLTR,318746600462.00
+palo alto networks inc,PANW,292389400000.00
+arm holdings plc american depositary shares,ARM,290433881033.00
+netflix inc,NFLX,283386740934.00
+kla,KLAC,276146579394.00
+texas instruments incorporated,TXN,263244339797.00
+linde plc,LIN,238288029436.00
+sandisk,SNDK,211472174424.00
+t-mobile us inc,TMUS,209103595419.00
+crowdstrike holdings inc,CRWD,206757546804.00
+amgen inc,AMGN,197311947892.00
+pepsico inc,PEP,185775389959.00
+analog devices inc,ADI,184800822976.00
+seagate technology holdings plc  (ireland),STX,183070639373.00
+qualcomm incorporated,QCOM,181024500000.00
+western digital,WDC,173199324006.00
+marvell technology inc,MRVL,172876291900.00
+gilead sciences inc,GILD,165432977861.00
+shopify inc,SHOP,161859755133.00
+interactive brokers group inc,IBKR,157226546577.00
+applovin,APP,144790140000.00
+booking holdings inc,BKNG,138168573923.00
+vertex pharmaceuticals incorporated,VRTX,123088013082.00
+intuitive surgical inc,ISRG,122212742703.00
+pdd holdings inc,PDD,120433574650.00
+starbucks,SBUX,120409305000.00
+fortinet inc,FTNT,119377728830.00
+sanofi ads,SNY,107126670384.00
+automatic data processing inc,ADP,101554961488.00
+equinix inc,EQIX,100473452650.00
+marriott international class a,MAR,97053234581.00
+monster beverage,MNST,94744535656.00
+datadog inc,DDOG,94012645517.00
+csx,CSX,93743291099.00
+mercadolibre inc,MELI,92863042213.00
+cadence design systems inc,CDNS,91496441680.00
+constellation energy,CEG,91390115691.00
+adobe inc,ADBE,91003650000.00
+robinhood markets inc,HOOD,90383692571.00
+cme group inc,CME,88064192101.00
+airbnb inc,ABNB,87681512198.00
+netease inc,NTES,85649554253.00
+comcast,CMCSA,84431532229.00
+doordash inc,DASH,81143897598.00
+cintas,CTAS,80203436428.00
+intuit inc,INTU,77519018115.00
+mondelez international inc,MDLZ,77083168448.00
+ross stores inc,ROST,75590456654.00
+american electric power co inc,AEP,72099357790.00
+synopsys inc,SNPS,72053669998.00
+honeywell international inc,HON,71548942045.00
+regeneron pharmaceuticals inc,REGN,70590217026.00
+o'reilly automotive inc,ORLY,70366197358.00
+nxp semiconductors n,NXPI,68266917406.00
+bruker,BRKR,67266860528.00
+warner bros,WBD,66815193108.00
+monolithic power systems inc,MPWR,66498683250.00
+paccar inc,PCAR,65969978805.00
+honeywell aerospace inc,HONA,64449698163.00
+lumentum holdings inc,LITE,61734300000.00
+diamondback energy inc,FANG,55399027578.00
+baker hughes co class a,BKR,55307829858.00
+astera labs inc,ALAB,53667825701.00
+teradyne inc,TER,53393400615.00
+argenx se american depositary shares,ARGX,53235062811.00
+electronic arts inc,EA,52419597730.00
+nasdaq inc,NDAQ,51882712809.00
+fastenal co,FAST,51461135158.00
+medline inc,MDLN,51338933449.00
+ebay inc,EBAY,50370815577.00
+xcel energy inc,XEL,49670007541.00
+paypal holdings inc,PYPL,49181791762.00
+old dominion freight line inc,ODFL,48217446414.00
+coca-cola europacific partners plc,CCEP,48158456493.00
+exelon,EXC,47395001137.00
+nebius group n,NBIS,46561983561.00
+ferrovial n,FER,45887015423.00
+brightspring health services inc,BTSG,45677367572.00
+autodesk inc,ADSK,44833280000.00
+take-two interactive software inc,TTWO,44691822451.00
+microchip technology incorporated,MCHP,44605965562.00
+idexx laboratories inc,IDXX,44497504193.00
+flex ltd,FLEX,44355119407.00
+keurig dr pepper inc,KDP,41912034504.00
+coinbase global inc,COIN,41497786900.00
+coreweave inc,CRWV,41496080517.00
+jd,JD,41411684594.00
+thomson reuters,TRI,41273760720.00
+axon enterprise inc,AXON,40966811656.00
+paychex inc,PAYX,40554944820.00
+credo technology group holding ltd,CRDO,40219553041.00
+revolution medicines inc,RVMD,39416447037.00
+rocket lab,RKLB,38234196724.00
+united airlines holdings inc,UAL,38112626508.00
+natera inc,NTRA,37923433154.00
+cerebras systems inc,CBRS,37686259385.00
+baidu inc,BIDU,37494141759.00
+vodafone group plc american depositary shares,VOD,36683908939.00
+huntington bancshares incorporated,HBAN,36640385360.00
+roper technologies inc,ROP,36245478658.00
+alnylam pharmaceuticals inc,ALNY,36035043453.00
+kimberly-clark,KMB,35979015295.00
+arch capital group ltd,ACGL,35407140848.00
+elbit systems ltd,ESLT,35345858901.00
+workday inc,WDAY,35259250000.00
+beone medicines ltd,ONC,34829710606.00
+on semiconductor,ON,34599173217.00
+northern trust,NTRS,33952470898.00
+strategy inc  class a,MSTR,33741121116.00
+royalty pharma plc class a,RPRX,33677546451.00
+steel dynamics inc,STLD,33565524778.00
+ericsson american depositary shares,ERIC,32786395623.00
+globalfoundries inc,GFS,32074672722.00
+casey's general stores inc,CASY,32020352084.00
+netapp inc,NTAP,31949881856.00
+expedia group inc,EXPE,31924672261.00
+ryanair holdings plc american depositary shares,RYAAY,30968858483.00
+the kraft heinz co,KHC,30658280830.00
+strategy inc variable rate series a perpetual stretch preferred stock,STRC,30453920077.00
+biogen inc,BIIB,29987313019.00
+dexcom inc,DXCM,29445966875.00
+agnc investment,AGNC,29341072192.00
+ge healthcare technologies inc,GEHC,28569478620.00
+cincinnati financial,CINF,28001394037.00
+illumina inc,ILMN,27917497750.00
+j,JBHT,27509434995.00
+willis towers watson public limited co,WTW,27480583097.00
+trip,TCOM,27347027293.00
+fiserv inc,FISV,26838673115.00
+okta inc,OKTA,26439576364.00
+tower semiconductor ltd,TSEM,26172566384.00
+super micro computer inc,SMCI,26161703967.00
+echostar,ECHO,26109297134.00
+mongodb inc,MDB,26066378902.00
+verisk analytics inc,VRSK,26010455677.00
+lpl financial holdings inc,LPLA,25969635138.00
+liberty media,FWONA,25679566899.00
+affirm holdings inc,AFRM,25430522533.00
+copart inc,CPRT,25330202148.00
+verisign inc,VRSN,25157860000.00
+roivant sciences ltd,ROIV,24771672059.00
+symbotic inc,SYM,24747141824.00
+c,CHRW,24430956050.00
+fox,FOX,24412824902.00
+principal financial group inc,PFG,24396438649.00
+moderna inc,MRNA,24275383326.00
+dollar tree inc,DLTR,24162110949.00
+first citizens bancshares inc,FCNCA,24151772736.00
+woodward inc,WWD,23745259680.00
+tradeweb markets inc,TW,23563657807.00
+atlassian,TEAM,23515398932.00
+f5 inc,FFIV,23467585790.00
+rivian automotive inc,RIVN,23438752955.00
+insmed incorporated,INSM,23288967098.00
+incyte,INCY,23152921782.00
+biontech se american depositary share,BNTX,23091772239.00
+united therapeutics,UTHR,22634932606.00
+mks inc,MKSI,22279093230.00
+bending spoons s,BSP,22220129466.00
+first solar inc,FSLR,22166564999.00
+ast spacemobile inc,ASTS,22060884235.00
+sofi technologies inc,SOFI,21838668930.00
+roku inc,ROKU,21420281527.00
+innio n,INIO,21330000000.00
+macom technology solutions holdings inc,MTSI,21269735876.00
+ftai aviation ltd,FTAI,20994631050.00
+entegris inc,ENTG,20936725000.00
+expand energy,EXE,20810517575.00
+ulta beauty inc,ULTA,20780817991.00
+cognizant technology solutions,CTSH,20577781691.00
+sterling infrastructure inc,STRL,20040382838.00
+viatris inc,VTRS,19966255253.00
+evergy inc,EVRG,19874833016.00
+guardant health inc,GH,19842253376.00
+sba communications,SBAC,19757418807.00
+alliant energy,LNT,19360446694.00
+brookfield property partners l,BPYPM,18678013095.00
+east west bancorp inc,EWBC,18328729893.00
+charter communications inc,CHTR,17938734191.00
+news,NWS,17720851621.00
+talen energy,TLN,17634333393.00
+akamai technologies inc,AKAM,17558927845.00
+neurocrine biosciences inc,NBIX,17397158059.00
+lattice semiconductor,LSCC,17323958478.00
+arxis inc,ARXS,17156095187.00
+sitime,SITM,16965907296.00
+joint stock co kaspi,KSPI,16912211761.00
+ss&c technologies holdings inc,SSNC,16611527840.00
+millicom international cellular s,TIGO,16517850331.00
+host hotels & resorts inc,HST,16457649122.00
+cdw,CDW,16423983661.00
+lamar advertising co class a,LAMR,16364889538.00
+tpg inc,TPG,16294843386.00
+the carlyle group inc,CG,16217747872.00
+ascendis pharma a/s,ASND,16000335559.00
+nordson,NDSN,15970435435.00
+viper energy inc,VNOM,15943100123.00
+bridgebio pharma inc,BBIO,15922778635.00
+gen digital inc,GEN,15913290253.00
+tractor supply co,TSCO,15903934605.00
+royal gold inc,RGLD,15894665889.00
+amkor technology inc,AMKR,15670500588.00
+jazz pharmaceuticals plc  (ireland),JAZZ,15472924041.00
+quantinuum inc,QNT,15462516167.00
+nextpower inc,NXT,15339727755.00
+medpace holdings inc,MEDP,15235308895.00
+wise group plc class a,WSE,15157316818.00
+regency centers,REG,15129287758.00
+nutanix inc,NTNX,14791938252.00
+warner music group,WMG,14777367908.00
+grab holdings limited class a,GRAB,14681364976.00
+logitech international s,LOGI,14600687727.00
+ttm technologies inc,TTMI,14411791938.00
+valley national bancorp,VLY,14278472033.00
+check point software technologies ltd,CHKP,14254408765.00
+ptc inc,PTC,14233778625.00
+exelixis inc,EXEL,14157575050.00
+slm,SLM,14076581147.00
+nova ltd,NVMI,13935720818.00
+iren limited,IREN,13816259537.00
+the cooper companies inc,COO,13814019523.00
+futu holdings limited american depositary shares,FUTU,13743435827.00
+lincoln electric holdings inc,LECO,13725814668.00
+ares capital,ARCC,13656794512.00
+li auto inc,LI,13214320572.00
+texas roadhouse inc,TXRH,12938874713.00
+h world group limited american depositary shares,HTHT,12808367061.00
+icon plc,ICLR,12788274622.00
+gaming and leisure properties inc,GLPI,12776610836.00
+lululemon athletica inc,LULU,12611334399.00
+align technology inc,ALGN,12600493264.00
+madrigal pharmaceuticals inc,MDGL,12572308492.00
+enlight renewable energy ltd,ENLT,12476060048.00
+zebra technologies,ZBRA,12451130502.00
+ies holdings inc,IESC,12413976273.00
+apa,APA,12318437411.00
+coca-cola consolidated inc,COKE,12165290371.00
+draftkings inc,DKNG,12160117305.00
+trimble inc,TRMB,12112474527.00
+semtech,SMTC,12011843114.00
+sei investments co,SEIC,11866131812.00
+costar group inc,CSGP,11846317621.00
+aurora innovation inc,AUR,11845470537.00
+leonardo drs inc,DRS,11828230938.00
+axsome therapeutics inc,AXSM,11813875779.00
+hasbro inc,HAS,11567571524.00
+abivax sa american depositary shares,ABVX,11565078887.00
+saia inc,SAIA,11509295621.00
+biomarin pharmaceutical inc,BMRN,11452102952.00
+five below inc,FIVE,11344947165.00
+hut,HUT,11338790049.00
+rambus inc,RMBS,11317614966.00
+insulet,PODD,11304687444.00
+bio-techne,TECH,11225979447.00
+sanmina,SANM,11083475621.00
+jfrog ltd,FROG,11076398760.00
+domino's pizza inc,DPZ,11040778818.00
+popular inc,BPOP,11031430599.00
+umb financial,UMBF,10981965201.00
+wintrust financial,WTFC,10957562440.00
+maplebear inc,CART,10938287544.00
+summit therapeutics inc,SMMT,10916727602.00
+advanced energy industries inc,AEIS,10862696559.00
+vicor,VICR,10848374866.00
+jack henry & associates inc,JKHY,10590118759.00
+cognex,CGNX,10567635139.00
+zions bancorporation n,ZION,10522948588.00
+paypay,PAYP,10448318573.00
+erie indemnity co class a,ERIE,10414822307.00
+siriusxm holdings inc,SIRI,10315717939.00
+krystal biotech inc,KRYS,10302732526.00
+littelfuse inc,LFUS,10278675031.00
+arrowhead pharmaceuticals inc,ARWR,10278336822.00
+globalstar inc,GSAT,10259326243.00
+old national bancorp,ONB,10204110930.00
+apogee therapeutics inc,APGE,10107830453.00
+smithfield foods inc,SFD,10084822251.00
+the ensign group inc,ENSG,10057868886.00
+wynn resorts limited,WYNN,9977890067.00
+cytokinetics incorporated,CYTK,9968292782.00
+american airlines group inc,AAL,9963767089.00
+lineage inc,LINE,9956199981.00
+docusign inc,DOCU,9868017341.00
+henry schein inc,HSIC,9850381978.00
+viasat inc,VSAT,9807699360.00
+corcept therapeutics incorporated,CORT,9791002131.00
+paramount skydance,PSKY,9787168392.00
+manhattan associates inc,MANH,9688203578.00
+terawulf inc,WULF,9473593107.00
+liberty live holdings inc,LLYVA,9458975345.00
+columbia banking system inc,COLB,9453307902.00
+kymera therapeutics inc,KYMR,9451396861.00
+viavi solutions inc,VIAV,9379705587.00
+firstcash holdings inc,FCFS,9244280555.00
+halozyme therapeutics inc,HALO,9230463660.00
+solstice advanced materials inc,SOLS,9209853813.00
+freedom holding,FRHC,9198177631.00
+match group inc,MTCH,9117222169.00
+protagonist therapeutics inc,PTGX,9021438626.00
+galaxy digital inc,GLXY,8989896745.00
+skyworks solutions inc,SWKS,8955171037.00
+allegro microsystems inc,ALGM,8947027026.00
+ionis pharmaceuticals inc,IONS,8939051654.00
+silicon motion technology,SIMO,8888599867.00
+spyre therapeutics inc,SYRE,8860039740.00
+crinetics pharmaceuticals inc,CRNX,8846433451.00
+alkermes plc,ALKS,8740479319.00
+xp inc,XP,8705049016.00
+kratos defense & security solutions inc,KTOS,8633420063.00
+the trade desk inc,TTD,8628180814.00
+praxis precision medicines inc,PRAX,8617329043.00
+tempus ai inc,TEM,8565239386.00
+aaon inc,AAON,8559773695.00
+sailpoint inc,SAIL,8536104105.00
+commerce bancshares inc,CBSH,8532337058.00
+bok financial,BOKF,8527207160.00
+powell industries inc,POWL,8518448169.00
+applied optoelectronics inc,AAOI,8474037409.00
+tg therapeutics inc,TGTX,8427251079.00
+formfactor inc,FORM,8348176533.00
+repligen,RGEN,8231017421.00
+chime financial inc,CHYM,8230013402.00
+immunovant inc,IMVT,8224777869.00
+healthequity inc,HQY,8129473747.00
+strive inc,ASST,8119047121.00
+tetra tech inc,TTEK,8072515762.00
+cipher digital inc,CIFR,8054178689.00
+vaxcyte inc,PCVX,8005407490.00
+applied digital,APLD,7964397052.00
+grupo financiero galicia s,GGAL,7918830889.00
+immunitybio inc,IBRX,7912759296.00
+maase inc,MAAS,7702698569.00
+fervo energy co class a,FRVO,7653403200.00
+bilibili inc,BILI,7640877686.00
+central bancompany inc,CBC,7581469282.00
+qorvo inc,QRVO,7572438006.00
+mobileye global inc,MBLY,7524933170.00
+legence,LGN,7437871429.00
+celsius holdings inc,CELH,7390562808.00
+servicetitan inc,TTAN,7350860450.00
+vinfast auto ltd,VFS,7322747711.00
+chord energy,CHRD,7264002087.00
+riot platforms inc,RIOT,7254032774.00
+rhythm pharmaceuticals inc,RYTM,7241155256.00
+landstar system inc,LSTR,7205333958.00
+silicon laboratories inc,SLAB,7178658685.00
+pool,POOL,7143375233.00
+mirum pharmaceuticals inc,MIRM,7139682057.00
+aerovironment inc,AVAV,7134973110.00
+liquidia,LQDA,7132922821.00
+core scientific inc,CORZ,7079305453.00
+dropbox inc,DBX,7015350515.00
+sprouts farmers market inc,SFM,7015234633.00
+avnet inc,AVT,6990912424.00
+kanzhun limited american depository shares,BZ,6967539859.00
+cirrus logic inc,CRUS,6954150386.00
+lantheus holdings inc,LNTH,6933146672.00
+maxlinear inc,MXL,6887875166.00
+pilgrim's pride,PPC,6868806437.00
+camtek ltd,CAMT,6854282381.00
+red rock resorts inc,RRR,6802670243.00
+navan inc,NAVN,6788101383.00
+plexus,PLXS,6779809517.00
+firstservice,FSV,6702761301.00
+crocs inc,CROX,6690214207.00
+paylocity holding,PCTY,6688723725.00
+interdigital inc,IDCC,6636744997.00
+erasca inc,ERAS,6632523215.00
+cogent biosciences inc,COGT,6626261195.00
+credit acceptance,CACC,6588275719.00
+enact holdings inc,ACT,6498414680.00
+xenon pharmaceuticals inc,XENE,6492058338.00
+the campbell's co,CPB,6488967848.00
+united bankshares inc,UBSI,6479978695.00
+gds holdings limited ads,GDS,6455164803.00
+morningstar inc,MORN,6433199805.00
+urban outfitters inc,URBN,6425200277.00
+figure technology solutions inc,FIGR,6368496188.00
+lkq,LKQ,6343017837.00
+cg oncology inc,CGON,6337347685.00
+global-e online ltd,GLBE,6259513398.00
+descartes systems group inc,DSGX,6258429550.00
+scholar rock holding,SRRK,6256237527.00
+hancock whitney,HWC,6243482478.00
+myr group inc,MYRG,6196338066.00
+appfolio inc,APPF,6189864787.00
+duolingo inc,DUOL,6184360331.00
+victory capital holdings inc,VCTR,6138053365.00
+caesars entertainment inc,CZR,6086885053.00
+belite bio inc american depositary shares,BLTE,6080384218.00
+ligand pharmaceuticals incorporated,LGND,6077251338.00
+commvault systems inc,CVLT,6070969848.00
+casella waste systems inc,CWST,6063299576.00
+makemytrip limited,MMYT,5999826160.00
+x-energy inc,XE,5973581788.00
+rush enterprises inc,RUSHA,5944601700.00
+garrett motion inc,GTX,5933875545.00
+middleby,MIDD,5893709554.00
+construction partners inc,ROAD,5882157231.00
+sezzle inc,SEZL,5872346857.00
+nice ltd american depositary shares,NICE,5848876487.00
+aci worldwide inc,ACIW,5847573506.00
+lyft inc,LYFT,5826228454.00
+churchill downs incorporated,CHDN,5821085756.00
+mercury systems inc,MRCY,5817593690.00
+bank ozk,OZK,5810671740.00
+selective insurance group inc,SIGI,5810336916.00
+open text,OTEX,5757598802.00
+solv energy inc,MWH,5728805562.00
+oruka therapeutics inc,ORKA,5705826315.00
+weatherford international plc,WFRD,5704398081.00
+dave inc,DAVE,5694260739.00
+avis budget group inc,CAR,5694034493.00
+pricesmart inc,PSMT,5670004075.00
+amneal pharmaceuticals inc,AMRX,5659464330.00
+twist bioscience,TWST,5657348877.00
+billiontoone inc,BLLN,5632721959.00
+amdocs limited,DOX,5620932496.00
+gitlab inc,GTLB,5607480000.00
+nexstar media group inc,NXST,5599166538.00
+stonex group inc,SNEX,5595948133.00
+dianthus therapeutics inc,DNTH,5595635610.00
+vse,VSEC,5581689819.00
+novanta inc,NOVT,5570543846.00
+acm research inc,ACMR,5570173984.00
+phillips edison & co inc,PECO,5549040000.00
+reynolds consumer products inc,REYN,5513674582.00
+qualys inc,QLYS,5508408139.00
+varonis systems inc,VRNS,5472616460.00
+10x genomics inc,TXG,5445150946.00
+ssr mining inc,SSRM,5438789755.00
+bgc group inc,BGC,5377410750.00
+netskope inc,NTSK,5366125677.00
+frontdoor inc,FTDR,5335747024.00
+balchem,BCPC,5288461764.00
+eastern bankshares inc,EBC,5272374088.00
+enphase energy inc,ENPH,5257430996.00
+kulicke and soffa industries inc,KLIC,5240090974.00
+pegasystems inc,PEGA,5195638026.00
+travere therapeutics inc,TVTX,5185284383.00
+gentex,GNTX,5165992899.00
+xometry inc,XMTR,5163624000.00
+stepstone group inc,STEP,5150905556.00
+grifols s,GRFS,5149786261.00
+versant media group inc,VSNT,5099588461.00
+golar lng ltd,GLNG,5087590541.00
+laureate education inc,LAUR,5085411239.00
+tfs financial,TFSL,5078626074.00
+colliers international group inc,CIGI,5069499043.00
+grupo aeroportuario del centro norte s,OMAB,5063163860.00
+sabra health care reit inc,SBRA,5061455207.00
+indivior pharmaceuticals inc,INDV,5060040050.00
+remitly global inc,RELY,5057677118.00
+sotera health co,SHC,5004680745.00
+first financial bankshares inc,FFIN,4977614248.00
+iridium communications inc,IRDM,4960745748.00
+pattern group inc,PTRN,4908033859.00
+kiniksa pharmaceuticals international plc class a,KNSA,4884025256.00
+willscot holdings,WSC,4856087238.00
+science applications international,SAIC,4843866537.00
+ufp industries inc,UFPI,4832251067.00
+minimed group inc,MMED,4789774721.00
+definium therapeutics inc,DFTX,4766763751.00
+radnet inc,RDNT,4748721512.00
+ceco environmental,CECO,4731699023.00
+rigetti computing inc,RGTI,4731697018.00
+international bancshares,IBOC,4714271014.00
+fulton financial,FULT,4686595529.00
+marex group limited,MRX,4659248805.00
+franklin electric co,FELE,4652389030.00
+veracyte inc,VCYT,4634356938.00
+hamilton lane incorporated class a,HLNE,4627910390.00
+sportradar group ag class a,SRAD,4573480530.00
+crispr therapeutics ag common shares,CRSP,4565885813.00
+texas capital bancshares inc,TCBI,4530859921.00
+caris life sciences inc,CAI,4496036454.00
+northwestern energy group inc,NWE,4472862924.00
+synaptics incorporated  $,SYNA,4463038994.00
+merit medical systems inc,MMSI,4458007314.00
+lifestance health group inc,LFST,4450400107.00
+brp inc,DOO,4449998105.00
+celcuity inc,CELC,4427247456.00
+mara holdings inc,MARA,4424644187.00
+livanova plc,LIVN,4422149809.00
+life360 inc,LIF,4391917652.00
+liberty broadband,LBRDA,4358026060.00
+alignment healthcare inc,ALHC,4345544959.00
+acadia pharmaceuticals inc,ACAD,4339116946.00
+atour lifestyle holdings limited american depositary shares,ATAT,4339097736.00
+methanex,MEOH,4334719656.00
+cavco industries inc,CVCO,4328934786.00
+oxford lane capital,OXLC,4328282000.00
+tenable holdings inc,TENB,4318250463.00
+viking therapeutics inc,VKTX,4304697988.00
+legend biotech,LEGN,4296161389.00
+cheesecake factory incorporated (the),CAKE,4290827949.00
+edgewise therapeutics inc,EWTX,4266062688.00
+dlocal limited class a common shares,DLO,4258817445.00
+ipg photonics,IPGP,4246483781.00
+opendoor technologies inc,OPEN,4244937654.00
+liberty latin america ltd,LILA,4242490579.00
+the vita coco co inc,COCO,4241470432.00
+impinj inc,PI,4241289215.00
+exlservice holdings inc,EXLS,4231323274.00
+waystar holding,WAY,4221801731.00
+ultra clean holdings inc,UCTT,4194140613.00
+dorman products inc,DORM,4191882934.00
+cal-maine foods inc,CALM,4177193764.00
+mattel inc,MAT,4164298000.00
+aura minerals inc,AUGO,4162648599.00
+cathay general bancorp,CATY,4156199450.00
+equipmentshare,EQPT,4146522844.00
+chronoscale holdings,CHRN,4116840289.00
+wsfs financial,WSFS,4105754789.00
+tango therapeutics inc,TNGX,4087751971.00
+diodes incorporated,DIOD,4070014261.00
+century aluminum co,CENX,4060905148.00
+independent bank,IBCP,4051503267.00
+axcelis technologies inc,ACLS,4050727625.00
+ollie's bargain outlet holdings inc,OLLI,4042511636.00
+marketaxess holdings inc,MKTX,4011338060.00
+power integrations inc,POWI,3982028657.00
+almonty industries inc,ALM,3980225890.00
+interparfums inc,IPAR,3979523547.00
+the chefs' warehouse inc,CHEF,3973800335.00
+cvb financial,CVBF,3972006462.00
+icu medical inc,ICUI,3956984377.00
+extreme networks inc,EXTR,3942959353.00
+dyne therapeutics inc,DYN,3916118513.00
+webull,BULL,3911526281.00
+liftoff mobile inc,LFTO,3910337477.00
+otter tail,OTTR,3899697773.00
+skywest inc,SKYW,3893053183.00
+wesbanco inc,WSBC,3878000179.00
+bancfirst,BANF,3874525604.00
+nlight inc,LASR,3840022865.00
+wingstop inc,WING,3833662649.00
+patterson-uti energy inc,PTEN,3822749766.00
+veon ltd,VEON,3814880363.00
+the baldwin insurance group inc,BWIN,3814396807.00
+liberty global ltd,LBTYA,3803619423.00
+cellebrite di ltd,CLBT,3793979617.00
+fermi inc,FRMI,3784003108.00
+first advantage,FA,3763522811.00
+universal display,OLED,3757836619.00
+relay therapeutics inc,RLAY,3750299180.00
+first interstate bancsystem inc,FIBK,3748743701.00
+itron inc,ITRI,3744236157.00
+brighthouse financial inc,BHF,3733688796.00
+calumet inc,CLMT,3730769363.00
+joyy inc,JOYY,3705880727.00
+denali therapeutics inc,DNLI,3704285262.00
+grand canyon education inc,LOPE,3695164862.00
+alumis inc,ALMS,3669219184.00
+palomar holdings inc,PLMR,3666545514.00
+cleanspark inc,CLSK,3659238722.00
+atlanta braves holdings inc,BATRA,3650424853.00
+newamsterdam pharma co n,NAMS,3632206628.00
+genmab a/s ads,GMAB,3628185284.00
+irhythm holdings inc,IRTC,3624723602.00
+quantumscape,QS,3623204498.00
+monday,MNDY,3602971086.00
+telix pharmaceuticals limited american depositary shares,TLX,3596118375.00
+mechanics bancorp class a,MCHB,3573413431.00
+ondas inc,ONDS,3564648200.00
+ccc intelligent solutions holdings inc,CCC,3559794351.00
+arcbest,ARCB,3539607063.00
+adaptive biotechnologies,ADPT,3538581507.00
+first hawaiian inc,FHB,3528428462.00
+arcutis biotherapeutics inc,ARQT,3516093643.00
+bel fuse inc,BELFA,3489329622.00
+osi systems inc,OSIS,3483411558.00
+usa rare earth inc,USAR,3417568673.00
+insight enterprises inc,NSIT,3413193641.00
+option care health inc,OPCH,3390223811.00
+golub capital bdc inc,GBDC,3368202690.00
+structure therapeutics inc,GPCR,3347609704.00
+people incorporated,PPLI,3347437320.00
+privia health group inc,PRVA,3338697849.00
+parabilis medicines inc,PBLS,3322645118.00
+vicore pharma holding ab american depositary shares,VCRE,3279773158.00

@@ -1,0 +1,307 @@
+2026-05-26 14:15:35 - INFO - <module> - Starting to Fecth Dividend Per Share Data=====
+2026-05-26 14:15:35 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-05-26 14:15:35 - INFO - load_nasdaq_data - File exists at True
+2026-05-26 14:15:35 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 5337
+2026-05-26 14:15:35 - INFO - extract_columns - Extraction Complete:3 columns retained
+2026-05-26 14:15:35 - INFO - extract_columns - Extraction Complete. Retained: symbol, name, market_cap
+2026-05-26 14:15:35 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 14:15:35 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 14:15:35 - INFO - build_master_list - Master List Built: 5327 primary records identified.
+2026-05-26 14:16:00 - INFO - match_and_categorize - Matching and Categorization Complete
+2026-05-26 14:16:00 - INFO - get_top_300 - Top 300 list generated. Largest: nvidia
+2026-05-26 14:16:00 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 14:16:00 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 14:16:00 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 14:16:00 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 14:16:00 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 14:16:00 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 14:16:00 - INFO - validate_dividend_tickers - Pandera Validation successfully passed.
+2026-05-26 14:16:00 - INFO - validate_dividend_tickers - Final validated dataset: 300 rows after dropping Nans.
+2026-05-26 14:16:45 - INFO - <module> - Starting to Fecth Dividend Per Share Data=====
+2026-05-26 14:16:45 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-05-26 14:16:45 - INFO - load_nasdaq_data - File exists at True
+2026-05-26 14:16:45 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 5337
+2026-05-26 14:16:45 - INFO - extract_columns - Extraction Complete:3 columns retained
+2026-05-26 14:16:45 - INFO - extract_columns - Extraction Complete. Retained: symbol, name, market_cap
+2026-05-26 14:16:45 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 14:16:45 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 14:16:45 - INFO - build_master_list - Master List Built: 5327 primary records identified.
+2026-05-26 14:17:10 - INFO - match_and_categorize - Matching and Categorization Complete
+2026-05-26 14:17:10 - INFO - get_top_300 - Top 300 list generated. Largest: nvidia
+2026-05-26 14:17:10 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 14:17:10 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 14:17:10 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 14:17:10 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 14:17:10 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 14:17:10 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 14:17:10 - INFO - validate_dividend_tickers - Pandera Validation successfully passed.
+2026-05-26 14:17:10 - INFO - validate_dividend_tickers - Final validated dataset: 300 rows after dropping Nans.
+2026-05-26 14:18:04 - INFO - <module> - Starting to Fecth Dividend Per Share Data=====
+2026-05-26 14:18:04 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-05-26 14:18:04 - INFO - load_nasdaq_data - File exists at True
+2026-05-26 14:18:04 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 5337
+2026-05-26 14:18:04 - INFO - extract_columns - Extraction Complete:3 columns retained
+2026-05-26 14:18:04 - INFO - extract_columns - Extraction Complete. Retained: symbol, name, market_cap
+2026-05-26 14:18:04 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 14:18:04 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 14:18:04 - INFO - build_master_list - Master List Built: 5327 primary records identified.
+2026-05-26 14:18:28 - INFO - match_and_categorize - Matching and Categorization Complete
+2026-05-26 14:18:28 - INFO - get_top_300 - Top 300 list generated. Largest: nvidia
+2026-05-26 14:18:28 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 14:18:28 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 14:18:28 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 14:18:28 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 14:18:28 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 14:18:28 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 14:18:28 - INFO - validate_dividend_tickers - Pandera Validation successfully passed.
+2026-05-26 14:18:28 - INFO - validate_dividend_tickers - Final validated dataset: 300 rows after dropping Nans.
+2026-05-26 14:30:59 - INFO - <module> - Starting to Fecth Dividend Per Share Data=====
+2026-05-26 14:30:59 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-05-26 14:30:59 - INFO - load_nasdaq_data - File exists at True
+2026-05-26 14:30:59 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 5337
+2026-05-26 14:30:59 - INFO - extract_columns - Extraction Complete:3 columns retained
+2026-05-26 14:30:59 - INFO - extract_columns - Extraction Complete. Retained: symbol, name, market_cap
+2026-05-26 14:30:59 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 14:30:59 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 14:30:59 - INFO - build_master_list - Master List Built: 5327 primary records identified.
+2026-05-26 14:31:23 - INFO - match_and_categorize - Matching and Categorization Complete
+2026-05-26 14:31:23 - INFO - get_top_300 - Top 300 list generated. Largest: nvidia
+2026-05-26 14:31:23 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 14:31:23 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 14:31:23 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 14:31:23 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 14:31:23 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 14:31:23 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 14:31:23 - INFO - validate_dividend_tickers - Pandera Validation successfully passed.
+2026-05-26 14:31:23 - INFO - validate_dividend_tickers - Final validated dataset: 300 rows after dropping Nans.
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  1 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  2 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  3 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  4 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  5 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  6 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  7 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  8 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  9 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 10 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 11 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 12 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 13 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 14 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 15 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 16 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 17 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 18 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 19 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 20 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 21 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 22 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 23 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 24 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 25 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 26 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 27 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 28 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 29 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 30 | Size: 10
+2026-05-26 14:31:23 - INFO - generate_cik_batches - COMPLETED: Generate 30 batches
+2026-05-26 15:29:38 - INFO - <module> - Starting to Fecth Dividend Per Share Data=====
+2026-05-26 15:29:38 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-05-26 15:29:38 - INFO - load_nasdaq_data - File exists at True
+2026-05-26 15:29:38 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 5337
+2026-05-26 15:29:38 - INFO - extract_columns - Extraction Complete:3 columns retained
+2026-05-26 15:29:38 - INFO - extract_columns - Extraction Complete. Retained: symbol, name, market_cap
+2026-05-26 15:29:38 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 15:29:38 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 15:29:38 - INFO - build_master_list - Master List Built: 5327 primary records identified.
+2026-05-26 15:30:08 - INFO - match_and_categorize - Matching and Categorization Complete
+2026-05-26 15:30:08 - INFO - get_top_300 - Top 300 list generated. Largest: nvidia
+2026-05-26 15:30:08 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 15:30:08 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 15:30:08 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 15:30:08 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 15:30:08 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 15:30:08 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 15:30:08 - INFO - validate_dividend_tickers - Pandera Validation successfully passed.
+2026-05-26 15:30:08 - INFO - validate_dividend_tickers - Final validated dataset: 300 rows after dropping Nans.
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  1 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  2 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  3 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  4 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  5 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  6 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  7 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  8 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  9 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 10 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 11 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 12 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 13 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 14 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 15 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 16 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 17 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 18 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 19 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 20 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 21 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 22 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 23 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 24 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 25 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 26 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 27 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 28 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 29 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 30 | Size: 10
+2026-05-26 15:30:08 - INFO - generate_cik_batches - COMPLETED: Generate 30 batches
+2026-05-26 15:42:08 - INFO - <module> - Starting to Fecth Dividend Per Share Data=====
+2026-05-26 15:42:08 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-05-26 15:42:08 - INFO - load_nasdaq_data - File exists at True
+2026-05-26 15:42:08 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 5337
+2026-05-26 15:42:08 - INFO - extract_columns - Extraction Complete:3 columns retained
+2026-05-26 15:42:08 - INFO - extract_columns - Extraction Complete. Retained: symbol, name, market_cap
+2026-05-26 15:42:08 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 15:42:08 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 15:42:08 - INFO - build_master_list - Master List Built: 5327 primary records identified.
+2026-05-26 15:43:32 - INFO - match_and_categorize - Matching and Categorization Complete
+2026-05-26 15:43:32 - INFO - get_top_300 - Top 300 list generated. Largest: nvidia
+2026-05-26 15:43:32 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 15:43:32 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 15:43:32 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 15:43:32 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 15:43:32 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 15:43:32 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 15:43:32 - INFO - validate_dividend_tickers - Pandera Validation successfully passed.
+2026-05-26 15:43:32 - INFO - validate_dividend_tickers - Final validated dataset: 300 rows after dropping Nans.
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  1 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  2 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  3 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  4 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  5 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  6 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  7 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  8 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  9 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 10 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 11 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 12 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 13 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 14 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 15 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 16 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 17 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 18 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 19 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 20 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 21 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 22 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 23 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 24 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 25 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 26 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 27 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 28 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 29 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 30 | Size: 10
+2026-05-26 15:43:32 - INFO - generate_cik_batches - COMPLETED: Generate 30 batches
+2026-05-26 15:43:51 - INFO - <module> - Starting to Fecth Dividend Per Share Data=====
+2026-05-26 15:43:51 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-05-26 15:43:51 - INFO - load_nasdaq_data - File exists at True
+2026-05-26 15:43:51 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 5337
+2026-05-26 15:43:51 - INFO - extract_columns - Extraction Complete:3 columns retained
+2026-05-26 15:43:51 - INFO - extract_columns - Extraction Complete. Retained: symbol, name, market_cap
+2026-05-26 15:43:51 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 15:43:51 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 15:43:51 - INFO - build_master_list - Master List Built: 5327 primary records identified.
+2026-05-26 15:44:20 - INFO - match_and_categorize - Matching and Categorization Complete
+2026-05-26 15:44:20 - INFO - get_top_300 - Top 300 list generated. Largest: nvidia
+2026-05-26 15:44:20 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 15:44:20 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 15:44:20 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 15:44:20 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 15:44:20 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 15:44:20 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 15:44:20 - INFO - validate_dividend_tickers - Pandera Validation successfully passed.
+2026-05-26 15:44:20 - INFO - validate_dividend_tickers - Final validated dataset: 300 rows after dropping Nans.
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  1 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  2 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  3 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  4 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  5 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  6 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  7 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  8 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  9 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 10 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 11 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 12 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 13 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 14 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 15 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 16 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 17 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 18 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 19 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 20 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 21 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 22 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 23 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 24 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 25 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 26 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 27 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 28 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 29 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 30 | Size: 10
+2026-05-26 15:44:20 - INFO - generate_cik_batches - COMPLETED: Generate 30 batches
+2026-05-26 15:49:39 - INFO - <module> - Starting to Fecth Dividend Per Share Data=====
+2026-05-26 15:49:39 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-05-26 15:49:39 - INFO - load_nasdaq_data - File exists at True
+2026-05-26 15:49:39 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 5337
+2026-05-26 15:49:39 - INFO - extract_columns - Extraction Complete:3 columns retained
+2026-05-26 15:49:39 - INFO - extract_columns - Extraction Complete. Retained: symbol, name, market_cap
+2026-05-26 15:49:39 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 15:49:39 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-05-26 15:49:39 - INFO - build_master_list - Master List Built: 5327 primary records identified.
+2026-05-26 15:50:59 - INFO - match_and_categorize - Matching and Categorization Complete
+2026-05-26 15:50:59 - INFO - get_top_300 - Top 300 list generated. Largest: nvidia
+2026-05-26 15:50:59 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 15:50:59 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 15:50:59 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 15:50:59 - INFO - validate_top_300 - Market Cap Values are a float
+2026-05-26 15:50:59 - INFO - validate_top_300 - Validation Pass: 300 unique symbols. Minimum Cap: $32,368,194,373
+2026-05-26 15:50:59 - INFO - validate_top_300 - Complete validation process of top 300 nasdaq public listed companies by Market Cap
+2026-05-26 15:50:59 - INFO - validate_dividend_tickers - Pandera Validation successfully passed.
+2026-05-26 15:50:59 - INFO - validate_dividend_tickers - Final validated dataset: 300 rows after dropping Nans.
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  1 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  2 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  3 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  4 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  5 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  6 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  7 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  8 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch ===  9 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 10 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 11 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 12 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 13 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 14 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 15 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 16 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 17 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 18 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 19 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 20 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 21 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 22 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 23 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 24 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 25 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 26 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 27 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 28 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 29 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - Generated Ticcker CIK Batch === 30 | Size: 10
+2026-05-26 15:51:00 - INFO - generate_cik_batches - COMPLETED: Generate 30 batches

@@ -1,0 +1,88 @@
+2026-08-24 09:03:37 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:03:37 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:03:45 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:03:45 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:03:45 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:07:25 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:07:25 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:09:12 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:09:12 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:10:21 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:10:21 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:10:26 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:10:26 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:10:26 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:11:33 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:11:33 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:11:38 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:11:38 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:11:38 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:13:30 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:13:30 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:13:36 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:13:36 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:13:36 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:13:57 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:13:57 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:14:02 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:14:02 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:14:03 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:31:08 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:31:08 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:31:13 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-24 09:31:38 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:31:38 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:31:43 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-24 09:31:43 - WARNING - get_todays_data - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-24 09:31:43 - INFO - get_todays_data - Dataframe validation complete
+2026-08-24 09:31:43 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:31:43 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:31:43 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-24 09:31:43 - WARNING - get_todays_data - Number of columns don't match. Model has: 25 Final dataframe has: 0
+2026-08-24 09:31:43 - INFO - get_todays_data - Dataframe validation complete
+2026-08-24 09:31:43 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:33:22 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:33:22 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:33:27 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-24 09:33:27 - WARNING - get_todays_data - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-24 09:33:27 - INFO - get_todays_data - Dataframe validation complete
+2026-08-24 09:33:27 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:33:27 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:33:27 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-24 09:33:27 - WARNING - get_todays_data - Number of columns don't match. Model has: 25 Final dataframe has: 0
+2026-08-24 09:33:27 - INFO - get_todays_data - Dataframe validation complete
+2026-08-24 09:33:27 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:35:33 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:35:48 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:35:48 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:35:54 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-24 09:35:54 - WARNING - get_todays_data - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-24 09:35:54 - INFO - get_todays_data - Dataframe validation complete
+2026-08-24 09:35:54 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:35:54 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 09:35:54 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-24 09:35:54 - WARNING - get_todays_data - Number of columns don't match. Model has: 25 Final dataframe has: 0
+2026-08-24 09:35:54 - INFO - get_todays_data - Dataframe validation complete
+2026-08-24 09:35:54 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 09:38:52 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 09:38:52 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 10:36:59 - INFO - <module> - STARTED: Connecting & Reading Data From the Database====
+2026-08-24 10:36:59 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 10:37:05 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-24 10:37:05 - WARNING - get_todays_data - Number of columns don't match. Model has: 15 Final dataframe has: 0
+2026-08-24 10:37:05 - INFO - get_todays_data - Dataframe validation complete
+2026-08-24 10:37:05 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 
+2026-08-24 10:37:05 - INFO - get_todays_data - STARTING: Getting today's data===
+2026-08-24 10:37:06 - INFO - get_todays_data - 
+Validating the final dataframe===
+2026-08-24 10:37:06 - WARNING - get_todays_data - Number of columns don't match. Model has: 25 Final dataframe has: 0
+2026-08-24 10:37:06 - INFO - get_todays_data - Dataframe validation complete
+2026-08-24 10:37:06 - INFO - get_todays_data - COMPLETED:Today's Data already pulled from the database 

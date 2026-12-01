@@ -1,0 +1,1675 @@
+2026-08-14 11:03:51 - INFO - <module> - Starting the filtering process...
+2026-08-14 11:03:51 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 11:03:52 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-08-14 11:03:52 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-08-14 11:03:52 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 600 list is ready and fresh
+2026-08-14 11:03:52 - INFO - fetch_raw_data - Fetching last 63 trading days: 2026-05-15 to 2026-08-14
+2026-08-14 11:03:52 - INFO - fetch_raw_data - Note: end date 2026-08-14 may not be available yet if market is open or data unpublished
+2026-08-14 11:03:52 - INFO - fetch_raw_data - Processing=======Batch 1
+2026-08-14 11:03:59 - INFO - fetch_raw_data - Batch 1: successful on attempt 1
+2026-08-14 11:04:00 - INFO - fetch_raw_data - Processing=======Batch 2
+2026-08-14 11:04:07 - INFO - fetch_raw_data - Batch 2: successful on attempt 1
+2026-08-14 11:04:08 - INFO - fetch_raw_data - Processing=======Batch 3
+2026-08-14 11:04:15 - INFO - fetch_raw_data - Batch 3: successful on attempt 1
+2026-08-14 11:04:16 - INFO - fetch_raw_data - Processing=======Batch 4
+2026-08-14 11:04:24 - INFO - fetch_raw_data - Batch 4: successful on attempt 1
+2026-08-14 11:04:25 - INFO - fetch_raw_data - Processing=======Batch 5
+2026-08-14 11:04:38 - WARNING - fetch_raw_data - Attempt 1 failed for batch 5. Retrying in 3.38s... Error: 'bkng'
+2026-08-14 11:04:48 - INFO - fetch_raw_data - Batch 5: successful on attempt 2
+2026-08-14 11:04:49 - INFO - fetch_raw_data - Processing=======Batch 6
+2026-08-14 11:05:03 - INFO - fetch_raw_data - Batch 6: successful on attempt 1
+2026-08-14 11:05:04 - INFO - fetch_raw_data - Processing=======Batch 7
+2026-08-14 11:05:11 - INFO - fetch_raw_data - Batch 7: successful on attempt 1
+2026-08-14 11:05:12 - INFO - fetch_raw_data - Processing=======Batch 8
+2026-08-14 11:05:22 - INFO - fetch_raw_data - Batch 8: successful on attempt 1
+2026-08-14 11:05:23 - INFO - fetch_raw_data - Processing=======Batch 9
+2026-08-14 11:05:29 - INFO - fetch_raw_data - Batch 9: successful on attempt 1
+2026-08-14 11:05:30 - INFO - fetch_raw_data - Processing=======Batch 10
+2026-08-14 11:05:35 - INFO - fetch_raw_data - Batch 10: successful on attempt 1
+2026-08-14 11:05:36 - INFO - fetch_raw_data - Processing=======Batch 11
+2026-08-14 11:05:44 - INFO - fetch_raw_data - Batch 11: successful on attempt 1
+2026-08-14 11:05:45 - INFO - fetch_raw_data - Processing=======Batch 12
+2026-08-14 11:05:52 - INFO - fetch_raw_data - Batch 12: successful on attempt 1
+2026-08-14 11:05:53 - INFO - fetch_raw_data - Processing=======Batch 13
+2026-08-14 11:06:00 - INFO - fetch_raw_data - Batch 13: successful on attempt 1
+2026-08-14 11:06:01 - INFO - fetch_raw_data - Processing=======Batch 14
+2026-08-14 11:06:07 - INFO - fetch_raw_data - Batch 14: successful on attempt 1
+2026-08-14 11:06:08 - INFO - fetch_raw_data - Processing=======Batch 15
+2026-08-14 11:06:15 - INFO - fetch_raw_data - Batch 15: successful on attempt 1
+2026-08-14 11:06:16 - INFO - fetch_raw_data - Processing=======Batch 16
+2026-08-14 11:06:23 - INFO - fetch_raw_data - Batch 16: successful on attempt 1
+2026-08-14 11:06:24 - INFO - fetch_raw_data - Processing=======Batch 17
+2026-08-14 11:06:36 - INFO - fetch_raw_data - Batch 17: successful on attempt 1
+2026-08-14 11:06:37 - INFO - fetch_raw_data - Processing=======Batch 18
+2026-08-14 11:06:43 - INFO - fetch_raw_data - Batch 18: successful on attempt 1
+2026-08-14 11:06:44 - INFO - fetch_raw_data - Processing=======Batch 19
+2026-08-14 11:06:51 - INFO - fetch_raw_data - Batch 19: successful on attempt 1
+2026-08-14 11:06:52 - INFO - fetch_raw_data - Processing=======Batch 20
+2026-08-14 11:06:59 - INFO - fetch_raw_data - Batch 20: successful on attempt 1
+2026-08-14 11:07:00 - INFO - fetch_raw_data - Processing=======Batch 21
+2026-08-14 11:07:07 - INFO - fetch_raw_data - Batch 21: successful on attempt 1
+2026-08-14 11:07:08 - INFO - fetch_raw_data - Processing=======Batch 22
+2026-08-14 11:07:14 - INFO - fetch_raw_data - Batch 22: successful on attempt 1
+2026-08-14 11:07:15 - INFO - fetch_raw_data - Processing=======Batch 23
+2026-08-14 11:07:25 - INFO - fetch_raw_data - Batch 23: successful on attempt 1
+2026-08-14 11:07:27 - INFO - fetch_raw_data - Processing=======Batch 24
+2026-08-14 11:07:34 - INFO - fetch_raw_data - Batch 24: successful on attempt 1
+2026-08-14 11:07:35 - INFO - fetch_raw_data - Processing=======Batch 25
+2026-08-14 11:07:41 - INFO - fetch_raw_data - Batch 25: successful on attempt 1
+2026-08-14 11:07:42 - INFO - fetch_raw_data - Processing=======Batch 26
+2026-08-14 11:07:48 - INFO - fetch_raw_data - Batch 26: successful on attempt 1
+2026-08-14 11:07:49 - INFO - fetch_raw_data - Processing=======Batch 27
+2026-08-14 11:07:56 - INFO - fetch_raw_data - Batch 27: successful on attempt 1
+2026-08-14 11:07:57 - INFO - fetch_raw_data - Processing=======Batch 28
+2026-08-14 11:08:04 - INFO - fetch_raw_data - Batch 28: successful on attempt 1
+2026-08-14 11:08:05 - INFO - fetch_raw_data - Processing=======Batch 29
+2026-08-14 11:08:11 - INFO - fetch_raw_data - Batch 29: successful on attempt 1
+2026-08-14 11:08:12 - INFO - fetch_raw_data - Processing=======Batch 30
+2026-08-14 11:08:20 - INFO - fetch_raw_data - Batch 30: successful on attempt 1
+2026-08-14 11:08:21 - INFO - fetch_raw_data - Processing=======Batch 31
+2026-08-14 11:08:30 - INFO - fetch_raw_data - Batch 31: successful on attempt 1
+2026-08-14 11:08:31 - INFO - fetch_raw_data - Processing=======Batch 32
+2026-08-14 11:08:37 - INFO - fetch_raw_data - Batch 32: successful on attempt 1
+2026-08-14 11:08:38 - INFO - fetch_raw_data - Processing=======Batch 33
+2026-08-14 11:08:45 - INFO - fetch_raw_data - Batch 33: successful on attempt 1
+2026-08-14 11:08:46 - INFO - fetch_raw_data - Processing=======Batch 34
+2026-08-14 11:08:52 - INFO - fetch_raw_data - Batch 34: successful on attempt 1
+2026-08-14 11:08:53 - INFO - fetch_raw_data - Processing=======Batch 35
+2026-08-14 11:08:59 - INFO - fetch_raw_data - Batch 35: successful on attempt 1
+2026-08-14 11:09:00 - INFO - fetch_raw_data - Processing=======Batch 36
+2026-08-14 11:09:07 - INFO - fetch_raw_data - Batch 36: successful on attempt 1
+2026-08-14 11:09:08 - INFO - fetch_raw_data - Processing=======Batch 37
+2026-08-14 11:09:14 - INFO - fetch_raw_data - Batch 37: successful on attempt 1
+2026-08-14 11:09:15 - INFO - fetch_raw_data - Processing=======Batch 38
+2026-08-14 11:09:21 - INFO - fetch_raw_data - Batch 38: successful on attempt 1
+2026-08-14 11:09:22 - INFO - fetch_raw_data - Processing=======Batch 39
+2026-08-14 11:09:30 - INFO - fetch_raw_data - Batch 39: successful on attempt 1
+2026-08-14 11:09:31 - INFO - fetch_raw_data - Processing=======Batch 40
+2026-08-14 11:09:38 - INFO - fetch_raw_data - Batch 40: successful on attempt 1
+2026-08-14 11:09:39 - INFO - fetch_raw_data - Processing=======Batch 41
+2026-08-14 11:09:49 - INFO - fetch_raw_data - Batch 41: successful on attempt 1
+2026-08-14 11:09:50 - INFO - fetch_raw_data - Processing=======Batch 42
+2026-08-14 11:09:56 - INFO - fetch_raw_data - Batch 42: successful on attempt 1
+2026-08-14 11:09:57 - INFO - fetch_raw_data - Processing=======Batch 43
+2026-08-14 11:10:04 - INFO - fetch_raw_data - Batch 43: successful on attempt 1
+2026-08-14 11:10:05 - INFO - fetch_raw_data - Processing=======Batch 44
+2026-08-14 11:10:11 - INFO - fetch_raw_data - Batch 44: successful on attempt 1
+2026-08-14 11:10:12 - INFO - fetch_raw_data - Processing=======Batch 45
+2026-08-14 11:10:18 - INFO - fetch_raw_data - Batch 45: successful on attempt 1
+2026-08-14 11:10:19 - INFO - fetch_raw_data - Processing=======Batch 46
+2026-08-14 11:10:27 - INFO - fetch_raw_data - Batch 46: successful on attempt 1
+2026-08-14 11:10:28 - INFO - fetch_raw_data - Processing=======Batch 47
+2026-08-14 11:10:34 - INFO - fetch_raw_data - Batch 47: successful on attempt 1
+2026-08-14 11:10:35 - INFO - fetch_raw_data - Processing=======Batch 48
+2026-08-14 11:10:42 - INFO - fetch_raw_data - Batch 48: successful on attempt 1
+2026-08-14 11:10:43 - INFO - fetch_raw_data - Processing=======Batch 49
+2026-08-14 11:10:49 - INFO - fetch_raw_data - Batch 49: successful on attempt 1
+2026-08-14 11:10:53 - INFO - fetch_raw_data - Processing=======Batch 50
+2026-08-14 11:11:00 - INFO - fetch_raw_data - Batch 50: successful on attempt 1
+2026-08-14 11:11:04 - INFO - fetch_raw_data - Processing=======Batch 51
+2026-08-14 11:11:20 - INFO - fetch_raw_data - Batch 51: successful on attempt 1
+2026-08-14 11:11:21 - INFO - fetch_raw_data - Processing=======Batch 52
+2026-08-14 11:11:28 - INFO - fetch_raw_data - Batch 52: successful on attempt 1
+2026-08-14 11:11:29 - INFO - fetch_raw_data - Processing=======Batch 53
+2026-08-14 11:11:35 - INFO - fetch_raw_data - Batch 53: successful on attempt 1
+2026-08-14 11:11:36 - INFO - fetch_raw_data - Processing=======Batch 54
+2026-08-14 11:11:43 - INFO - fetch_raw_data - Batch 54: successful on attempt 1
+2026-08-14 11:11:44 - INFO - fetch_raw_data - Processing=======Batch 55
+2026-08-14 11:11:51 - INFO - fetch_raw_data - Batch 55: successful on attempt 1
+2026-08-14 11:11:53 - INFO - fetch_raw_data - Processing=======Batch 56
+2026-08-14 11:12:09 - INFO - fetch_raw_data - Batch 56: successful on attempt 1
+2026-08-14 11:12:10 - INFO - fetch_raw_data - Processing=======Batch 57
+2026-08-14 11:12:17 - INFO - fetch_raw_data - Batch 57: successful on attempt 1
+2026-08-14 11:12:18 - INFO - fetch_raw_data - Processing=======Batch 58
+2026-08-14 11:12:25 - INFO - fetch_raw_data - Batch 58: successful on attempt 1
+2026-08-14 11:12:26 - INFO - fetch_raw_data - Processing=======Batch 59
+2026-08-14 11:12:33 - INFO - fetch_raw_data - Batch 59: successful on attempt 1
+2026-08-14 11:12:34 - INFO - fetch_raw_data - Processing=======Batch 60
+2026-08-14 11:12:43 - INFO - fetch_raw_data - Batch 60: successful on attempt 1
+2026-08-14 11:12:44 - INFO - fetch_raw_data - Glueing all batches together.......
+2026-08-14 11:12:44 - INFO - fetch_raw_data - fetch_raw_data completed → 36839 rows, 600 unique tickers
+2026-08-14 11:12:45 - INFO - validate_data_out - VALIDATION OF HISTORICAL DATA COMPLETE
+2026-08-14 11:12:47 - INFO - get_historical_data - Pipeline Executed successfully. Historical Data is ready
+2026-08-14 11:12:47 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 11:12:47 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 11:12:47 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 11:12:47 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:12:47 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:12:48 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 11:12:48 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 11:12:48 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 11:12:48 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 11:12:48 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 11:12:48 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 11:12:48 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 11:12:48 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 11:12:48 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 11:12:48 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 11:12:48 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 11:12:48 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 11:12:48 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 11:12:48 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 11:12:48 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 11:12:48 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 11:12:48 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 11:12:48 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 11:12:48 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 11:12:48 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 11:12:48 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 11:12:48 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 11:14:39 - INFO - <module> - Starting the filtering process...
+2026-08-14 11:14:39 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 11:14:40 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 11:14:40 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 11:14:40 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 11:14:40 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 11:14:40 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:14:40 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:14:40 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 11:14:40 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 11:14:40 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 11:14:40 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 11:14:40 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 11:14:40 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 11:14:40 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 11:14:40 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 11:14:40 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 11:14:40 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 11:14:40 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 11:14:40 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 11:14:40 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 11:14:40 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 11:14:40 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 11:14:40 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 11:14:40 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 11:14:40 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 11:14:40 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 11:14:40 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 11:14:40 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 11:14:40 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 11:47:29 - INFO - <module> - Starting the filtering process...
+2026-08-14 11:47:29 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 11:47:29 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 11:47:29 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 11:47:29 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 11:47:29 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 11:47:29 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:47:29 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:47:29 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 11:47:29 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 11:47:29 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 11:47:29 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 11:47:29 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 11:47:29 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 11:47:29 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 11:47:29 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 11:47:29 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 11:47:29 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 11:47:29 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 11:47:29 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 11:47:29 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 11:47:29 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 11:47:29 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 11:47:29 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 11:47:29 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 11:47:29 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 11:47:29 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 11:47:29 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 11:47:29 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 11:47:29 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 11:48:03 - INFO - <module> - Starting the filtering process...
+2026-08-14 11:48:03 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 11:48:04 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 11:48:04 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 11:48:04 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 11:48:04 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 11:48:04 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:48:04 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:48:04 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 11:48:04 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 11:48:04 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 11:48:04 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 11:48:04 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 11:48:04 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 11:48:04 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 11:48:04 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 11:48:04 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 11:48:04 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 11:48:04 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 11:48:04 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 11:48:04 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 11:48:04 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 11:48:04 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 11:48:04 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 11:48:04 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 11:48:04 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 11:48:04 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 11:48:04 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 11:48:04 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 11:48:04 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 11:48:53 - INFO - <module> - Starting the filtering process...
+2026-08-14 11:48:53 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 11:48:54 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 11:48:54 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 11:48:54 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 11:48:54 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 11:48:54 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:48:54 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 11:48:54 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 11:48:54 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 11:48:54 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 11:48:54 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 11:48:54 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 11:48:54 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 11:48:54 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 11:48:54 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 11:48:54 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 11:48:54 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 11:48:54 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 11:48:54 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 11:48:54 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 11:48:54 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 11:48:54 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 11:48:54 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 11:48:54 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 11:48:54 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 11:48:54 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 11:48:54 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 11:48:54 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 11:48:54 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:06:29 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:06:29 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:06:30 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:06:30 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:06:30 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:06:30 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:06:30 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:06:30 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:06:30 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:06:30 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:06:30 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:06:30 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:06:30 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:06:30 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:06:30 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:06:30 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:06:30 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 12:06:30 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:06:30 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:06:30 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:06:30 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:06:30 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:06:30 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:06:30 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:06:30 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:06:30 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:06:30 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:06:30 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:06:30 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:06:30 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:07:54 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:07:54 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:07:54 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:07:54 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:07:54 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:07:54 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:07:54 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:07:54 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:07:54 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:07:54 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:07:54 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:07:54 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:07:54 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:07:54 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:07:54 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:07:54 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:07:54 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 12:07:54 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:07:54 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:07:54 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:07:54 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:07:54 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:07:54 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:07:54 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:07:54 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:07:54 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:07:54 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:07:54 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:07:54 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:07:54 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:10:28 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:10:28 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:10:28 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:10:28 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:10:28 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:10:28 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:10:28 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:10:28 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:10:28 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:10:28 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:10:28 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:10:28 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:10:28 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:10:28 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:10:28 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:10:28 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:10:28 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 12:10:28 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:10:28 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:10:28 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:10:28 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:10:28 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:10:28 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:10:28 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:10:28 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:10:28 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:10:28 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:10:28 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:10:28 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:10:28 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:11:58 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:11:58 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:11:59 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:11:59 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:11:59 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:11:59 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:11:59 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:11:59 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:11:59 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:11:59 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:11:59 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:11:59 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:11:59 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:11:59 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:11:59 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:11:59 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:11:59 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 12:11:59 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:11:59 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:11:59 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:11:59 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:11:59 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:11:59 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:11:59 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:11:59 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:11:59 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:11:59 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:11:59 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:11:59 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:11:59 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:12:20 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:12:20 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:12:20 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:12:20 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:12:20 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:12:20 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:12:20 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:12:20 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:12:20 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:12:20 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:12:20 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:12:20 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:12:20 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:12:20 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:12:20 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:12:20 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:12:20 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 12:12:20 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:12:20 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:12:20 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:12:20 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:12:20 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:12:20 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:12:20 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:12:20 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:12:20 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:12:20 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:12:20 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:12:20 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:12:20 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:12:58 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:12:58 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:12:58 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:12:58 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:12:58 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:12:58 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:12:58 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:12:58 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:12:58 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:12:58 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:12:58 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:12:58 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:12:58 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:12:58 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:12:58 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:12:58 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:12:58 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 12:12:58 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:12:58 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:12:58 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:12:58 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:12:58 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:12:58 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:12:58 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:12:58 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:12:58 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:12:58 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:12:58 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:12:58 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:12:58 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:14:48 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:14:48 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:14:48 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:14:48 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:14:48 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:14:48 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:14:48 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:14:48 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:14:48 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:14:51 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:15:04 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:15:32 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:15:32 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:15:32 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:15:32 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:15:32 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:15:32 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 12:15:32 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:15:32 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:15:32 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:15:32 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:15:32 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:15:32 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:15:32 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:15:32 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:15:32 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:15:32 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:15:32 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:15:32 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:15:32 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:18:49 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:18:49 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:18:49 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:18:49 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:18:49 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:18:49 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:18:49 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:18:49 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:18:49 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:18:49 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:18:49 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:18:49 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:18:49 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:18:49 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:18:49 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:18:49 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:18:49 - INFO - filtered_watchlist_df -  Alert Status has 242 record(s)
+2026-08-14 12:18:49 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:18:49 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:18:49 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:18:49 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:18:49 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:18:49 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:18:49 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:18:49 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:18:49 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:18:49 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:18:49 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:18:49 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:18:49 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:20:26 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:20:26 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:20:26 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:20:26 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:20:26 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:20:26 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:20:26 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:20:26 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:20:26 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:20:26 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:20:26 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:20:26 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:20:26 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:20:26 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:20:26 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:20:26 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:20:26 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:20:26 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:20:26 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:20:26 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:20:26 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:20:26 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:20:26 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:20:26 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:20:26 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:20:26 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:20:26 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:20:26 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:20:26 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:20:26 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:22:49 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:22:49 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:22:49 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:22:49 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:22:49 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:22:49 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:22:49 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:22:49 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:22:49 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:22:49 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:22:49 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:22:49 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:22:49 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:22:49 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:22:49 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:22:49 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:22:49 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:22:49 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:22:49 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:22:49 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:22:49 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:22:49 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:22:49 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:22:49 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:22:49 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:22:49 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:22:49 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:22:49 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:22:49 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:22:49 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:23:14 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:23:14 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:23:15 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:23:15 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:23:15 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:23:15 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:23:15 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:23:15 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:23:15 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:23:15 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:23:15 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:23:15 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:23:15 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:23:15 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:23:15 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:23:15 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:23:15 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:23:15 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:23:15 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:23:15 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:23:15 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:23:15 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:23:15 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:23:15 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:23:15 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:23:15 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:23:15 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:23:15 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:23:15 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:23:15 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:24:45 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:24:45 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:24:46 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:24:46 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:24:46 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:24:46 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:24:46 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:24:46 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:24:46 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:24:46 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:24:46 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:24:46 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:24:46 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:24:46 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:24:46 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:24:46 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:24:46 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:24:46 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:24:46 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:24:46 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:24:46 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:24:46 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:24:46 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:24:46 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:24:46 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:24:46 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:24:46 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:24:46 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:24:46 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:24:46 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:25:42 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:25:42 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:25:42 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:25:42 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:25:42 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:25:42 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:25:42 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:25:42 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:25:42 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:25:42 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:25:42 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:25:42 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:25:42 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:25:42 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:25:42 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:25:42 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:25:42 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:25:42 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:25:42 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:25:42 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:25:42 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:25:42 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:25:42 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:25:42 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:25:42 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:25:42 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:25:42 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:25:42 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:25:42 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:25:42 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:29:49 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:29:49 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:29:49 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:29:49 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:29:49 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:29:49 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:29:49 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:29:49 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:29:49 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:29:49 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:29:49 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:29:49 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:29:49 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:29:49 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:29:49 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:29:49 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:29:49 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:29:49 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:29:49 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:29:49 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:29:49 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:29:49 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:29:49 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:29:49 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:29:49 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:29:49 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:29:49 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:29:49 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:29:49 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:29:49 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:31:15 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:31:15 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:31:16 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:31:17 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:31:17 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:31:17 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:31:17 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:31:17 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:31:17 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:31:17 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:31:17 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:31:17 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:31:17 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:31:17 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:31:17 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:31:17 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:31:17 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:31:17 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:31:17 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:31:17 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:31:17 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:31:17 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:31:17 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:31:17 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:31:17 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:31:17 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:31:17 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:31:17 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:31:17 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:31:17 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:31:19 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:31:19 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:31:20 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:31:20 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:31:20 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:31:20 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:31:20 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:31:20 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:31:20 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:31:20 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:31:20 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:31:20 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:31:20 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:31:20 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:31:20 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:31:20 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:31:20 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:31:20 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:31:20 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:31:20 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:31:20 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:31:20 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:31:20 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:31:20 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:31:20 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:31:20 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:31:20 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:31:20 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:31:20 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:31:20 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:33:09 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:33:09 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:33:10 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:33:10 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:33:10 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:33:10 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:33:10 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:33:10 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:33:10 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:33:10 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:33:10 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:33:10 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:33:10 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:33:10 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:33:10 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:33:10 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:33:10 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:33:10 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:33:10 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:33:10 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:33:10 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:33:10 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:33:10 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:33:10 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:33:10 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:33:10 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:33:10 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:33:10 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:33:10 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:33:10 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:36:41 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:36:41 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:36:41 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:36:41 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:36:41 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:36:41 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:36:41 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:36:41 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:36:41 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:36:41 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:36:41 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:36:41 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:36:41 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:36:41 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:36:41 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:36:41 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:36:41 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:36:41 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:36:41 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:36:41 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:36:41 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:36:41 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:36:41 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:36:41 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:36:41 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:36:41 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:36:41 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:36:41 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:36:41 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:36:41 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:43:38 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:43:38 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:43:39 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:43:39 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:43:39 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:43:39 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:43:39 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:43:39 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:43:39 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:43:39 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:43:39 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:43:39 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:43:39 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:43:39 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:43:39 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:43:39 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:43:39 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:43:39 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:43:39 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:43:39 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:43:39 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:43:39 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:43:39 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:43:39 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:43:39 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:43:39 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:43:39 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:43:39 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:43:39 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:43:39 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:44:50 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:44:50 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:44:50 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:44:50 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:44:50 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:44:50 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:44:50 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:44:50 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:44:51 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:44:51 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:44:51 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:44:51 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:44:51 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:44:51 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:44:51 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:44:51 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:44:51 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:44:51 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:44:51 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:44:51 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:44:51 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:44:51 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:44:51 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:44:51 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:44:51 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:44:51 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:44:51 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:44:51 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:44:51 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:44:51 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:46:36 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:46:36 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:46:36 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:46:36 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:46:36 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:46:36 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:46:36 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:46:36 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:46:36 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:46:36 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:46:36 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:46:36 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:46:36 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:46:36 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:46:36 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:46:36 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:46:36 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:46:36 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:46:36 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:46:36 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:46:36 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:46:36 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:46:36 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:46:36 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:46:36 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:46:37 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:46:37 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:46:37 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:46:37 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:46:37 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:48:06 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:48:06 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:48:06 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:48:06 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:48:06 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:48:06 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:48:06 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:48:06 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:48:06 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:48:06 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:48:06 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:48:06 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:48:06 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:48:07 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:48:07 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:48:07 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:48:07 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:48:07 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:48:07 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:48:07 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:48:07 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:48:07 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:48:07 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:48:07 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:48:07 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:48:07 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:48:07 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:48:07 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:48:07 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:48:07 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 12:50:00 - INFO - <module> - Starting the filtering process...
+2026-08-14 12:50:00 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 12:50:01 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 12:50:01 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 12:50:01 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 12:50:01 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 12:50:01 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:50:01 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 12:50:01 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 12:50:01 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 12:50:01 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 12:50:01 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 12:50:01 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 12:50:01 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 12:50:01 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 12:50:01 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 12:50:01 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 12:50:01 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 12:50:01 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 12:50:01 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 12:50:01 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 12:50:01 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 12:50:01 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 12:50:01 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 12:50:01 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 12:50:01 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 12:50:01 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 12:50:01 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 12:50:01 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 12:50:01 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 13:00:32 - INFO - <module> - Starting the filtering process...
+2026-08-14 13:00:32 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 13:00:33 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 13:00:33 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 13:00:33 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 13:00:33 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 13:00:33 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:00:33 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:00:33 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 13:00:33 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 13:00:33 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 13:00:33 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 13:00:33 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 13:00:33 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 13:00:33 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 13:00:33 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 13:00:33 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 13:00:33 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 13:00:33 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 13:00:33 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 13:00:33 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 13:00:33 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 13:00:33 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 13:00:33 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 13:00:33 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 13:00:33 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 13:00:33 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 13:00:33 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 13:00:33 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 13:00:33 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 13:05:11 - INFO - <module> - Starting the filtering process...
+2026-08-14 13:05:11 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 13:05:11 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 13:05:11 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 13:05:11 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 13:05:11 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 13:05:11 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:05:11 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:05:11 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 13:05:11 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 13:05:11 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 13:05:11 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 13:05:11 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 13:05:11 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 13:05:11 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 13:05:11 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 13:05:11 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 13:05:11 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 13:05:11 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 13:05:12 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 13:05:12 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 13:05:12 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 13:05:12 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 13:05:12 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 13:05:12 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 13:05:12 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 13:05:12 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 13:05:12 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 13:05:12 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 13:05:12 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 13:09:33 - INFO - <module> - Starting the filtering process...
+2026-08-14 13:09:33 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 13:09:34 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 13:09:34 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 13:09:34 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 13:09:34 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 13:09:34 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:09:34 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:09:34 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 13:09:34 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 13:09:34 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 13:09:34 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 13:09:34 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 13:09:34 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 13:09:34 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 13:09:34 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 13:09:34 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 13:09:34 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 13:09:34 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 13:09:34 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 13:09:34 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 13:09:34 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 13:09:34 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 13:09:34 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 13:09:34 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 13:09:34 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 13:09:34 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 13:09:34 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 13:09:34 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 13:09:34 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 13:09:56 - INFO - <module> - Starting the filtering process...
+2026-08-14 13:09:56 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 13:09:56 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 13:09:56 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 13:09:56 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 13:09:56 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 13:09:56 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:09:56 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:09:56 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 13:09:56 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 13:09:56 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 13:09:56 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 13:09:56 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 13:09:56 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 13:09:56 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 13:09:56 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 13:09:56 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 13:09:56 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 13:09:56 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 13:09:56 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 13:09:56 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 13:09:56 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 13:09:56 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 13:09:56 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 13:09:56 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 13:09:56 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 13:09:56 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 13:09:56 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 13:09:56 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 13:09:56 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 13:13:03 - INFO - <module> - Starting the filtering process...
+2026-08-14 13:13:03 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 13:13:03 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 13:13:03 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 13:13:03 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 13:13:03 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 13:13:03 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:13:03 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 13:13:03 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 13:13:03 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 13:13:03 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 13:13:03 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 13:13:03 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 13:13:03 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 13:13:03 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 13:13:03 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 13:13:03 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 13:13:03 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 13:13:03 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 13:13:03 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 13:13:03 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 13:13:03 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 13:13:03 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 13:13:03 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 13:13:03 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 13:13:03 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 13:13:03 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 13:13:03 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 13:13:03 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 13:13:03 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 16:27:29 - INFO - <module> - Starting the filtering process...
+2026-08-14 16:27:29 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 16:27:33 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 16:27:33 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 16:27:33 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 16:27:34 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 16:27:34 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 16:27:34 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 16:27:34 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 16:27:34 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 16:27:34 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 16:27:34 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 16:27:34 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 16:27:34 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 16:27:34 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 16:27:34 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 16:27:34 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 16:27:34 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 16:27:34 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 16:27:34 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 16:27:34 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 16:27:34 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 16:27:34 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 16:27:34 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 16:27:34 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 16:27:34 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 16:27:34 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 16:27:34 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 16:27:34 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 16:27:34 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 16:48:10 - INFO - <module> - Starting the filtering process...
+2026-08-14 16:48:10 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-08-14 16:48:11 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-08-14 16:48:11 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-08-14 16:48:11 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-08-14 16:48:11 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       180
+no_dividend_payer    417
+Name: ticker, dtype: int64
+2026-08-14 16:48:11 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 16:48:11 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-08-14 16:48:11 - WARNING - price_change_calculation - 3 ticker(s) failed the join.
+2026-08-14 16:48:11 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-08-14 16:48:11 - INFO - price_change_calculation - Dropping tickers that fall outside the 80 to 95 calendar window
+2026-08-14 16:48:11 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-08-14 16:48:11 - INFO - price_change_calculation - watchlist_status
+NORMAL       346
+SKYROCKET    136
+DROP         106
+Name: count, dtype: int64
+2026-08-14 16:48:11 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-08-14 16:48:11 - INFO - filtered_watchlist_df - Watchlist_column exist in the dataframe. PROCEED
+2026-08-14 16:48:12 - INFO - filtered_watchlist_df - No unknown categories in the dataset. PROCEED
+2026-08-14 16:48:12 - INFO - filtered_watchlist_df - Watchlist_status has 242 record(s)
+2026-08-14 16:48:12 - INFO - filtered_watchlist_df - SKYROCKET & DROP status filtered SUCCESSFULLY
+2026-08-14 16:48:12 - INFO - filtered_watchlist_df - 
+SKYROCKET & DROP dataset sorted SUCCESSFULLY
+2026-08-14 16:48:12 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-08-14 16:48:12 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-08-14 16:48:12 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-08-14 16:48:12 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-08-14 16:48:12 - INFO - filtered_action_signal - ACTION_SIGNAL column exists in the dataframe. PROCEED
+2026-08-14 16:48:12 - INFO - filtered_action_signal - No unknown action sell categories exists in the dataframe. PROCEED
+2026-08-14 16:48:12 - INFO - filtered_action_signal - Action_signal dataframe has 90 record(s)
+2026-08-14 16:48:12 - INFO - filtered_action_signal - All the THREE SELL SIGNALS filtered Successfully. PROCEED
+2026-08-14 16:48:12 - INFO - filtered_action_signal - SELL signal status ranked according to Priority with SELL_PARTIAL_STAGE_3_20_PCT taking First Priority
+2026-08-14 16:48:12 - INFO - filtered_action_signal - SELL SIGNAL STATUS contains 90 record(s)
+2026-08-14 16:48:12 - INFO - filtered_action_signal - 
+SELL SIGNAL STATUS filtered and sorted successfully. PROCEED
+2026-08-14 21:26:23 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-08-14 21:26:23 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-08-14 21:26:23 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 600 list is ready and fresh
+2026-08-14 21:26:23 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-08-14 21:26:26 - INFO - get_price_data -  File exists but data is out of date.
+2026-08-14 21:26:26 - INFO - get_price_data -  Fetching fresh daily stock prices from API...
+2026-08-14 21:26:26 - INFO - validate_tickers - Pandera validation successfully passed
+2026-08-14 21:26:26 - INFO - validate_tickers - Final validated dataset: 600 rows after dropping NaNs
+2026-08-14 21:26:26 - INFO - count_nyse_trading_days - Counting trading days from 2025-01-01 to 2026-07-10 | inclusive=True | calendar=NYSE
+2026-08-14 21:26:26 - INFO - count_nyse_trading_days - Final trading days count: 380
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ====  1 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ====  2 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ====  3 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ====  4 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ====  5 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ====  6 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ====  7 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ====  8 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ====  9 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 10 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 11 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 12 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 13 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 14 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 15 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 16 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 17 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 18 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 19 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 20 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 21 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 22 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 23 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 24 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 25 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 26 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 27 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 28 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 29 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 30 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 31 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 32 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 33 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 34 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 35 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 36 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 37 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 38 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 39 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 40 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 41 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 42 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 43 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 44 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 45 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 46 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 47 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 48 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 49 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 50 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 51 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 52 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 53 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 54 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 55 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 56 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 57 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 58 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 59 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - Generated Batch ==== 60 | Size: 10
+2026-08-14 21:26:27 - INFO - generate_batches - COMPLETED: Generated 60 batches
+2026-08-14 21:26:27 - INFO - fetch_adjusted_close - Starting download for 60 batches...
+
+2026-08-14 21:26:32 - INFO - fetch_adjusted_close -  Batch 1 succesful
+2026-08-14 21:26:39 - INFO - fetch_adjusted_close -  Batch 2 succesful
+2026-08-14 21:26:44 - INFO - fetch_adjusted_close -  Batch 3 succesful
+2026-08-14 21:26:50 - INFO - fetch_adjusted_close -  Batch 4 succesful
+2026-08-14 21:26:57 - INFO - fetch_adjusted_close -  Batch 5 succesful
+2026-08-14 21:27:02 - INFO - fetch_adjusted_close -  Batch 6 succesful
+2026-08-14 21:27:09 - INFO - fetch_adjusted_close -  Batch 7 succesful
+2026-08-14 21:27:16 - INFO - fetch_adjusted_close -  Batch 8 succesful
+2026-08-14 21:27:21 - ERROR - history - $EA: possibly delisted; no price data found  (1d 2026-08-12 00:00:00 -> 2026-08-14 00:00:00)
+2026-08-14 21:27:23 - ERROR - _download_impl - 
+1 Failed download:
+2026-08-14 21:27:23 - ERROR - _download_impl - ['EA']: possibly delisted; no price data found  (1d 2026-08-12 00:00:00 -> 2026-08-14 00:00:00)
+2026-08-14 21:27:24 - INFO - fetch_adjusted_close -  Batch 9 succesful
+2026-08-14 21:27:30 - INFO - fetch_adjusted_close -  Batch 10 succesful
+2026-08-14 21:27:36 - INFO - fetch_adjusted_close -  Batch 11 succesful
+2026-08-14 21:27:44 - INFO - fetch_adjusted_close -  Batch 12 succesful
+2026-08-14 21:27:51 - INFO - fetch_adjusted_close -  Batch 13 succesful
+2026-08-14 21:27:58 - INFO - fetch_adjusted_close -  Batch 14 succesful
+2026-08-14 21:28:04 - INFO - fetch_adjusted_close -  Batch 15 succesful
+2026-08-14 21:28:11 - INFO - fetch_adjusted_close -  Batch 16 succesful
+2026-08-14 21:28:19 - INFO - fetch_adjusted_close -  Batch 17 succesful
+2026-08-14 21:28:26 - INFO - fetch_adjusted_close -  Batch 18 succesful
+2026-08-14 21:28:34 - INFO - fetch_adjusted_close -  Batch 19 succesful
+2026-08-14 21:28:45 - INFO - fetch_adjusted_close -  Batch 20 succesful
+2026-08-14 21:28:52 - INFO - fetch_adjusted_close -  Batch 21 succesful
+2026-08-14 21:28:59 - INFO - fetch_adjusted_close -  Batch 22 succesful
+2026-08-14 21:29:06 - INFO - fetch_adjusted_close -  Batch 23 succesful
+2026-08-14 21:29:13 - INFO - fetch_adjusted_close -  Batch 24 succesful
+2026-08-14 21:29:21 - INFO - fetch_adjusted_close -  Batch 25 succesful
+2026-08-14 21:29:28 - INFO - fetch_adjusted_close -  Batch 26 succesful
+2026-08-14 21:29:35 - INFO - fetch_adjusted_close -  Batch 27 succesful
+2026-08-14 21:29:41 - INFO - fetch_adjusted_close -  Batch 28 succesful
+2026-08-14 21:29:48 - INFO - fetch_adjusted_close -  Batch 29 succesful
+2026-08-14 21:29:55 - INFO - fetch_adjusted_close -  Batch 30 succesful
+2026-08-14 21:30:04 - INFO - fetch_adjusted_close -  Batch 31 succesful
+2026-08-14 21:30:11 - INFO - fetch_adjusted_close -  Batch 32 succesful
+2026-08-14 21:30:20 - INFO - fetch_adjusted_close -  Batch 33 succesful
+2026-08-14 21:30:28 - INFO - fetch_adjusted_close -  Batch 34 succesful
+2026-08-14 21:30:35 - INFO - fetch_adjusted_close -  Batch 35 succesful
+2026-08-14 21:30:41 - INFO - fetch_adjusted_close -  Batch 36 succesful
+2026-08-14 21:30:50 - INFO - fetch_adjusted_close -  Batch 37 succesful
+2026-08-14 21:30:58 - INFO - fetch_adjusted_close -  Batch 38 succesful
+2026-08-14 21:31:06 - INFO - fetch_adjusted_close -  Batch 39 succesful
+2026-08-14 21:31:15 - INFO - fetch_adjusted_close -  Batch 40 succesful
+2026-08-14 21:31:22 - INFO - fetch_adjusted_close -  Batch 41 succesful
+2026-08-14 21:31:30 - INFO - fetch_adjusted_close -  Batch 42 succesful
+2026-08-14 21:31:38 - INFO - fetch_adjusted_close -  Batch 43 succesful
+2026-08-14 21:31:45 - INFO - fetch_adjusted_close -  Batch 44 succesful
+2026-08-14 21:31:53 - INFO - fetch_adjusted_close -  Batch 45 succesful
+2026-08-14 21:32:00 - INFO - fetch_adjusted_close -  Batch 46 succesful
+2026-08-14 21:32:08 - INFO - fetch_adjusted_close -  Batch 47 succesful
+2026-08-14 21:32:16 - INFO - fetch_adjusted_close -  Batch 48 succesful
+2026-08-14 21:32:24 - INFO - fetch_adjusted_close -  Batch 49 succesful
+2026-08-14 21:32:31 - INFO - fetch_adjusted_close -  Batch 50 succesful
+2026-08-14 21:32:39 - INFO - fetch_adjusted_close -  Batch 51 succesful
+2026-08-14 21:32:46 - INFO - fetch_adjusted_close -  Batch 52 succesful
+2026-08-14 21:32:54 - INFO - fetch_adjusted_close -  Batch 53 succesful
+2026-08-14 21:33:02 - INFO - fetch_adjusted_close -  Batch 54 succesful
+2026-08-14 21:33:10 - INFO - fetch_adjusted_close -  Batch 55 succesful
+2026-08-14 21:33:17 - INFO - fetch_adjusted_close -  Batch 56 succesful
+2026-08-14 21:33:25 - INFO - fetch_adjusted_close -  Batch 57 succesful
+2026-08-14 21:33:33 - INFO - fetch_adjusted_close -  Batch 58 succesful
+2026-08-14 21:33:41 - INFO - fetch_adjusted_close -  Batch 59 succesful
+2026-08-14 21:33:49 - INFO - fetch_adjusted_close -  Batch 60 succesful
+2026-08-14 21:33:52 - INFO - fetch_adjusted_close - 
+== COMPLETED! 3
+2026-08-14 21:33:52 - INFO - fetch_adjusted_close - 
+ Donwload Completed
+2026-08-14 21:33:52 - INFO - fetch_adjusted_close -  Successful batches: 60/60
+2026-08-14 21:33:53 - INFO - validating_clean_tickers - VALIDATION OF TICKER ADJUST CLOSE COMPLETED
+2026-08-14 21:33:53 - INFO - save_pipeline_state - Pipeline state updated to: PARTIAL_NAN
+2026-08-14 21:33:53 - INFO - get_price_data -  Saving fresh data to C:\Users\Admin\desktop\stock_dividend_monitor\data\raw\daily_stock_price.csv
+2026-08-14 21:33:53 - INFO - get_price_data - Pipeline Executed successfuly. FRESH Stock Price Data is READY

@@ -1,16 +1,14 @@
 import logging
 from logging.handlers import TimedRotatingFileHandler
 import os
-from datetime import datetime 
 from pathlib import Path
+from config.settings import LOGS_SUBDIR
 
 
 def setup_logging():
-    #where logs will be saved
-    LOGS_DIR = Path("logs")
 
     #Creates log directory if it doesn't exists
-    os.makedirs(LOGS_DIR, exist_ok= True)
+    os.makedirs(LOGS_SUBDIR, exist_ok= True)
 
     #Log format defination
 
@@ -19,7 +17,7 @@ def setup_logging():
 
     # File handler with daily rotation
     file_handler = TimedRotatingFileHandler(
-        filename=LOGS_DIR / "app.log",
+        filename=LOGS_SUBDIR / "app.log",
         when='midnight',        # Rotate at midnight
         interval=1,             # Every 1 day
         backupCount=30,         # Keep 30 days of logs
@@ -58,7 +56,7 @@ def get_logger(name: str = __name__):
     """
     return logging.getLogger(name)
 
-if __name__ == "__main__":
+#if __name__ == "__main__":
     # Test the logging setup
     setup_logging()
     logger = get_logger(__name__)

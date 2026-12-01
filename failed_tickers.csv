@@ -1,0 +1,8 @@
+ticker,name,market_cap,current_date,current_adjclose,dividend_per_share,raw_payout,frequency,earnings_pershare,quarter,year,dividend_status,historical_date,historical_adjclose,_merge
+AMZN,,,,,,,,,,,,2026-06-26 00:00:00+00:00,232.69000244140625,right_only
+APGE,,,,,,,,,,,,2026-09-02 20:00:01+00:00,135.07000732421875,right_only
+CIGI,,,,,,,,,,,,2026-06-26 00:00:00+00:00,92.60005187988281,right_only
+CRNX,,,,,,,,,,,,2026-07-17 00:00:00+00:00,83.86000061035156,right_only
+EA,,,,,,,,,,,,2026-08-04 20:00:00+00:00,209.6999969482422,right_only
+LBRDA,,,,,,,,,,,,2026-06-26 00:00:00+00:00,31.309999465942383,right_only
+SOFI,,,,,,,,,,,,2026-06-26 00:00:00+00:00,17.8799991607666,right_only

@@ -111,7 +111,7 @@ def load_data_once(selected_date=None)->tuple[pd.DataFrame,pd.DataFrame]:
     logger.info("\nCOMPLETE: ALL data received and Ready")
 
     return watchlist_df, dividend_df
-st.cache_data(ttl=3600)
+@st.cache_data(ttl=3600)
 def load_streamlit_data(selected_date=None):
     """
     Load streamlit data using the configured retry meechanisms"""

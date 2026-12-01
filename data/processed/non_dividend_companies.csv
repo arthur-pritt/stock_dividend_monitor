@@ -1,0 +1,835 @@
+ticker,name,market_cap,recorded_date,adj_close,dividend_per_share,raw_payout,frequency,earnings_pershare,quarter,year,dividend_status
+SPCX,Space Exploration Technologies,1590669665287.00,2026-07-31,108.37,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SPCX,Space Exploration Technologies,1590669665287.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TSLA,Tesla Inc,1408865917109.00,2026-07-31,311.21,0.00,NA,NA,0.13,3.00,2026.00,no_dividend_payer
+TSLA,Tesla Inc,1408865917109.00,2026-08-03,NA,0.00,NA,NA,0.13,3.00,2026.00,no_dividend_payer
+SKHY,Sk Hynix Inc,1145485019800.00,2026-07-31,143.73,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SKHY,Sk Hynix Inc,1145485019800.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+AMD,Advanced Micro Devices Inc,840313733302.00,2026-07-31,476.15,0.00,NA,NA,0.84,3.00,2026.00,no_dividend_payer
+AMD,Advanced Micro Devices Inc,840313733302.00,2026-08-03,NA,0.00,NA,NA,0.84,3.00,2026.00,no_dividend_payer
+ASML,Asml Holding N,673690807537.00,2026-07-31,1629.00,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ASML,Asml Holding N,673690807537.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+INTC,Intel,495010740000.00,2026-07-31,90.20,0.00,NA,NA,-0.73,3.00,2026.00,no_dividend_payer
+INTC,Intel,495010740000.00,2026-08-03,NA,0.00,NA,NA,-0.73,3.00,2026.00,no_dividend_payer
+PLTR,Palantir Technologies Inc,318746600462.00,2026-07-31,123.06,0.00,NA,NA,0.34,3.00,2026.00,no_dividend_payer
+PLTR,Palantir Technologies Inc,318746600462.00,2026-08-03,NA,0.00,NA,NA,0.34,3.00,2026.00,no_dividend_payer
+PANW,Palo Alto Networks Inc,292389400000.00,2026-07-31,331.83,0.00,NA,NA,-0.22,3.00,2026.00,no_dividend_payer
+PANW,Palo Alto Networks Inc,292389400000.00,2026-08-03,NA,0.00,NA,NA,-0.22,3.00,2026.00,no_dividend_payer
+ARM,Arm Holdings Plc American Depositary Shares,290433881033.00,2026-07-31,239.69,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ARM,Arm Holdings Plc American Depositary Shares,290433881033.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+NFLX,Netflix Inc,283386740934.00,2026-07-31,71.71,0.00,NA,NA,0.80,3.00,2026.00,no_dividend_payer
+NFLX,Netflix Inc,283386740934.00,2026-08-03,NA,0.00,NA,NA,0.80,3.00,2026.00,no_dividend_payer
+SNDK,Sandisk,211472174424.00,2026-07-31,1214.83,0.00,NA,NA,23.03,3.00,2026.00,no_dividend_payer
+SNDK,Sandisk,211472174424.00,2026-08-03,NA,0.00,NA,NA,23.03,3.00,2026.00,no_dividend_payer
+CRWD,Crowdstrike Holdings Inc,206757546804.00,2026-07-31,190.86,0.00,NA,NA,0.11,3.00,2026.00,no_dividend_payer
+CRWD,Crowdstrike Holdings Inc,206757546804.00,2026-08-03,NA,0.00,NA,NA,0.11,3.00,2026.00,no_dividend_payer
+SHOP,Shopify Inc,161859755133.00,2026-07-31,117.15,0.00,NA,NA,-0.45,3.00,2026.00,no_dividend_payer
+SHOP,Shopify Inc,161859755133.00,2026-08-03,NA,0.00,NA,NA,-0.45,3.00,2026.00,no_dividend_payer
+IBKR,Interactive Brokers Group Inc,157226546577.00,2026-07-31,87.99,0.00,NA,NA,0.59,3.00,2026.00,no_dividend_payer
+IBKR,Interactive Brokers Group Inc,157226546577.00,2026-08-03,NA,0.00,NA,NA,0.59,3.00,2026.00,no_dividend_payer
+APP,Applovin,144790140000.00,2026-07-31,395.90,0.00,NA,NA,3.56,3.00,2026.00,no_dividend_payer
+APP,Applovin,144790140000.00,2026-08-03,NA,0.00,NA,NA,3.56,3.00,2026.00,no_dividend_payer
+VRTX,Vertex Pharmaceuticals Incorporated,123088013082.00,2026-07-31,477.10,0.00,NA,NA,4.02,3.00,2026.00,no_dividend_payer
+VRTX,Vertex Pharmaceuticals Incorporated,123088013082.00,2026-08-03,NA,0.00,NA,NA,4.02,3.00,2026.00,no_dividend_payer
+ISRG,Intuitive Surgical Inc,122212742703.00,2026-07-31,353.33,0.00,NA,NA,2.29,3.00,2026.00,no_dividend_payer
+ISRG,Intuitive Surgical Inc,122212742703.00,2026-08-03,NA,0.00,NA,NA,2.29,3.00,2026.00,no_dividend_payer
+PDD,Pdd Holdings Inc,120433574650.00,2026-07-31,88.56,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+PDD,Pdd Holdings Inc,120433574650.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FTNT,Fortinet Inc,119377728830.00,2026-07-31,161.95,0.00,NA,NA,0.72,3.00,2026.00,no_dividend_payer
+FTNT,Fortinet Inc,119377728830.00,2026-08-03,NA,0.00,NA,NA,0.72,3.00,2026.00,no_dividend_payer
+SNY,Sanofi Ads,107126670384.00,2026-07-31,43.08,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SNY,Sanofi Ads,107126670384.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MAR,Marriott International Class A,97053234581.00,2026-07-31,372.83,0.00,NA,NA,2.43,3.00,2026.00,no_dividend_payer
+MAR,Marriott International Class A,97053234581.00,2026-08-03,NA,0.00,NA,NA,2.43,3.00,2026.00,no_dividend_payer
+MNST,Monster Beverage,94744535656.00,2026-07-31,96.38,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+MNST,Monster Beverage,94744535656.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+DDOG,Datadog Inc,94012645517.00,2026-07-31,267.97,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+DDOG,Datadog Inc,94012645517.00,2026-08-03,NA,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+MELI,Mercadolibre Inc,92863042213.00,2026-07-31,1877.95,0.00,NA,NA,8.23,3.00,2026.00,no_dividend_payer
+MELI,Mercadolibre Inc,92863042213.00,2026-08-03,NA,0.00,NA,NA,8.23,3.00,2026.00,no_dividend_payer
+CDNS,Cadence Design Systems Inc,91496441680.00,2026-07-31,340.02,0.00,NA,NA,1.23,3.00,2026.00,no_dividend_payer
+CDNS,Cadence Design Systems Inc,91496441680.00,2026-08-03,NA,0.00,NA,NA,1.23,3.00,2026.00,no_dividend_payer
+ADBE,Adobe Inc,91003650000.00,2026-07-31,250.41,0.00,NA,NA,4.25,3.00,2026.00,no_dividend_payer
+ADBE,Adobe Inc,91003650000.00,2026-08-03,NA,0.00,NA,NA,4.25,3.00,2026.00,no_dividend_payer
+HOOD,Robinhood Markets Inc,90383692571.00,2026-07-31,86.56,0.00,NA,NA,0.38,3.00,2026.00,no_dividend_payer
+HOOD,Robinhood Markets Inc,90383692571.00,2026-08-03,NA,0.00,NA,NA,0.38,3.00,2026.00,no_dividend_payer
+CME,Cme Group Inc,88064192101.00,2026-07-31,267.79,0.00,NA,NA,3.18,3.00,2026.00,no_dividend_payer
+CME,Cme Group Inc,88064192101.00,2026-08-03,NA,0.00,NA,NA,3.18,3.00,2026.00,no_dividend_payer
+ABNB,Airbnb Inc,87681512198.00,2026-07-31,151.52,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+ABNB,Airbnb Inc,87681512198.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+NTES,Netease Inc,85649554253.00,2026-07-31,133.27,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+NTES,Netease Inc,85649554253.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+DASH,Doordash Inc,81143897598.00,2026-07-31,196.16,0.00,NA,NA,0.42,3.00,2026.00,no_dividend_payer
+DASH,Doordash Inc,81143897598.00,2026-08-03,NA,0.00,NA,NA,0.42,3.00,2026.00,no_dividend_payer
+SNPS,Synopsys Inc,72053669998.00,2026-07-31,388.76,0.00,NA,NA,0.09,3.00,2026.00,no_dividend_payer
+SNPS,Synopsys Inc,72053669998.00,2026-08-03,NA,0.00,NA,NA,0.09,3.00,2026.00,no_dividend_payer
+HON,Honeywell International Inc,71548942045.00,2026-07-31,243.05,0.00,NA,NA,1.29,3.00,2026.00,no_dividend_payer
+HON,Honeywell International Inc,71548942045.00,2026-08-03,NA,0.00,NA,NA,1.29,3.00,2026.00,no_dividend_payer
+ORLY,O'Reilly Automotive Inc,70366197358.00,2026-07-31,89.35,0.00,NA,NA,0.72,3.00,2026.00,no_dividend_payer
+ORLY,O'Reilly Automotive Inc,70366197358.00,2026-08-03,NA,0.00,NA,NA,0.72,3.00,2026.00,no_dividend_payer
+BRKR,Bruker,67266860528.00,2026-07-31,62.84,0.00,NA,NA,0.02,3.00,2026.00,no_dividend_payer
+BRKR,Bruker,67266860528.00,2026-08-03,NA,0.00,NA,NA,0.02,3.00,2026.00,no_dividend_payer
+WBD,Warner Bros,66815193108.00,2026-07-31,26.30,0.00,NA,NA,-1.17,3.00,2026.00,no_dividend_payer
+WBD,Warner Bros,66815193108.00,2026-08-03,NA,0.00,NA,NA,-1.17,3.00,2026.00,no_dividend_payer
+HONA,Honeywell Aerospace Inc,64449698163.00,2026-07-31,206.74,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+HONA,Honeywell Aerospace Inc,64449698163.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+LITE,Lumentum Holdings Inc,61734300000.00,2026-07-31,713.94,0.00,NA,NA,1.50,3.00,2026.00,no_dividend_payer
+LITE,Lumentum Holdings Inc,61734300000.00,2026-08-03,NA,0.00,NA,NA,1.50,3.00,2026.00,no_dividend_payer
+ALAB,Astera Labs Inc,53667825701.00,2026-07-31,311.23,0.00,NA,NA,0.44,3.00,2026.00,no_dividend_payer
+ALAB,Astera Labs Inc,53667825701.00,2026-08-03,NA,0.00,NA,NA,0.44,3.00,2026.00,no_dividend_payer
+TER,Teradyne Inc,53393400615.00,2026-07-31,367.69,0.00,NA,NA,2.53,3.00,2026.00,no_dividend_payer
+TER,Teradyne Inc,53393400615.00,2026-08-03,NA,0.00,NA,NA,2.53,3.00,2026.00,no_dividend_payer
+ARGX,Argenx Se American Depositary Shares,53235062811.00,2026-07-31,853.82,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ARGX,Argenx Se American Depositary Shares,53235062811.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MDLN,Medline Inc,51338933449.00,2026-07-31,39.28,0.00,NA,NA,0.16,3.00,2026.00,no_dividend_payer
+MDLN,Medline Inc,51338933449.00,2026-08-03,NA,0.00,NA,NA,0.16,3.00,2026.00,no_dividend_payer
+CCEP,Coca-Cola Europacific Partners Plc,48158456493.00,2026-07-31,109.46,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CCEP,Coca-Cola Europacific Partners Plc,48158456493.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+NBIS,Nebius Group N,46561983561.00,2026-07-31,190.41,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+NBIS,Nebius Group N,46561983561.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FER,Ferrovial N,45887015423.00,2026-07-31,65.10,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FER,Ferrovial N,45887015423.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BTSG,Brightspring Health Services Inc,45677367572.00,2026-07-31,59.71,0.00,NA,NA,0.67,3.00,2026.00,no_dividend_payer
+BTSG,Brightspring Health Services Inc,45677367572.00,2026-08-03,NA,0.00,NA,NA,0.67,3.00,2026.00,no_dividend_payer
+ADSK,Autodesk Inc,44833280000.00,2026-07-31,234.20,0.00,NA,NA,2.32,3.00,2026.00,no_dividend_payer
+ADSK,Autodesk Inc,44833280000.00,2026-08-03,NA,0.00,NA,NA,2.32,3.00,2026.00,no_dividend_payer
+TTWO,Take-Two Interactive Software Inc,44691822451.00,2026-07-31,242.92,0.00,NA,NA,-0.50,3.00,2026.00,no_dividend_payer
+TTWO,Take-Two Interactive Software Inc,44691822451.00,2026-08-03,NA,0.00,NA,NA,-0.50,3.00,2026.00,no_dividend_payer
+IDXX,Idexx Laboratories Inc,44497504193.00,2026-07-31,559.07,0.00,NA,NA,3.47,3.00,2026.00,no_dividend_payer
+IDXX,Idexx Laboratories Inc,44497504193.00,2026-08-03,NA,0.00,NA,NA,3.47,3.00,2026.00,no_dividend_payer
+FLEX,Flex Ltd,44355119407.00,2026-07-31,113.75,0.00,NA,NA,0.64,3.00,2026.00,no_dividend_payer
+FLEX,Flex Ltd,44355119407.00,2026-08-03,NA,0.00,NA,NA,0.64,3.00,2026.00,no_dividend_payer
+COIN,Coinbase Global Inc,41497786900.00,2026-07-31,146.26,0.00,NA,NA,-1.49,3.00,2026.00,no_dividend_payer
+COIN,Coinbase Global Inc,41497786900.00,2026-08-03,NA,0.00,NA,NA,-1.49,3.00,2026.00,no_dividend_payer
+CRWV,Coreweave Inc,41496080517.00,2026-07-31,71.77,0.00,0.00,Quarterly,-1.40,1.00,2026.00,no_dividend_payer
+CRWV,Coreweave Inc,41496080517.00,2026-08-03,NA,0.00,0.00,Quarterly,-1.40,1.00,2026.00,no_dividend_payer
+JD,Jd,41411684594.00,2026-07-31,33.01,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+JD,Jd,41411684594.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TRI,Thomson Reuters,41273760720.00,2026-07-31,98.13,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TRI,Thomson Reuters,41273760720.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+AXON,Axon Enterprise Inc,40966811656.00,2026-07-31,527.76,0.00,NA,NA,2.05,3.00,2026.00,no_dividend_payer
+AXON,Axon Enterprise Inc,40966811656.00,2026-08-03,NA,0.00,NA,NA,2.05,3.00,2026.00,no_dividend_payer
+CRDO,Credo Technology Group Holding Ltd,40219553041.00,2026-07-31,206.99,0.00,NA,NA,0.82,3.00,2026.00,no_dividend_payer
+CRDO,Credo Technology Group Holding Ltd,40219553041.00,2026-08-03,NA,0.00,NA,NA,0.82,3.00,2026.00,no_dividend_payer
+RVMD,Revolution Medicines Inc,39416447037.00,2026-07-31,187.53,0.00,NA,NA,-2.29,3.00,2026.00,no_dividend_payer
+RVMD,Revolution Medicines Inc,39416447037.00,2026-08-03,NA,0.00,NA,NA,-2.29,3.00,2026.00,no_dividend_payer
+RKLB,Rocket Lab,38234196724.00,2026-07-31,64.95,0.00,NA,NA,-0.07,3.00,2026.00,no_dividend_payer
+RKLB,Rocket Lab,38234196724.00,2026-08-03,NA,0.00,NA,NA,-0.07,3.00,2026.00,no_dividend_payer
+UAL,United Airlines Holdings Inc,38112626508.00,2026-07-31,121.33,0.00,NA,NA,2.46,3.00,2026.00,no_dividend_payer
+UAL,United Airlines Holdings Inc,38112626508.00,2026-08-03,NA,0.00,NA,NA,2.46,3.00,2026.00,no_dividend_payer
+NTRA,Natera Inc,37923433154.00,2026-07-31,267.76,0.00,NA,NA,-0.60,3.00,2026.00,no_dividend_payer
+NTRA,Natera Inc,37923433154.00,2026-08-03,NA,0.00,NA,NA,-0.60,3.00,2026.00,no_dividend_payer
+CBRS,Cerebras Systems Inc,37686259385.00,2026-07-31,198.71,0.00,NA,NA,-0.22,3.00,2026.00,no_dividend_payer
+CBRS,Cerebras Systems Inc,37686259385.00,2026-08-03,NA,0.00,NA,NA,-0.22,3.00,2026.00,no_dividend_payer
+BIDU,Baidu Inc,37494141759.00,2026-07-31,111.11,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BIDU,Baidu Inc,37494141759.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+VOD,Vodafone Group Plc American Depositary Shares,36683908939.00,2026-07-31,15.78,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+VOD,Vodafone Group Plc American Depositary Shares,36683908939.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ALNY,Alnylam Pharmaceuticals Inc,36035043453.00,2026-07-31,205.52,0.00,NA,NA,1.51,3.00,2026.00,no_dividend_payer
+ALNY,Alnylam Pharmaceuticals Inc,36035043453.00,2026-08-03,NA,0.00,NA,NA,1.51,3.00,2026.00,no_dividend_payer
+ACGL,Arch Capital Group Ltd,35407140848.00,2026-07-31,100.53,0.00,NA,NA,2.88,3.00,2026.00,no_dividend_payer
+ACGL,Arch Capital Group Ltd,35407140848.00,2026-08-03,NA,0.00,NA,NA,2.88,3.00,2026.00,no_dividend_payer
+ESLT,Elbit Systems Ltd,35345858901.00,2026-07-31,808.65,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ESLT,Elbit Systems Ltd,35345858901.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+WDAY,Workday Inc,35259250000.00,2026-07-31,160.34,0.00,NA,NA,0.87,3.00,2026.00,no_dividend_payer
+WDAY,Workday Inc,35259250000.00,2026-08-03,NA,0.00,NA,NA,0.87,3.00,2026.00,no_dividend_payer
+ONC,Beone Medicines Ltd,34829710606.00,2026-07-31,316.01,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+ONC,Beone Medicines Ltd,34829710606.00,2026-08-03,NA,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+ON,On Semiconductor,34599173217.00,2026-07-31,81.61,0.00,NA,NA,-0.08,3.00,2026.00,no_dividend_payer
+ON,On Semiconductor,34599173217.00,2026-08-03,NA,0.00,NA,NA,-0.08,3.00,2026.00,no_dividend_payer
+MSTR,Strategy Inc  Class A,33741121116.00,2026-07-31,93.28,0.00,NA,NA,-38.25,3.00,2026.00,no_dividend_payer
+MSTR,Strategy Inc  Class A,33741121116.00,2026-08-03,NA,0.00,NA,NA,-38.25,3.00,2026.00,no_dividend_payer
+RPRX,Royalty Pharma Plc Class A,33677546451.00,2026-07-31,58.43,0.00,NA,NA,0.67,3.00,2026.00,no_dividend_payer
+RPRX,Royalty Pharma Plc Class A,33677546451.00,2026-08-03,NA,0.00,NA,NA,0.67,3.00,2026.00,no_dividend_payer
+ERIC,Ericsson American Depositary Shares,32786395623.00,2026-07-31,9.81,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ERIC,Ericsson American Depositary Shares,32786395623.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GFS,Globalfoundries Inc,32074672722.00,2026-07-31,49.99,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GFS,Globalfoundries Inc,32074672722.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CASY,Casey'S General Stores Inc,32020352084.00,2026-07-31,871.00,0.00,NA,NA,3.49,3.00,2026.00,no_dividend_payer
+CASY,Casey'S General Stores Inc,32020352084.00,2026-08-03,NA,0.00,NA,NA,3.49,3.00,2026.00,no_dividend_payer
+RYAAY,Ryanair Holdings Plc American Depositary Shares,30968858483.00,2026-07-31,58.51,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+RYAAY,Ryanair Holdings Plc American Depositary Shares,30968858483.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+STRC,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,30453920077.00,2026-07-31,89.46,0.00,NA,NA,-38.25,3.00,2026.00,no_dividend_payer
+STRC,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,30453920077.00,2026-08-03,NA,0.00,NA,NA,-38.25,3.00,2026.00,no_dividend_payer
+BIIB,Biogen Inc,29987313019.00,2026-07-31,202.95,0.00,NA,NA,2.15,3.00,2026.00,no_dividend_payer
+BIIB,Biogen Inc,29987313019.00,2026-08-03,NA,0.00,NA,NA,2.15,3.00,2026.00,no_dividend_payer
+DXCM,Dexcom Inc,29445966875.00,2026-07-31,83.45,0.00,NA,NA,0.51,3.00,2026.00,no_dividend_payer
+DXCM,Dexcom Inc,29445966875.00,2026-08-03,NA,0.00,NA,NA,0.51,3.00,2026.00,no_dividend_payer
+ILMN,Illumina Inc,27917497750.00,2026-07-31,205.10,0.00,NA,NA,0.87,3.00,2026.00,no_dividend_payer
+ILMN,Illumina Inc,27917497750.00,2026-08-03,NA,0.00,NA,NA,0.87,3.00,2026.00,no_dividend_payer
+TCOM,Trip,27347027293.00,2026-07-31,47.01,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TCOM,Trip,27347027293.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FISV,Fiserv Inc,26838673115.00,2026-07-31,53.94,0.00,NA,NA,1.07,3.00,2026.00,no_dividend_payer
+FISV,Fiserv Inc,26838673115.00,2026-08-03,NA,0.00,NA,NA,1.07,3.00,2026.00,no_dividend_payer
+OKTA,Okta Inc,26439576364.00,2026-07-31,141.93,0.00,NA,NA,0.42,3.00,2026.00,no_dividend_payer
+OKTA,Okta Inc,26439576364.00,2026-08-03,NA,0.00,NA,NA,0.42,3.00,2026.00,no_dividend_payer
+TSEM,Tower Semiconductor Ltd,26172566384.00,2026-07-31,219.67,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TSEM,Tower Semiconductor Ltd,26172566384.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SMCI,Super Micro Computer Inc,26161703967.00,2026-07-31,28.40,0.00,NA,NA,0.72,3.00,2026.00,no_dividend_payer
+SMCI,Super Micro Computer Inc,26161703967.00,2026-08-03,NA,0.00,NA,NA,0.72,3.00,2026.00,no_dividend_payer
+ECHO,Echostar,26109297134.00,2026-07-31,84.09,0.00,NA,NA,-0.51,3.00,2026.00,no_dividend_payer
+ECHO,Echostar,26109297134.00,2026-08-03,NA,0.00,NA,NA,-0.51,3.00,2026.00,no_dividend_payer
+MDB,Mongodb Inc,26066378902.00,2026-07-31,337.48,0.00,NA,NA,0.05,3.00,2026.00,no_dividend_payer
+MDB,Mongodb Inc,26066378902.00,2026-08-03,NA,0.00,NA,NA,0.05,3.00,2026.00,no_dividend_payer
+FWONA,Liberty Media,25679566899.00,2026-07-31,89.81,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+FWONA,Liberty Media,25679566899.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+AFRM,Affirm Holdings Inc,25430522533.00,2026-07-31,71.51,0.00,NA,NA,0.30,3.00,2026.00,no_dividend_payer
+AFRM,Affirm Holdings Inc,25430522533.00,2026-08-03,NA,0.00,NA,NA,0.30,3.00,2026.00,no_dividend_payer
+CPRT,Copart Inc,25330202148.00,2026-07-31,29.12,0.00,NA,NA,0.43,3.00,2026.00,no_dividend_payer
+CPRT,Copart Inc,25330202148.00,2026-08-03,NA,0.00,NA,NA,0.43,3.00,2026.00,no_dividend_payer
+ROIV,Roivant Sciences Ltd,24771672059.00,2026-07-31,33.91,0.00,NA,NA,-0.38,3.00,2026.00,no_dividend_payer
+ROIV,Roivant Sciences Ltd,24771672059.00,2026-08-03,NA,0.00,NA,NA,-0.38,3.00,2026.00,no_dividend_payer
+SYM,Symbotic Inc,24747141824.00,2026-07-31,43.05,0.00,NA,NA,0.01,3.00,2026.00,no_dividend_payer
+SYM,Symbotic Inc,24747141824.00,2026-08-03,NA,0.00,NA,NA,0.01,3.00,2026.00,no_dividend_payer
+MRNA,Moderna Inc,24275383326.00,2026-07-31,54.82,0.00,NA,NA,-3.40,3.00,2026.00,no_dividend_payer
+MRNA,Moderna Inc,24275383326.00,2026-08-03,NA,0.00,NA,NA,-3.40,3.00,2026.00,no_dividend_payer
+DLTR,Dollar Tree Inc,24162110949.00,2026-07-31,127.21,0.00,NA,NA,1.76,3.00,2026.00,no_dividend_payer
+DLTR,Dollar Tree Inc,24162110949.00,2026-08-03,NA,0.00,NA,NA,1.76,3.00,2026.00,no_dividend_payer
+WWD,Woodward Inc,23745259680.00,2026-07-31,360.75,0.00,NA,NA,2.19,3.00,2026.00,no_dividend_payer
+WWD,Woodward Inc,23745259680.00,2026-08-03,NA,0.00,NA,NA,2.19,3.00,2026.00,no_dividend_payer
+TEAM,Atlassian,23515398932.00,2026-07-31,101.01,0.00,NA,NA,-0.38,3.00,2026.00,no_dividend_payer
+TEAM,Atlassian,23515398932.00,2026-08-03,NA,0.00,NA,NA,-0.38,3.00,2026.00,no_dividend_payer
+FFIV,F5 Inc,23467585790.00,2026-07-31,402.57,0.00,NA,NA,2.58,3.00,2026.00,no_dividend_payer
+FFIV,F5 Inc,23467585790.00,2026-08-03,NA,0.00,NA,NA,2.58,3.00,2026.00,no_dividend_payer
+RIVN,Rivian Automotive Inc,23438752955.00,2026-07-31,15.22,0.00,NA,NA,-0.33,3.00,2026.00,no_dividend_payer
+RIVN,Rivian Automotive Inc,23438752955.00,2026-08-03,NA,0.00,NA,NA,-0.33,3.00,2026.00,no_dividend_payer
+INSM,Insmed Incorporated,23288967098.00,2026-07-31,98.60,0.00,NA,NA,-0.76,3.00,2026.00,no_dividend_payer
+INSM,Insmed Incorporated,23288967098.00,2026-08-03,NA,0.00,NA,NA,-0.76,3.00,2026.00,no_dividend_payer
+INCY,Incyte,23152921782.00,2026-07-31,119.52,0.00,NA,NA,1.47,3.00,2026.00,no_dividend_payer
+INCY,Incyte,23152921782.00,2026-08-03,NA,0.00,NA,NA,1.47,3.00,2026.00,no_dividend_payer
+BNTX,Biontech Se American Depositary Share,23091772239.00,2026-07-31,90.58,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BNTX,Biontech Se American Depositary Share,23091772239.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+UTHR,United Therapeutics,22634932606.00,2026-07-31,517.71,0.00,NA,NA,5.82,3.00,2026.00,no_dividend_payer
+UTHR,United Therapeutics,22634932606.00,2026-08-03,NA,0.00,NA,NA,5.82,3.00,2026.00,no_dividend_payer
+BSP,Bending Spoons S,22220129466.00,2026-07-31,35.20,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BSP,Bending Spoons S,22220129466.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FSLR,First Solar Inc,22166564999.00,2026-07-31,211.03,0.00,NA,NA,3.22,3.00,2026.00,no_dividend_payer
+FSLR,First Solar Inc,22166564999.00,2026-08-03,NA,0.00,NA,NA,3.22,3.00,2026.00,no_dividend_payer
+ASTS,Ast Spacemobile Inc,22060884235.00,2026-07-31,58.98,0.00,NA,NA,-0.66,3.00,2026.00,no_dividend_payer
+ASTS,Ast Spacemobile Inc,22060884235.00,2026-08-03,NA,0.00,NA,NA,-0.66,3.00,2026.00,no_dividend_payer
+ROKU,Roku Inc,21420281527.00,2026-07-31,145.01,0.00,NA,NA,0.57,3.00,2026.00,no_dividend_payer
+ROKU,Roku Inc,21420281527.00,2026-08-03,NA,0.00,NA,NA,0.57,3.00,2026.00,no_dividend_payer
+INIO,Innio N,21330000000.00,2026-07-31,24.42,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+INIO,Innio N,21330000000.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MTSI,Macom Technology Solutions Holdings Inc,21269735876.00,2026-07-31,251.44,0.00,NA,NA,0.60,3.00,2026.00,no_dividend_payer
+MTSI,Macom Technology Solutions Holdings Inc,21269735876.00,2026-08-03,NA,0.00,NA,NA,0.60,3.00,2026.00,no_dividend_payer
+ULTA,Ulta Beauty Inc,20780817991.00,2026-07-31,512.83,0.00,NA,NA,7.74,3.00,2026.00,no_dividend_payer
+ULTA,Ulta Beauty Inc,20780817991.00,2026-08-03,NA,0.00,NA,NA,7.74,3.00,2026.00,no_dividend_payer
+STRL,Sterling Infrastructure Inc,20040382838.00,2026-07-31,596.77,0.00,NA,NA,3.09,3.00,2026.00,no_dividend_payer
+STRL,Sterling Infrastructure Inc,20040382838.00,2026-08-03,NA,0.00,NA,NA,3.09,3.00,2026.00,no_dividend_payer
+VTRS,Viatris Inc,19966255253.00,2026-07-31,17.56,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+VTRS,Viatris Inc,19966255253.00,2026-08-03,NA,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+GH,Guardant Health Inc,19842253376.00,2026-07-31,161.99,0.00,NA,NA,-0.85,3.00,2026.00,no_dividend_payer
+GH,Guardant Health Inc,19842253376.00,2026-08-03,NA,0.00,NA,NA,-0.85,3.00,2026.00,no_dividend_payer
+SBAC,Sba Communications,19757418807.00,2026-07-31,180.98,0.00,NA,NA,1.74,3.00,2026.00,no_dividend_payer
+SBAC,Sba Communications,19757418807.00,2026-08-03,NA,0.00,NA,NA,1.74,3.00,2026.00,no_dividend_payer
+BPYPM,Brookfield Property Partners L,18678013095.00,2026-07-31,16.00,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BPYPM,Brookfield Property Partners L,18678013095.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CHTR,Charter Communications Inc,17938734191.00,2026-07-31,144.98,0.00,NA,NA,9.17,3.00,2026.00,no_dividend_payer
+CHTR,Charter Communications Inc,17938734191.00,2026-08-03,NA,0.00,NA,NA,9.17,3.00,2026.00,no_dividend_payer
+TLN,Talen Energy,17634333393.00,2026-07-31,334.10,0.00,NA,NA,1.33,3.00,2026.00,no_dividend_payer
+TLN,Talen Energy,17634333393.00,2026-08-03,NA,0.00,NA,NA,1.33,3.00,2026.00,no_dividend_payer
+AKAM,Akamai Technologies Inc,17558927845.00,2026-07-31,115.18,0.00,NA,NA,0.71,3.00,2026.00,no_dividend_payer
+AKAM,Akamai Technologies Inc,17558927845.00,2026-08-03,NA,0.00,NA,NA,0.71,3.00,2026.00,no_dividend_payer
+NBIX,Neurocrine Biosciences Inc,17397158059.00,2026-07-31,166.80,0.00,NA,NA,1.91,3.00,2026.00,no_dividend_payer
+NBIX,Neurocrine Biosciences Inc,17397158059.00,2026-08-03,NA,0.00,NA,NA,1.91,3.00,2026.00,no_dividend_payer
+LSCC,Lattice Semiconductor,17323958478.00,2026-07-31,124.27,0.00,NA,NA,0.16,3.00,2026.00,no_dividend_payer
+LSCC,Lattice Semiconductor,17323958478.00,2026-08-03,NA,0.00,NA,NA,0.16,3.00,2026.00,no_dividend_payer
+ARXS,Arxis Inc,17156095187.00,2026-07-31,54.30,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+ARXS,Arxis Inc,17156095187.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+SITM,Sitime,16965907296.00,2026-07-31,535.20,0.00,NA,NA,-0.20,3.00,2026.00,no_dividend_payer
+SITM,Sitime,16965907296.00,2026-08-03,NA,0.00,NA,NA,-0.20,3.00,2026.00,no_dividend_payer
+KSPI,Joint Stock Co Kaspi,16912211761.00,2026-07-31,88.78,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+KSPI,Joint Stock Co Kaspi,16912211761.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TIGO,Millicom International Cellular S,16517850331.00,2026-07-31,95.48,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TIGO,Millicom International Cellular S,16517850331.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CDW,Cdw,16423983661.00,2026-07-31,147.81,0.00,NA,NA,1.82,3.00,2026.00,no_dividend_payer
+CDW,Cdw,16423983661.00,2026-08-03,NA,0.00,NA,NA,1.82,3.00,2026.00,no_dividend_payer
+ASND,Ascendis Pharma A/S,16000335559.00,2026-07-31,243.91,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ASND,Ascendis Pharma A/S,16000335559.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BBIO,Bridgebio Pharma Inc,15922778635.00,2026-07-31,80.09,0.00,NA,NA,-0.84,3.00,2026.00,no_dividend_payer
+BBIO,Bridgebio Pharma Inc,15922778635.00,2026-08-03,NA,0.00,NA,NA,-0.84,3.00,2026.00,no_dividend_payer
+JAZZ,Jazz Pharmaceuticals Plc  (Ireland),15472924041.00,2026-07-31,252.86,0.00,NA,NA,4.43,3.00,2026.00,no_dividend_payer
+JAZZ,Jazz Pharmaceuticals Plc  (Ireland),15472924041.00,2026-08-03,NA,0.00,NA,NA,4.43,3.00,2026.00,no_dividend_payer
+QNT,Quantinuum Inc,15462516167.00,2026-07-31,51.41,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+QNT,Quantinuum Inc,15462516167.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+NXT,Nextpower Inc,15339727755.00,2026-07-31,89.87,0.00,NA,NA,0.85,3.00,2026.00,no_dividend_payer
+NXT,Nextpower Inc,15339727755.00,2026-08-03,NA,0.00,NA,NA,0.85,3.00,2026.00,no_dividend_payer
+MEDP,Medpace Holdings Inc,15235308895.00,2026-07-31,577.11,0.00,NA,NA,4.28,3.00,2026.00,no_dividend_payer
+MEDP,Medpace Holdings Inc,15235308895.00,2026-08-03,NA,0.00,NA,NA,4.28,3.00,2026.00,no_dividend_payer
+WSE,Wise Group Plc Class A,15157316818.00,2026-07-31,12.00,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+WSE,Wise Group Plc Class A,15157316818.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+NTNX,Nutanix Inc,14791938252.00,2026-07-31,59.01,0.00,NA,NA,0.25,3.00,2026.00,no_dividend_payer
+NTNX,Nutanix Inc,14791938252.00,2026-08-03,NA,0.00,NA,NA,0.25,3.00,2026.00,no_dividend_payer
+GRAB,Grab Holdings Limited Class A,14681364976.00,2026-07-31,3.50,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GRAB,Grab Holdings Limited Class A,14681364976.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TTMI,Ttm Technologies Inc,14411791938.00,2026-07-31,115.44,0.00,NA,NA,0.47,3.00,2026.00,no_dividend_payer
+TTMI,Ttm Technologies Inc,14411791938.00,2026-08-03,NA,0.00,NA,NA,0.47,3.00,2026.00,no_dividend_payer
+CHKP,Check Point Software Technologies Ltd,14254408765.00,2026-07-31,127.13,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CHKP,Check Point Software Technologies Ltd,14254408765.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+PTC,Ptc Inc,14233778625.00,2026-07-31,137.20,0.00,NA,NA,4.98,3.00,2026.00,no_dividend_payer
+PTC,Ptc Inc,14233778625.00,2026-08-03,NA,0.00,NA,NA,4.98,3.00,2026.00,no_dividend_payer
+EXEL,Exelixis Inc,14157575050.00,2026-07-31,53.03,0.00,NA,NA,0.79,3.00,2026.00,no_dividend_payer
+EXEL,Exelixis Inc,14157575050.00,2026-08-03,NA,0.00,NA,NA,0.79,3.00,2026.00,no_dividend_payer
+NVMI,Nova Ltd,13935720818.00,2026-07-31,390.87,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+NVMI,Nova Ltd,13935720818.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+IREN,Iren Limited,13816259537.00,2026-07-31,36.80,0.00,0.00,Quarterly,-0.74,1.00,2026.00,no_dividend_payer
+IREN,Iren Limited,13816259537.00,2026-08-03,NA,0.00,0.00,Quarterly,-0.74,1.00,2026.00,no_dividend_payer
+COO,The Cooper Companies Inc,13814019523.00,2026-07-31,72.32,0.00,NA,NA,-0.40,3.00,2026.00,no_dividend_payer
+COO,The Cooper Companies Inc,13814019523.00,2026-08-03,NA,0.00,NA,NA,-0.40,3.00,2026.00,no_dividend_payer
+FUTU,Futu Holdings Limited American Depositary Shares,13743435827.00,2026-07-31,105.12,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FUTU,Futu Holdings Limited American Depositary Shares,13743435827.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+LI,Li Auto Inc,13214320572.00,2026-07-31,13.63,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+LI,Li Auto Inc,13214320572.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+HTHT,H World Group Limited American Depositary Shares,12808367061.00,2026-07-31,42.69,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+HTHT,H World Group Limited American Depositary Shares,12808367061.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ICLR,Icon Plc,12788274622.00,2026-07-31,163.57,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ICLR,Icon Plc,12788274622.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+LULU,Lululemon Athletica Inc,12611334399.00,2026-07-31,118.87,0.00,NA,NA,1.69,3.00,2026.00,no_dividend_payer
+LULU,Lululemon Athletica Inc,12611334399.00,2026-08-03,NA,0.00,NA,NA,1.69,3.00,2026.00,no_dividend_payer
+ALGN,Align Technology Inc,12600493264.00,2026-07-31,169.16,0.00,NA,NA,-0.16,3.00,2026.00,no_dividend_payer
+ALGN,Align Technology Inc,12600493264.00,2026-08-03,NA,0.00,NA,NA,-0.16,3.00,2026.00,no_dividend_payer
+MDGL,Madrigal Pharmaceuticals Inc,12572308492.00,2026-07-31,467.32,0.00,NA,NA,-3.25,3.00,2026.00,no_dividend_payer
+MDGL,Madrigal Pharmaceuticals Inc,12572308492.00,2026-08-03,NA,0.00,NA,NA,-3.25,3.00,2026.00,no_dividend_payer
+ENLT,Enlight Renewable Energy Ltd,12476060048.00,2026-07-31,84.46,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ENLT,Enlight Renewable Energy Ltd,12476060048.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ZBRA,Zebra Technologies,12451130502.00,2026-07-31,293.82,0.00,NA,NA,2.72,3.00,2026.00,no_dividend_payer
+ZBRA,Zebra Technologies,12451130502.00,2026-08-03,NA,0.00,NA,NA,2.72,3.00,2026.00,no_dividend_payer
+IESC,Ies Holdings Inc,12413976273.00,2026-07-31,744.54,0.00,NA,NA,5.44,3.00,2026.00,no_dividend_payer
+IESC,Ies Holdings Inc,12413976273.00,2026-08-03,NA,0.00,NA,NA,5.44,3.00,2026.00,no_dividend_payer
+DKNG,Draftkings Inc,12160117305.00,2026-07-31,23.48,0.00,NA,NA,0.03,3.00,2026.00,no_dividend_payer
+DKNG,Draftkings Inc,12160117305.00,2026-08-03,NA,0.00,NA,NA,0.03,3.00,2026.00,no_dividend_payer
+TRMB,Trimble Inc,12112474527.00,2026-07-31,56.58,0.00,NA,NA,0.42,3.00,2026.00,no_dividend_payer
+TRMB,Trimble Inc,12112474527.00,2026-08-03,NA,0.00,NA,NA,0.42,3.00,2026.00,no_dividend_payer
+SMTC,Semtech,12011843114.00,2026-07-31,117.82,0.00,NA,NA,0.27,3.00,2026.00,no_dividend_payer
+SMTC,Semtech,12011843114.00,2026-08-03,NA,0.00,NA,NA,0.27,3.00,2026.00,no_dividend_payer
+SEIC,Sei Investments Co,11866131812.00,2026-07-31,102.98,0.00,NA,NA,1.40,3.00,2026.00,no_dividend_payer
+SEIC,Sei Investments Co,11866131812.00,2026-08-03,NA,0.00,NA,NA,1.40,3.00,2026.00,no_dividend_payer
+AUR,Aurora Innovation Inc,11845470537.00,2026-07-31,6.45,0.00,NA,NA,-0.11,3.00,2026.00,no_dividend_payer
+AUR,Aurora Innovation Inc,11845470537.00,2026-08-03,NA,0.00,NA,NA,-0.11,3.00,2026.00,no_dividend_payer
+AXSM,Axsome Therapeutics Inc,11813875779.00,2026-07-31,217.99,0.00,NA,NA,-1.26,3.00,2026.00,no_dividend_payer
+AXSM,Axsome Therapeutics Inc,11813875779.00,2026-08-03,NA,0.00,NA,NA,-1.26,3.00,2026.00,no_dividend_payer
+ABVX,Abivax Sa American Depositary Shares,11565078887.00,2026-07-31,124.92,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ABVX,Abivax Sa American Depositary Shares,11565078887.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SAIA,Saia Inc,11509295621.00,2026-07-31,347.63,0.00,NA,NA,1.86,3.00,2026.00,no_dividend_payer
+SAIA,Saia Inc,11509295621.00,2026-08-03,NA,0.00,NA,NA,1.86,3.00,2026.00,no_dividend_payer
+BMRN,Biomarin Pharmaceutical Inc,11452102952.00,2026-07-31,60.02,0.00,NA,NA,0.54,3.00,2026.00,no_dividend_payer
+BMRN,Biomarin Pharmaceutical Inc,11452102952.00,2026-08-03,NA,0.00,NA,NA,0.54,3.00,2026.00,no_dividend_payer
+FIVE,Five Below Inc,11344947165.00,2026-07-31,217.13,0.00,NA,NA,2.21,3.00,2026.00,no_dividend_payer
+FIVE,Five Below Inc,11344947165.00,2026-08-03,NA,0.00,NA,NA,2.21,3.00,2026.00,no_dividend_payer
+HUT,Hut,11338790049.00,2026-07-31,107.63,0.00,NA,NA,-1.98,3.00,2026.00,no_dividend_payer
+HUT,Hut,11338790049.00,2026-08-03,NA,0.00,NA,NA,-1.98,3.00,2026.00,no_dividend_payer
+RMBS,Rambus Inc,11317614966.00,2026-07-31,91.03,0.00,NA,NA,0.55,3.00,2026.00,no_dividend_payer
+RMBS,Rambus Inc,11317614966.00,2026-08-03,NA,0.00,NA,NA,0.55,3.00,2026.00,no_dividend_payer
+PODD,Insulet,11304687444.00,2026-07-31,165.35,0.00,NA,NA,1.30,3.00,2026.00,no_dividend_payer
+PODD,Insulet,11304687444.00,2026-08-03,NA,0.00,NA,NA,1.30,3.00,2026.00,no_dividend_payer
+SANM,Sanmina,11083475621.00,2026-07-31,185.56,0.00,NA,NA,1.70,3.00,2026.00,no_dividend_payer
+SANM,Sanmina,11083475621.00,2026-08-03,NA,0.00,NA,NA,1.70,3.00,2026.00,no_dividend_payer
+FROG,Jfrog Ltd,11076398760.00,2026-07-31,79.79,0.00,NA,NA,-0.07,3.00,2026.00,no_dividend_payer
+FROG,Jfrog Ltd,11076398760.00,2026-08-03,NA,0.00,NA,NA,-0.07,3.00,2026.00,no_dividend_payer
+UMBF,Umb Financial,10981965201.00,2026-07-31,145.73,0.00,NA,NA,3.35,3.00,2026.00,no_dividend_payer
+UMBF,Umb Financial,10981965201.00,2026-08-03,NA,0.00,NA,NA,3.35,3.00,2026.00,no_dividend_payer
+CART,Maplebear Inc,10938287544.00,2026-07-31,44.60,0.00,NA,NA,0.57,3.00,2026.00,no_dividend_payer
+CART,Maplebear Inc,10938287544.00,2026-08-03,NA,0.00,NA,NA,0.57,3.00,2026.00,no_dividend_payer
+SMMT,Summit Therapeutics Inc,10916727602.00,2026-07-31,13.02,0.00,NA,NA,-0.24,3.00,2026.00,no_dividend_payer
+SMMT,Summit Therapeutics Inc,10916727602.00,2026-08-03,NA,0.00,NA,NA,-0.24,3.00,2026.00,no_dividend_payer
+VICR,Vicor,10848374866.00,2026-07-31,207.37,0.00,NA,NA,0.44,3.00,2026.00,no_dividend_payer
+VICR,Vicor,10848374866.00,2026-08-03,NA,0.00,NA,NA,0.44,3.00,2026.00,no_dividend_payer
+ZION,Zions Bancorporation N,10522948588.00,2026-07-31,69.70,0.00,NA,NA,1.56,3.00,2026.00,no_dividend_payer
+ZION,Zions Bancorporation N,10522948588.00,2026-08-03,NA,0.00,NA,NA,1.56,3.00,2026.00,no_dividend_payer
+PAYP,Paypay,10448318573.00,2026-07-31,15.13,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+PAYP,Paypay,10448318573.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+KRYS,Krystal Biotech Inc,10302732526.00,2026-07-31,341.12,0.00,NA,NA,1.83,3.00,2026.00,no_dividend_payer
+KRYS,Krystal Biotech Inc,10302732526.00,2026-08-03,NA,0.00,NA,NA,1.83,3.00,2026.00,no_dividend_payer
+LFUS,Littelfuse Inc,10278675031.00,2026-07-31,442.13,0.00,NA,NA,2.96,3.00,2026.00,no_dividend_payer
+LFUS,Littelfuse Inc,10278675031.00,2026-08-03,NA,0.00,NA,NA,2.96,3.00,2026.00,no_dividend_payer
+ARWR,Arrowhead Pharmaceuticals Inc,10278336822.00,2026-07-31,84.65,0.00,NA,NA,-0.93,3.00,2026.00,no_dividend_payer
+ARWR,Arrowhead Pharmaceuticals Inc,10278336822.00,2026-08-03,NA,0.00,NA,NA,-0.93,3.00,2026.00,no_dividend_payer
+GSAT,Globalstar Inc,10259326243.00,2026-07-31,83.38,0.00,NA,NA,-0.16,3.00,2026.00,no_dividend_payer
+GSAT,Globalstar Inc,10259326243.00,2026-08-03,NA,0.00,NA,NA,-0.16,3.00,2026.00,no_dividend_payer
+APGE,Apogee Therapeutics Inc,10107830453.00,2026-07-31,134.09,0.00,NA,NA,-1.06,3.00,2026.00,no_dividend_payer
+APGE,Apogee Therapeutics Inc,10107830453.00,2026-08-03,NA,0.00,NA,NA,-1.06,3.00,2026.00,no_dividend_payer
+WYNN,Wynn Resorts Limited,9977890067.00,2026-07-31,99.31,0.00,NA,NA,1.04,3.00,2026.00,no_dividend_payer
+WYNN,Wynn Resorts Limited,9977890067.00,2026-08-03,NA,0.00,NA,NA,1.04,3.00,2026.00,no_dividend_payer
+CYTK,Cytokinetics Incorporated,9968292782.00,2026-07-31,77.13,0.00,NA,NA,-1.67,3.00,2026.00,no_dividend_payer
+CYTK,Cytokinetics Incorporated,9968292782.00,2026-08-03,NA,0.00,NA,NA,-1.67,3.00,2026.00,no_dividend_payer
+AAL,American Airlines Group Inc,9963767089.00,2026-07-31,15.27,0.00,NA,NA,-0.58,3.00,2026.00,no_dividend_payer
+AAL,American Airlines Group Inc,9963767089.00,2026-08-03,NA,0.00,NA,NA,-0.58,3.00,2026.00,no_dividend_payer
+DOCU,Docusign Inc,9868017341.00,2026-07-31,54.83,0.00,NA,NA,0.40,3.00,2026.00,no_dividend_payer
+DOCU,Docusign Inc,9868017341.00,2026-08-03,NA,0.00,NA,NA,0.40,3.00,2026.00,no_dividend_payer
+HSIC,Henry Schein Inc,9850381978.00,2026-07-31,85.75,0.00,NA,NA,0.92,3.00,2026.00,no_dividend_payer
+HSIC,Henry Schein Inc,9850381978.00,2026-08-03,NA,0.00,NA,NA,0.92,3.00,2026.00,no_dividend_payer
+VSAT,Viasat Inc,9807699360.00,2026-07-31,76.93,0.00,NA,NA,0.18,3.00,2026.00,no_dividend_payer
+VSAT,Viasat Inc,9807699360.00,2026-08-03,NA,0.00,NA,NA,0.18,3.00,2026.00,no_dividend_payer
+CORT,Corcept Therapeutics Incorporated,9791002131.00,2026-07-31,114.49,0.00,NA,NA,-0.30,3.00,2026.00,no_dividend_payer
+CORT,Corcept Therapeutics Incorporated,9791002131.00,2026-08-03,NA,0.00,NA,NA,-0.30,3.00,2026.00,no_dividend_payer
+MANH,Manhattan Associates Inc,9688203578.00,2026-07-31,191.36,0.00,NA,NA,0.82,3.00,2026.00,no_dividend_payer
+MANH,Manhattan Associates Inc,9688203578.00,2026-08-03,NA,0.00,NA,NA,0.82,3.00,2026.00,no_dividend_payer
+WULF,Terawulf Inc,9473593107.00,2026-07-31,17.66,0.00,0.00,Quarterly,-1.01,1.00,2026.00,no_dividend_payer
+WULF,Terawulf Inc,9473593107.00,2026-08-03,NA,0.00,0.00,Quarterly,-1.01,1.00,2026.00,no_dividend_payer
+LLYVA,Liberty Live Holdings Inc,9458975345.00,2026-07-31,94.72,0.00,NA,NA,-3.20,3.00,2026.00,no_dividend_payer
+LLYVA,Liberty Live Holdings Inc,9458975345.00,2026-08-03,NA,0.00,NA,NA,-3.20,3.00,2026.00,no_dividend_payer
+COLB,Columbia Banking System Inc,9453307902.00,2026-07-31,31.27,0.00,NA,NA,0.66,3.00,2026.00,no_dividend_payer
+COLB,Columbia Banking System Inc,9453307902.00,2026-08-03,NA,0.00,NA,NA,0.66,3.00,2026.00,no_dividend_payer
+KYMR,Kymera Therapeutics Inc,9451396861.00,2026-07-31,103.40,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+KYMR,Kymera Therapeutics Inc,9451396861.00,2026-08-03,NA,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+VIAV,Viavi Solutions Inc,9379705587.00,2026-07-31,36.95,0.00,NA,NA,0.03,3.00,2026.00,no_dividend_payer
+VIAV,Viavi Solutions Inc,9379705587.00,2026-08-03,NA,0.00,NA,NA,0.03,3.00,2026.00,no_dividend_payer
+FCFS,Firstcash Holdings Inc,9244280555.00,2026-07-31,204.01,0.00,NA,NA,2.43,3.00,2026.00,no_dividend_payer
+FCFS,Firstcash Holdings Inc,9244280555.00,2026-08-03,NA,0.00,NA,NA,2.43,3.00,2026.00,no_dividend_payer
+HALO,Halozyme Therapeutics Inc,9230463660.00,2026-07-31,82.54,0.00,NA,NA,1.22,3.00,2026.00,no_dividend_payer
+HALO,Halozyme Therapeutics Inc,9230463660.00,2026-08-03,NA,0.00,NA,NA,1.22,3.00,2026.00,no_dividend_payer
+SOLS,Solstice Advanced Materials Inc,9209853813.00,2026-07-31,60.17,0.00,NA,NA,0.53,3.00,2026.00,no_dividend_payer
+SOLS,Solstice Advanced Materials Inc,9209853813.00,2026-08-03,NA,0.00,NA,NA,0.53,3.00,2026.00,no_dividend_payer
+FRHC,Freedom Holding,9198177631.00,2026-07-31,151.27,0.00,NA,NA,1.25,3.00,2026.00,no_dividend_payer
+FRHC,Freedom Holding,9198177631.00,2026-08-03,NA,0.00,NA,NA,1.25,3.00,2026.00,no_dividend_payer
+PTGX,Protagonist Therapeutics Inc,9021438626.00,2026-07-31,136.64,0.00,NA,NA,0.05,3.00,2026.00,no_dividend_payer
+PTGX,Protagonist Therapeutics Inc,9021438626.00,2026-08-03,NA,0.00,NA,NA,0.05,3.00,2026.00,no_dividend_payer
+GLXY,Galaxy Digital Inc,8989896745.00,2026-07-31,21.01,0.00,NA,NA,-0.49,3.00,2026.00,no_dividend_payer
+GLXY,Galaxy Digital Inc,8989896745.00,2026-08-03,NA,0.00,NA,NA,-0.49,3.00,2026.00,no_dividend_payer
+ALGM,Allegro Microsystems Inc,8947027026.00,2026-07-31,41.50,0.00,NA,NA,0.04,3.00,2026.00,no_dividend_payer
+ALGM,Allegro Microsystems Inc,8947027026.00,2026-08-03,NA,0.00,NA,NA,0.04,3.00,2026.00,no_dividend_payer
+IONS,Ionis Pharmaceuticals Inc,8939051654.00,2026-07-31,51.77,0.00,NA,NA,-0.56,3.00,2026.00,no_dividend_payer
+IONS,Ionis Pharmaceuticals Inc,8939051654.00,2026-08-03,NA,0.00,NA,NA,-0.56,3.00,2026.00,no_dividend_payer
+SIMO,Silicon Motion Technology,8888599867.00,2026-07-31,253.60,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SIMO,Silicon Motion Technology,8888599867.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SYRE,Spyre Therapeutics Inc,8860039740.00,2026-07-31,98.33,0.00,NA,NA,-0.74,3.00,2026.00,no_dividend_payer
+SYRE,Spyre Therapeutics Inc,8860039740.00,2026-08-03,NA,0.00,NA,NA,-0.74,3.00,2026.00,no_dividend_payer
+CRNX,Crinetics Pharmaceuticals Inc,8846433451.00,2026-07-31,83.52,0.00,NA,NA,-1.23,3.00,2026.00,no_dividend_payer
+CRNX,Crinetics Pharmaceuticals Inc,8846433451.00,2026-08-03,NA,0.00,NA,NA,-1.23,3.00,2026.00,no_dividend_payer
+ALKS,Alkermes Plc,8740479319.00,2026-07-31,48.99,0.00,NA,NA,-0.40,3.00,2026.00,no_dividend_payer
+ALKS,Alkermes Plc,8740479319.00,2026-08-03,NA,0.00,NA,NA,-0.40,3.00,2026.00,no_dividend_payer
+XP,Xp Inc,8705049016.00,2026-07-31,17.06,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+XP,Xp Inc,8705049016.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+KTOS,Kratos Defense & Security Solutions Inc,8633420063.00,2026-07-31,46.60,0.00,NA,NA,0.07,3.00,2026.00,no_dividend_payer
+KTOS,Kratos Defense & Security Solutions Inc,8633420063.00,2026-08-03,NA,0.00,NA,NA,0.07,3.00,2026.00,no_dividend_payer
+TTD,The Trade Desk Inc,8628180814.00,2026-07-31,18.04,0.00,NA,NA,0.08,3.00,2026.00,no_dividend_payer
+TTD,The Trade Desk Inc,8628180814.00,2026-08-03,NA,0.00,NA,NA,0.08,3.00,2026.00,no_dividend_payer
+PRAX,Praxis Precision Medicines Inc,8617329043.00,2026-07-31,307.83,0.00,NA,NA,-3.20,3.00,2026.00,no_dividend_payer
+PRAX,Praxis Precision Medicines Inc,8617329043.00,2026-08-03,NA,0.00,NA,NA,-3.20,3.00,2026.00,no_dividend_payer
+TEM,Tempus Ai Inc,8565239386.00,2026-07-31,43.87,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+TEM,Tempus Ai Inc,8565239386.00,2026-08-03,NA,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+SAIL,Sailpoint Inc,8536104105.00,2026-07-31,16.77,0.00,NA,NA,-0.13,3.00,2026.00,no_dividend_payer
+SAIL,Sailpoint Inc,8536104105.00,2026-08-03,NA,0.00,NA,NA,-0.13,3.00,2026.00,no_dividend_payer
+CBSH,Commerce Bancshares Inc,8532337058.00,2026-07-31,59.27,0.00,NA,NA,0.96,3.00,2026.00,no_dividend_payer
+CBSH,Commerce Bancshares Inc,8532337058.00,2026-08-03,NA,0.00,NA,NA,0.96,3.00,2026.00,no_dividend_payer
+AAOI,Applied Optoelectronics Inc,8474037409.00,2026-07-31,94.32,0.00,NA,NA,-0.19,3.00,2026.00,no_dividend_payer
+AAOI,Applied Optoelectronics Inc,8474037409.00,2026-08-03,NA,0.00,NA,NA,-0.19,3.00,2026.00,no_dividend_payer
+TGTX,Tg Therapeutics Inc,8427251079.00,2026-07-31,52.03,0.00,NA,NA,0.12,3.00,2026.00,no_dividend_payer
+TGTX,Tg Therapeutics Inc,8427251079.00,2026-08-03,NA,0.00,NA,NA,0.12,3.00,2026.00,no_dividend_payer
+FORM,Formfactor Inc,8348176533.00,2026-07-31,106.20,0.00,NA,NA,0.26,3.00,2026.00,no_dividend_payer
+FORM,Formfactor Inc,8348176533.00,2026-08-03,NA,0.00,NA,NA,0.26,3.00,2026.00,no_dividend_payer
+RGEN,Repligen,8231017421.00,2026-07-31,141.01,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+RGEN,Repligen,8231017421.00,2026-08-03,NA,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+CHYM,Chime Financial Inc,8230013402.00,2026-07-31,22.99,0.00,NA,NA,0.13,3.00,2026.00,no_dividend_payer
+CHYM,Chime Financial Inc,8230013402.00,2026-08-03,NA,0.00,NA,NA,0.13,3.00,2026.00,no_dividend_payer
+IMVT,Immunovant Inc,8224777869.00,2026-07-31,38.62,0.00,NA,NA,-0.61,3.00,2026.00,no_dividend_payer
+IMVT,Immunovant Inc,8224777869.00,2026-08-03,NA,0.00,NA,NA,-0.61,3.00,2026.00,no_dividend_payer
+HQY,Healthequity Inc,8129473747.00,2026-07-31,100.61,0.00,NA,NA,0.82,3.00,2026.00,no_dividend_payer
+HQY,Healthequity Inc,8129473747.00,2026-08-03,NA,0.00,NA,NA,0.82,3.00,2026.00,no_dividend_payer
+ASST,Strive Inc,8119047121.00,2026-07-31,11.11,0.00,NA,NA,-4.53,3.00,2026.00,no_dividend_payer
+ASST,Strive Inc,8119047121.00,2026-08-03,NA,0.00,NA,NA,-4.53,3.00,2026.00,no_dividend_payer
+CIFR,Cipher Digital Inc,8054178689.00,2026-07-31,22.32,0.00,NA,NA,-0.28,3.00,2026.00,no_dividend_payer
+CIFR,Cipher Digital Inc,8054178689.00,2026-08-03,NA,0.00,NA,NA,-0.28,3.00,2026.00,no_dividend_payer
+PCVX,Vaxcyte Inc,8005407490.00,2026-07-31,54.08,0.00,NA,NA,-2.30,3.00,2026.00,no_dividend_payer
+PCVX,Vaxcyte Inc,8005407490.00,2026-08-03,NA,0.00,NA,NA,-2.30,3.00,2026.00,no_dividend_payer
+APLD,Applied Digital,7964397052.00,2026-07-31,27.39,0.00,NA,NA,-0.36,3.00,2026.00,no_dividend_payer
+APLD,Applied Digital,7964397052.00,2026-08-03,NA,0.00,NA,NA,-0.36,3.00,2026.00,no_dividend_payer
+GGAL,Grupo Financiero Galicia S,7918830889.00,2026-07-31,49.72,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GGAL,Grupo Financiero Galicia S,7918830889.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+IBRX,Immunitybio Inc,7912759296.00,2026-07-31,7.17,0.00,NA,NA,-0.62,3.00,2026.00,no_dividend_payer
+IBRX,Immunitybio Inc,7912759296.00,2026-08-03,NA,0.00,NA,NA,-0.62,3.00,2026.00,no_dividend_payer
+MAAS,Maase Inc,7702698569.00,2026-07-31,17.79,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MAAS,Maase Inc,7702698569.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FRVO,Fervo Energy Co Class A,7653403200.00,2026-07-31,22.54,0.00,NA,NA,-3.72,3.00,2026.00,no_dividend_payer
+FRVO,Fervo Energy Co Class A,7653403200.00,2026-08-03,NA,0.00,NA,NA,-3.72,3.00,2026.00,no_dividend_payer
+BILI,Bilibili Inc,7640877686.00,2026-07-31,19.10,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BILI,Bilibili Inc,7640877686.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CBC,Central Bancompany Inc,7581469282.00,2026-07-31,32.80,0.00,NA,NA,0.46,3.00,2026.00,no_dividend_payer
+CBC,Central Bancompany Inc,7581469282.00,2026-08-03,NA,0.00,NA,NA,0.46,3.00,2026.00,no_dividend_payer
+QRVO,Qorvo Inc,7572438006.00,2026-07-31,90.57,0.00,NA,NA,1.75,3.00,2026.00,no_dividend_payer
+QRVO,Qorvo Inc,7572438006.00,2026-08-03,NA,0.00,NA,NA,1.75,3.00,2026.00,no_dividend_payer
+MBLY,Mobileye Global Inc,7524933170.00,2026-07-31,7.94,0.00,NA,NA,-4.68,3.00,2026.00,no_dividend_payer
+MBLY,Mobileye Global Inc,7524933170.00,2026-08-03,NA,0.00,NA,NA,-4.68,3.00,2026.00,no_dividend_payer
+LGN,Legence,7437871429.00,2026-07-31,63.93,0.00,NA,NA,0.13,3.00,2026.00,no_dividend_payer
+LGN,Legence,7437871429.00,2026-08-03,NA,0.00,NA,NA,0.13,3.00,2026.00,no_dividend_payer
+CELH,Celsius Holdings Inc,7390562808.00,2026-07-31,29.21,0.00,NA,NA,0.33,3.00,2026.00,no_dividend_payer
+CELH,Celsius Holdings Inc,7390562808.00,2026-08-03,NA,0.00,NA,NA,0.33,3.00,2026.00,no_dividend_payer
+TTAN,Servicetitan Inc,7350860450.00,2026-07-31,83.06,0.00,NA,NA,-0.24,3.00,2026.00,no_dividend_payer
+TTAN,Servicetitan Inc,7350860450.00,2026-08-03,NA,0.00,NA,NA,-0.24,3.00,2026.00,no_dividend_payer
+VFS,Vinfast Auto Ltd,7322747711.00,2026-07-31,3.11,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+VFS,Vinfast Auto Ltd,7322747711.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+RIOT,Riot Platforms Inc,7254032774.00,2026-07-31,20.17,0.00,NA,NA,-1.44,3.00,2026.00,no_dividend_payer
+RIOT,Riot Platforms Inc,7254032774.00,2026-08-03,NA,0.00,NA,NA,-1.44,3.00,2026.00,no_dividend_payer
+RYTM,Rhythm Pharmaceuticals Inc,7241155256.00,2026-07-31,99.25,0.00,NA,NA,-0.83,3.00,2026.00,no_dividend_payer
+RYTM,Rhythm Pharmaceuticals Inc,7241155256.00,2026-08-03,NA,0.00,NA,NA,-0.83,3.00,2026.00,no_dividend_payer
+SLAB,Silicon Laboratories Inc,7178658685.00,2026-07-31,217.50,0.00,NA,NA,-0.48,3.00,2026.00,no_dividend_payer
+SLAB,Silicon Laboratories Inc,7178658685.00,2026-08-03,NA,0.00,NA,NA,-0.48,3.00,2026.00,no_dividend_payer
+POOL,Pool,7143375233.00,2026-07-31,185.71,0.00,NA,NA,1.45,3.00,2026.00,no_dividend_payer
+POOL,Pool,7143375233.00,2026-08-03,NA,0.00,NA,NA,1.45,3.00,2026.00,no_dividend_payer
+MIRM,Mirum Pharmaceuticals Inc,7139682057.00,2026-07-31,105.95,0.00,NA,NA,-13.43,3.00,2026.00,no_dividend_payer
+MIRM,Mirum Pharmaceuticals Inc,7139682057.00,2026-08-03,NA,0.00,NA,NA,-13.43,3.00,2026.00,no_dividend_payer
+AVAV,Aerovironment Inc,7134973110.00,2026-07-31,149.37,0.00,NA,NA,-4.90,3.00,2026.00,no_dividend_payer
+AVAV,Aerovironment Inc,7134973110.00,2026-08-03,NA,0.00,NA,NA,-4.90,3.00,2026.00,no_dividend_payer
+LQDA,Liquidia,7132922821.00,2026-07-31,84.11,0.00,NA,NA,0.52,3.00,2026.00,no_dividend_payer
+LQDA,Liquidia,7132922821.00,2026-08-03,NA,0.00,NA,NA,0.52,3.00,2026.00,no_dividend_payer
+CORZ,Core Scientific Inc,7079305453.00,2026-07-31,20.72,0.00,NA,NA,-1.06,3.00,2026.00,no_dividend_payer
+CORZ,Core Scientific Inc,7079305453.00,2026-08-03,NA,0.00,NA,NA,-1.06,3.00,2026.00,no_dividend_payer
+DBX,Dropbox Inc,7015350515.00,2026-07-31,32.56,0.00,NA,NA,0.48,3.00,2026.00,no_dividend_payer
+DBX,Dropbox Inc,7015350515.00,2026-08-03,NA,0.00,NA,NA,0.48,3.00,2026.00,no_dividend_payer
+SFM,Sprouts Farmers Market Inc,7015234633.00,2026-07-31,87.16,0.00,NA,NA,1.71,3.00,2026.00,no_dividend_payer
+SFM,Sprouts Farmers Market Inc,7015234633.00,2026-08-03,NA,0.00,NA,NA,1.71,3.00,2026.00,no_dividend_payer
+BZ,Kanzhun Limited American Depository Shares,6967539859.00,2026-07-31,16.28,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BZ,Kanzhun Limited American Depository Shares,6967539859.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CRUS,Cirrus Logic Inc,6954150386.00,2026-07-31,129.35,0.00,NA,NA,2.66,3.00,2026.00,no_dividend_payer
+CRUS,Cirrus Logic Inc,6954150386.00,2026-08-03,NA,0.00,NA,NA,2.66,3.00,2026.00,no_dividend_payer
+LNTH,Lantheus Holdings Inc,6933146672.00,2026-07-31,99.64,0.00,NA,NA,1.80,3.00,2026.00,no_dividend_payer
+LNTH,Lantheus Holdings Inc,6933146672.00,2026-08-03,NA,0.00,NA,NA,1.80,3.00,2026.00,no_dividend_payer
+MXL,Maxlinear Inc,6887875166.00,2026-07-31,66.82,0.00,NA,NA,-0.52,3.00,2026.00,no_dividend_payer
+MXL,Maxlinear Inc,6887875166.00,2026-08-03,NA,0.00,NA,NA,-0.52,3.00,2026.00,no_dividend_payer
+PPC,Pilgrim'S Pride,6868806437.00,2026-07-31,27.36,0.00,NA,NA,0.43,3.00,2026.00,no_dividend_payer
+PPC,Pilgrim'S Pride,6868806437.00,2026-08-03,NA,0.00,NA,NA,0.43,3.00,2026.00,no_dividend_payer
+CAMT,Camtek Ltd,6854282381.00,2026-07-31,132.46,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CAMT,Camtek Ltd,6854282381.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+NAVN,Navan Inc,6788101383.00,2026-07-31,26.62,0.00,NA,NA,-0.08,3.00,2026.00,no_dividend_payer
+NAVN,Navan Inc,6788101383.00,2026-08-03,NA,0.00,NA,NA,-0.08,3.00,2026.00,no_dividend_payer
+PLXS,Plexus,6779809517.00,2026-07-31,251.34,0.00,NA,NA,1.82,3.00,2026.00,no_dividend_payer
+PLXS,Plexus,6779809517.00,2026-08-03,NA,0.00,NA,NA,1.82,3.00,2026.00,no_dividend_payer
+FSV,Firstservice,6702761301.00,2026-07-31,140.89,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FSV,Firstservice,6702761301.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CROX,Crocs Inc,6690214207.00,2026-07-31,128.01,0.00,NA,NA,2.71,3.00,2026.00,no_dividend_payer
+CROX,Crocs Inc,6690214207.00,2026-08-03,NA,0.00,NA,NA,2.71,3.00,2026.00,no_dividend_payer
+PCTY,Paylocity Holding,6688723725.00,2026-07-31,137.90,0.00,NA,NA,2.05,3.00,2026.00,no_dividend_payer
+PCTY,Paylocity Holding,6688723725.00,2026-08-03,NA,0.00,NA,NA,2.05,3.00,2026.00,no_dividend_payer
+ERAS,Erasca Inc,6632523215.00,2026-07-31,18.15,0.00,0.00,Quarterly,-0.60,1.00,2026.00,no_dividend_payer
+ERAS,Erasca Inc,6632523215.00,2026-08-03,NA,0.00,0.00,Quarterly,-0.60,1.00,2026.00,no_dividend_payer
+COGT,Cogent Biosciences Inc,6626261195.00,2026-07-31,38.93,0.00,NA,NA,-132.58,3.00,2026.00,no_dividend_payer
+COGT,Cogent Biosciences Inc,6626261195.00,2026-08-03,NA,0.00,NA,NA,-132.58,3.00,2026.00,no_dividend_payer
+CACC,Credit Acceptance,6588275719.00,2026-07-31,568.91,0.00,NA,NA,12.40,3.00,2026.00,no_dividend_payer
+CACC,Credit Acceptance,6588275719.00,2026-08-03,NA,0.00,NA,NA,12.40,3.00,2026.00,no_dividend_payer
+ACT,Enact Holdings Inc,6498414680.00,2026-07-31,47.32,0.00,NA,NA,1.18,3.00,2026.00,no_dividend_payer
+ACT,Enact Holdings Inc,6498414680.00,2026-08-03,NA,0.00,NA,NA,1.18,3.00,2026.00,no_dividend_payer
+XENE,Xenon Pharmaceuticals Inc,6492058338.00,2026-07-31,62.67,0.00,NA,NA,-1.17,3.00,2026.00,no_dividend_payer
+XENE,Xenon Pharmaceuticals Inc,6492058338.00,2026-08-03,NA,0.00,NA,NA,-1.17,3.00,2026.00,no_dividend_payer
+UBSI,United Bankshares Inc,6479978695.00,2026-07-31,48.45,0.00,NA,NA,0.89,3.00,2026.00,no_dividend_payer
+UBSI,United Bankshares Inc,6479978695.00,2026-08-03,NA,0.00,NA,NA,0.89,3.00,2026.00,no_dividend_payer
+GDS,Gds Holdings Limited Ads,6455164803.00,2026-07-31,32.74,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GDS,Gds Holdings Limited Ads,6455164803.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+URBN,Urban Outfitters Inc,6425200277.00,2026-07-31,74.18,0.00,NA,NA,1.30,3.00,2026.00,no_dividend_payer
+URBN,Urban Outfitters Inc,6425200277.00,2026-08-03,NA,0.00,NA,NA,1.30,3.00,2026.00,no_dividend_payer
+FIGR,Figure Technology Solutions Inc,6368496188.00,2026-07-31,24.91,0.00,NA,NA,0.18,3.00,2026.00,no_dividend_payer
+FIGR,Figure Technology Solutions Inc,6368496188.00,2026-08-03,NA,0.00,NA,NA,0.18,3.00,2026.00,no_dividend_payer
+LKQ,Lkq,6343017837.00,2026-07-31,22.45,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+LKQ,Lkq,6343017837.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+CGON,Cg Oncology Inc,6337347685.00,2026-07-31,71.19,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+CGON,Cg Oncology Inc,6337347685.00,2026-08-03,NA,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+GLBE,Global-E Online Ltd,6259513398.00,2026-07-31,39.31,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GLBE,Global-E Online Ltd,6259513398.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+DSGX,Descartes Systems Group Inc,6258429550.00,2026-07-31,75.16,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+DSGX,Descartes Systems Group Inc,6258429550.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SRRK,Scholar Rock Holding,6256237527.00,2026-07-31,47.29,0.00,NA,NA,-0.83,3.00,2026.00,no_dividend_payer
+SRRK,Scholar Rock Holding,6256237527.00,2026-08-03,NA,0.00,NA,NA,-0.83,3.00,2026.00,no_dividend_payer
+MYRG,Myr Group Inc,6196338066.00,2026-07-31,333.22,0.00,NA,NA,0.36,3.00,2026.00,no_dividend_payer
+MYRG,Myr Group Inc,6196338066.00,2026-08-03,NA,0.00,NA,NA,0.36,3.00,2026.00,no_dividend_payer
+APPF,Appfolio Inc,6189864787.00,2026-07-31,180.19,0.00,NA,NA,1.18,3.00,2026.00,no_dividend_payer
+APPF,Appfolio Inc,6189864787.00,2026-08-03,NA,0.00,NA,NA,1.18,3.00,2026.00,no_dividend_payer
+DUOL,Duolingo Inc,6184360331.00,2026-07-31,134.81,0.00,NA,NA,0.89,3.00,2026.00,no_dividend_payer
+DUOL,Duolingo Inc,6184360331.00,2026-08-03,NA,0.00,NA,NA,0.89,3.00,2026.00,no_dividend_payer
+CZR,Caesars Entertainment Inc,6086885053.00,2026-07-31,29.75,0.00,NA,NA,-0.48,3.00,2026.00,no_dividend_payer
+CZR,Caesars Entertainment Inc,6086885053.00,2026-08-03,NA,0.00,NA,NA,-0.48,3.00,2026.00,no_dividend_payer
+BLTE,Belite Bio Inc American Depositary Shares,6080384218.00,2026-07-31,158.61,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BLTE,Belite Bio Inc American Depositary Shares,6080384218.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+LGND,Ligand Pharmaceuticals Incorporated,6077251338.00,2026-07-31,287.54,0.00,NA,NA,-0.67,3.00,2026.00,no_dividend_payer
+LGND,Ligand Pharmaceuticals Incorporated,6077251338.00,2026-08-03,NA,0.00,NA,NA,-0.67,3.00,2026.00,no_dividend_payer
+CVLT,Commvault Systems Inc,6070969848.00,2026-07-31,117.80,0.00,NA,NA,0.40,3.00,2026.00,no_dividend_payer
+CVLT,Commvault Systems Inc,6070969848.00,2026-08-03,NA,0.00,NA,NA,0.40,3.00,2026.00,no_dividend_payer
+CWST,Casella Waste Systems Inc,6063299576.00,2026-07-31,89.71,0.00,NA,NA,-0.09,3.00,2026.00,no_dividend_payer
+CWST,Casella Waste Systems Inc,6063299576.00,2026-08-03,NA,0.00,NA,NA,-0.09,3.00,2026.00,no_dividend_payer
+MMYT,Makemytrip Limited,5999826160.00,2026-07-31,56.95,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MMYT,Makemytrip Limited,5999826160.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+XE,X-Energy Inc,5973581788.00,2026-07-31,16.31,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+XE,X-Energy Inc,5973581788.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+MIDD,Middleby,5893709554.00,2026-07-31,133.58,0.00,NA,NA,-1.06,3.00,2026.00,no_dividend_payer
+MIDD,Middleby,5893709554.00,2026-08-03,NA,0.00,NA,NA,-1.06,3.00,2026.00,no_dividend_payer
+ROAD,Construction Partners Inc,5882157231.00,2026-07-31,103.35,0.00,NA,NA,0.16,3.00,2026.00,no_dividend_payer
+ROAD,Construction Partners Inc,5882157231.00,2026-08-03,NA,0.00,NA,NA,0.16,3.00,2026.00,no_dividend_payer
+SEZL,Sezzle Inc,5872346857.00,2026-07-31,154.75,0.00,NA,NA,1.47,3.00,2026.00,no_dividend_payer
+SEZL,Sezzle Inc,5872346857.00,2026-08-03,NA,0.00,NA,NA,1.47,3.00,2026.00,no_dividend_payer
+NICE,Nice Ltd American Depositary Shares,5848876487.00,2026-07-31,98.79,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+NICE,Nice Ltd American Depositary Shares,5848876487.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ACIW,Aci Worldwide Inc,5847573506.00,2026-07-31,57.33,0.00,NA,NA,0.37,3.00,2026.00,no_dividend_payer
+ACIW,Aci Worldwide Inc,5847573506.00,2026-08-03,NA,0.00,NA,NA,0.37,3.00,2026.00,no_dividend_payer
+LYFT,Lyft Inc,5826228454.00,2026-07-31,15.86,0.00,NA,NA,0.04,3.00,2026.00,no_dividend_payer
+LYFT,Lyft Inc,5826228454.00,2026-08-03,NA,0.00,NA,NA,0.04,3.00,2026.00,no_dividend_payer
+CHDN,Churchill Downs Incorporated,5821085756.00,2026-07-31,84.30,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+CHDN,Churchill Downs Incorporated,5821085756.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+MRCY,Mercury Systems Inc,5817593690.00,2026-07-31,97.10,0.00,NA,NA,-0.04,3.00,2026.00,no_dividend_payer
+MRCY,Mercury Systems Inc,5817593690.00,2026-08-03,NA,0.00,NA,NA,-0.04,3.00,2026.00,no_dividend_payer
+OZK,Bank Ozk,5810671740.00,2026-07-31,51.30,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+OZK,Bank Ozk,5810671740.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MWH,Solv Energy Inc,5728805562.00,2026-07-31,28.43,0.00,NA,NA,-0.20,3.00,2026.00,no_dividend_payer
+MWH,Solv Energy Inc,5728805562.00,2026-08-03,NA,0.00,NA,NA,-0.20,3.00,2026.00,no_dividend_payer
+ORKA,Oruka Therapeutics Inc,5705826315.00,2026-07-31,96.51,0.00,NA,NA,-0.48,3.00,2026.00,no_dividend_payer
+ORKA,Oruka Therapeutics Inc,5705826315.00,2026-08-03,NA,0.00,NA,NA,-0.48,3.00,2026.00,no_dividend_payer
+DAVE,Dave Inc,5694260739.00,2026-07-31,372.69,0.00,NA,NA,4.02,3.00,2026.00,no_dividend_payer
+DAVE,Dave Inc,5694260739.00,2026-08-03,NA,0.00,NA,NA,4.02,3.00,2026.00,no_dividend_payer
+CAR,Avis Budget Group Inc,5694034493.00,2026-07-31,137.44,0.00,NA,NA,-8.01,3.00,2026.00,no_dividend_payer
+CAR,Avis Budget Group Inc,5694034493.00,2026-08-03,NA,0.00,NA,NA,-8.01,3.00,2026.00,no_dividend_payer
+AMRX,Amneal Pharmaceuticals Inc,5659464330.00,2026-07-31,18.32,0.00,NA,NA,0.19,3.00,2026.00,no_dividend_payer
+AMRX,Amneal Pharmaceuticals Inc,5659464330.00,2026-08-03,NA,0.00,NA,NA,0.19,3.00,2026.00,no_dividend_payer
+TWST,Twist Bioscience,5657348877.00,2026-07-31,91.55,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+TWST,Twist Bioscience,5657348877.00,2026-08-03,NA,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+BLLN,Billiontoone Inc,5632721959.00,2026-07-31,138.60,0.00,NA,NA,0.34,3.00,2026.00,no_dividend_payer
+BLLN,Billiontoone Inc,5632721959.00,2026-08-03,NA,0.00,NA,NA,0.34,3.00,2026.00,no_dividend_payer
+DOX,Amdocs Limited,5620932496.00,2026-07-31,55.72,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+DOX,Amdocs Limited,5620932496.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GTLB,Gitlab Inc,5607480000.00,2026-07-31,34.51,0.00,NA,NA,-0.03,3.00,2026.00,no_dividend_payer
+GTLB,Gitlab Inc,5607480000.00,2026-08-03,NA,0.00,NA,NA,-0.03,3.00,2026.00,no_dividend_payer
+SNEX,Stonex Group Inc,5595948133.00,2026-07-31,76.57,0.00,NA,NA,2.07,3.00,2026.00,no_dividend_payer
+SNEX,Stonex Group Inc,5595948133.00,2026-08-03,NA,0.00,NA,NA,2.07,3.00,2026.00,no_dividend_payer
+DNTH,Dianthus Therapeutics Inc,5595635610.00,2026-07-31,106.92,0.00,0.00,Quarterly,-0.85,1.00,2026.00,no_dividend_payer
+DNTH,Dianthus Therapeutics Inc,5595635610.00,2026-08-03,NA,0.00,0.00,Quarterly,-0.85,1.00,2026.00,no_dividend_payer
+NOVT,Novanta Inc,5570543846.00,2026-07-31,142.55,0.00,NA,NA,0.51,3.00,2026.00,no_dividend_payer
+NOVT,Novanta Inc,5570543846.00,2026-08-03,NA,0.00,NA,NA,0.51,3.00,2026.00,no_dividend_payer
+ACMR,Acm Research Inc,5570173984.00,2026-07-31,78.47,0.00,NA,NA,0.24,3.00,2026.00,no_dividend_payer
+ACMR,Acm Research Inc,5570173984.00,2026-08-03,NA,0.00,NA,NA,0.24,3.00,2026.00,no_dividend_payer
+QLYS,Qualys Inc,5508408139.00,2026-07-31,144.75,0.00,NA,NA,1.42,3.00,2026.00,no_dividend_payer
+QLYS,Qualys Inc,5508408139.00,2026-08-03,NA,0.00,NA,NA,1.42,3.00,2026.00,no_dividend_payer
+VRNS,Varonis Systems Inc,5472616460.00,2026-07-31,39.95,0.00,NA,NA,-0.32,3.00,2026.00,no_dividend_payer
+VRNS,Varonis Systems Inc,5472616460.00,2026-08-03,NA,0.00,NA,NA,-0.32,3.00,2026.00,no_dividend_payer
+TXG,10X Genomics Inc,5445150946.00,2026-07-31,47.27,0.00,NA,NA,-0.10,3.00,2026.00,no_dividend_payer
+TXG,10X Genomics Inc,5445150946.00,2026-08-03,NA,0.00,NA,NA,-0.10,3.00,2026.00,no_dividend_payer
+SSRM,Ssr Mining Inc,5438789755.00,2026-07-31,25.62,0.00,NA,NA,-0.52,3.00,2026.00,no_dividend_payer
+SSRM,Ssr Mining Inc,5438789755.00,2026-08-03,NA,0.00,NA,NA,-0.52,3.00,2026.00,no_dividend_payer
+NTSK,Netskope Inc,5366125677.00,2026-07-31,12.59,0.00,NA,NA,-0.29,3.00,2026.00,no_dividend_payer
+NTSK,Netskope Inc,5366125677.00,2026-08-03,NA,0.00,NA,NA,-0.29,3.00,2026.00,no_dividend_payer
+FTDR,Frontdoor Inc,5335747024.00,2026-07-31,72.63,0.00,NA,NA,0.57,3.00,2026.00,no_dividend_payer
+FTDR,Frontdoor Inc,5335747024.00,2026-08-03,NA,0.00,NA,NA,0.57,3.00,2026.00,no_dividend_payer
+BCPC,Balchem,5288461764.00,2026-07-31,167.56,0.00,NA,NA,1.25,3.00,2026.00,no_dividend_payer
+BCPC,Balchem,5288461764.00,2026-08-03,NA,0.00,NA,NA,1.25,3.00,2026.00,no_dividend_payer
+ENPH,Enphase Energy Inc,5257430996.00,2026-07-31,37.54,0.00,NA,NA,-0.06,3.00,2026.00,no_dividend_payer
+ENPH,Enphase Energy Inc,5257430996.00,2026-08-03,NA,0.00,NA,NA,-0.06,3.00,2026.00,no_dividend_payer
+TVTX,Travere Therapeutics Inc,5185284383.00,2026-07-31,55.89,0.00,NA,NA,-0.40,3.00,2026.00,no_dividend_payer
+TVTX,Travere Therapeutics Inc,5185284383.00,2026-08-03,NA,0.00,NA,NA,-0.40,3.00,2026.00,no_dividend_payer
+XMTR,Xometry Inc,5163624000.00,2026-07-31,85.72,0.00,NA,NA,-0.10,3.00,2026.00,no_dividend_payer
+XMTR,Xometry Inc,5163624000.00,2026-08-03,NA,0.00,NA,NA,-0.10,3.00,2026.00,no_dividend_payer
+GRFS,Grifols S,5149786261.00,2026-07-31,7.87,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GRFS,Grifols S,5149786261.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GLNG,Golar Lng Ltd,5087590541.00,2026-07-31,49.15,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GLNG,Golar Lng Ltd,5087590541.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+LAUR,Laureate Education Inc,5085411239.00,2026-07-31,38.31,0.00,NA,NA,-0.15,3.00,2026.00,no_dividend_payer
+LAUR,Laureate Education Inc,5085411239.00,2026-08-03,NA,0.00,NA,NA,-0.15,3.00,2026.00,no_dividend_payer
+TFSL,Tfs Financial,5078626074.00,2026-07-31,18.41,0.00,NA,NA,0.08,3.00,2026.00,no_dividend_payer
+TFSL,Tfs Financial,5078626074.00,2026-08-03,NA,0.00,NA,NA,0.08,3.00,2026.00,no_dividend_payer
+OMAB,Grupo Aeroportuario Del Centro Norte S,5063163860.00,2026-07-31,106.90,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+OMAB,Grupo Aeroportuario Del Centro Norte S,5063163860.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+INDV,Indivior Pharmaceuticals Inc,5060040050.00,2026-07-31,40.01,0.00,NA,NA,0.69,3.00,2026.00,no_dividend_payer
+INDV,Indivior Pharmaceuticals Inc,5060040050.00,2026-08-03,NA,0.00,NA,NA,0.69,3.00,2026.00,no_dividend_payer
+RELY,Remitly Global Inc,5057677118.00,2026-07-31,22.77,0.00,NA,NA,0.23,3.00,2026.00,no_dividend_payer
+RELY,Remitly Global Inc,5057677118.00,2026-08-03,NA,0.00,NA,NA,0.23,3.00,2026.00,no_dividend_payer
+SHC,Sotera Health Co,5004680745.00,2026-07-31,17.86,0.00,NA,NA,0.09,3.00,2026.00,no_dividend_payer
+SHC,Sotera Health Co,5004680745.00,2026-08-03,NA,0.00,NA,NA,0.09,3.00,2026.00,no_dividend_payer
+PTRN,Pattern Group Inc,4908033859.00,2026-07-31,23.02,0.00,NA,NA,0.16,3.00,2026.00,no_dividend_payer
+PTRN,Pattern Group Inc,4908033859.00,2026-08-03,NA,0.00,NA,NA,0.16,3.00,2026.00,no_dividend_payer
+KNSA,Kiniksa Pharmaceuticals International Plc Class A,4884025256.00,2026-07-31,74.34,0.00,NA,NA,0.27,3.00,2026.00,no_dividend_payer
+KNSA,Kiniksa Pharmaceuticals International Plc Class A,4884025256.00,2026-08-03,NA,0.00,NA,NA,0.27,3.00,2026.00,no_dividend_payer
+WSC,Willscot Holdings,4856087238.00,2026-07-31,24.28,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+WSC,Willscot Holdings,4856087238.00,2026-08-03,NA,0.00,NA,NA,0.15,3.00,2026.00,no_dividend_payer
+MMED,Minimed Group Inc,4789774721.00,2026-07-31,18.05,0.00,NA,NA,-0.47,3.00,2026.00,no_dividend_payer
+MMED,Minimed Group Inc,4789774721.00,2026-08-03,NA,0.00,NA,NA,-0.47,3.00,2026.00,no_dividend_payer
+DFTX,Definium Therapeutics Inc,4766763751.00,2026-07-31,43.52,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+DFTX,Definium Therapeutics Inc,4766763751.00,2026-08-03,NA,0.00,NA,NA,-0.71,3.00,2026.00,no_dividend_payer
+RDNT,Radnet Inc,4748721512.00,2026-07-31,63.78,0.00,NA,NA,-0.43,3.00,2026.00,no_dividend_payer
+RDNT,Radnet Inc,4748721512.00,2026-08-03,NA,0.00,NA,NA,-0.43,3.00,2026.00,no_dividend_payer
+CECO,Ceco Environmental,4731699023.00,2026-07-31,65.89,0.00,NA,NA,-0.01,3.00,2026.00,no_dividend_payer
+CECO,Ceco Environmental,4731699023.00,2026-08-03,NA,0.00,NA,NA,-0.01,3.00,2026.00,no_dividend_payer
+RGTI,Rigetti Computing Inc,4731697018.00,2026-07-31,14.95,0.00,NA,NA,-0.06,3.00,2026.00,no_dividend_payer
+RGTI,Rigetti Computing Inc,4731697018.00,2026-08-03,NA,0.00,NA,NA,-0.06,3.00,2026.00,no_dividend_payer
+MRX,Marex Group Limited,4659248805.00,2026-07-31,64.92,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MRX,Marex Group Limited,4659248805.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FELE,Franklin Electric Co,4652389030.00,2026-07-31,104.72,0.00,NA,NA,0.77,3.00,2026.00,no_dividend_payer
+FELE,Franklin Electric Co,4652389030.00,2026-08-03,NA,0.00,NA,NA,0.77,3.00,2026.00,no_dividend_payer
+VCYT,Veracyte Inc,4634356938.00,2026-07-31,46.32,0.00,NA,NA,0.35,3.00,2026.00,no_dividend_payer
+VCYT,Veracyte Inc,4634356938.00,2026-08-03,NA,0.00,NA,NA,0.35,3.00,2026.00,no_dividend_payer
+SRAD,Sportradar Group Ag Class A,4573480530.00,2026-07-31,14.54,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SRAD,Sportradar Group Ag Class A,4573480530.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CRSP,Crispr Therapeutics Ag Common Shares,4565885813.00,2026-07-31,47.99,0.00,NA,NA,-1.28,3.00,2026.00,no_dividend_payer
+CRSP,Crispr Therapeutics Ag Common Shares,4565885813.00,2026-08-03,NA,0.00,NA,NA,-1.28,3.00,2026.00,no_dividend_payer
+TCBI,Texas Capital Bancshares Inc,4530859921.00,2026-07-31,98.85,0.00,NA,NA,1.56,3.00,2026.00,no_dividend_payer
+TCBI,Texas Capital Bancshares Inc,4530859921.00,2026-08-03,NA,0.00,NA,NA,1.56,3.00,2026.00,no_dividend_payer
+CAI,Caris Life Sciences Inc,4496036454.00,2026-07-31,15.67,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CAI,Caris Life Sciences Inc,4496036454.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SYNA,Synaptics Incorporated  $,4463038994.00,2026-07-31,107.32,0.00,NA,NA,-0.21,3.00,2026.00,no_dividend_payer
+SYNA,Synaptics Incorporated  $,4463038994.00,2026-08-03,NA,0.00,NA,NA,-0.21,3.00,2026.00,no_dividend_payer
+MMSI,Merit Medical Systems Inc,4458007314.00,2026-07-31,85.01,0.00,NA,NA,0.68,3.00,2026.00,no_dividend_payer
+MMSI,Merit Medical Systems Inc,4458007314.00,2026-08-03,NA,0.00,NA,NA,0.68,3.00,2026.00,no_dividend_payer
+LFST,Lifestance Health Group Inc,4450400107.00,2026-07-31,10.48,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+LFST,Lifestance Health Group Inc,4450400107.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+DOO,Brp Inc,4449998105.00,2026-07-31,61.83,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+DOO,Brp Inc,4449998105.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CELC,Celcuity Inc,4427247456.00,2026-07-31,86.38,0.00,NA,NA,-0.97,3.00,2026.00,no_dividend_payer
+CELC,Celcuity Inc,4427247456.00,2026-08-03,NA,0.00,NA,NA,-0.97,3.00,2026.00,no_dividend_payer
+MARA,Mara Holdings Inc,4424644187.00,2026-07-31,11.32,0.00,NA,NA,-3.31,3.00,2026.00,no_dividend_payer
+MARA,Mara Holdings Inc,4424644187.00,2026-08-03,NA,0.00,NA,NA,-3.31,3.00,2026.00,no_dividend_payer
+LIVN,Livanova Plc,4422149809.00,2026-07-31,80.14,0.00,NA,NA,0.40,3.00,2026.00,no_dividend_payer
+LIVN,Livanova Plc,4422149809.00,2026-08-03,NA,0.00,NA,NA,0.40,3.00,2026.00,no_dividend_payer
+LIF,Life360 Inc,4391917652.00,2026-07-31,54.05,0.00,NA,NA,0.03,3.00,2026.00,no_dividend_payer
+LIF,Life360 Inc,4391917652.00,2026-08-03,NA,0.00,NA,NA,0.03,3.00,2026.00,no_dividend_payer
+LBRDA,Liberty Broadband,4358026060.00,2026-07-31,34.06,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+LBRDA,Liberty Broadband,4358026060.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+ALHC,Alignment Healthcare Inc,4345544959.00,2026-07-31,14.85,0.00,NA,NA,0.05,3.00,2026.00,no_dividend_payer
+ALHC,Alignment Healthcare Inc,4345544959.00,2026-08-03,NA,0.00,NA,NA,0.05,3.00,2026.00,no_dividend_payer
+ACAD,Acadia Pharmaceuticals Inc,4339116946.00,2026-07-31,25.87,0.00,NA,NA,0.02,3.00,2026.00,no_dividend_payer
+ACAD,Acadia Pharmaceuticals Inc,4339116946.00,2026-08-03,NA,0.00,NA,NA,0.02,3.00,2026.00,no_dividend_payer
+ATAT,Atour Lifestyle Holdings Limited American Depositary Shares,4339097736.00,2026-07-31,34.33,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ATAT,Atour Lifestyle Holdings Limited American Depositary Shares,4339097736.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MEOH,Methanex,4334719656.00,2026-07-31,55.55,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MEOH,Methanex,4334719656.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CVCO,Cavco Industries Inc,4328934786.00,2026-07-31,547.03,0.00,NA,NA,5.58,3.00,2026.00,no_dividend_payer
+CVCO,Cavco Industries Inc,4328934786.00,2026-08-03,NA,0.00,NA,NA,5.58,3.00,2026.00,no_dividend_payer
+OXLC,Oxford Lane Capital,4328282000.00,2026-07-31,9.16,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+OXLC,Oxford Lane Capital,4328282000.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TENB,Tenable Holdings Inc,4318250463.00,2026-07-31,32.64,0.00,NA,NA,0.01,3.00,2026.00,no_dividend_payer
+TENB,Tenable Holdings Inc,4318250463.00,2026-08-03,NA,0.00,NA,NA,0.01,3.00,2026.00,no_dividend_payer
+VKTX,Viking Therapeutics Inc,4304697988.00,2026-07-31,31.74,0.00,NA,NA,-1.37,3.00,2026.00,no_dividend_payer
+VKTX,Viking Therapeutics Inc,4304697988.00,2026-08-03,NA,0.00,NA,NA,-1.37,3.00,2026.00,no_dividend_payer
+LEGN,Legend Biotech,4296161389.00,2026-07-31,18.55,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+LEGN,Legend Biotech,4296161389.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+EWTX,Edgewise Therapeutics Inc,4266062688.00,2026-07-31,38.43,0.00,NA,NA,-0.46,3.00,2026.00,no_dividend_payer
+EWTX,Edgewise Therapeutics Inc,4266062688.00,2026-08-03,NA,0.00,NA,NA,-0.46,3.00,2026.00,no_dividend_payer
+DLO,Dlocal Limited Class A Common Shares,4258817445.00,2026-07-31,15.08,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+DLO,Dlocal Limited Class A Common Shares,4258817445.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+IPGP,Ipg Photonics,4246483781.00,2026-07-31,85.06,0.00,NA,NA,0.04,3.00,2026.00,no_dividend_payer
+IPGP,Ipg Photonics,4246483781.00,2026-08-03,NA,0.00,NA,NA,0.04,3.00,2026.00,no_dividend_payer
+OPEN,Opendoor Technologies Inc,4244937654.00,2026-07-31,3.77,0.00,NA,NA,-0.18,3.00,2026.00,no_dividend_payer
+OPEN,Opendoor Technologies Inc,4244937654.00,2026-08-03,NA,0.00,NA,NA,-0.18,3.00,2026.00,no_dividend_payer
+LILA,Liberty Latin America Ltd,4242490579.00,2026-07-31,8.15,0.00,NA,NA,-0.11,3.00,2026.00,no_dividend_payer
+LILA,Liberty Latin America Ltd,4242490579.00,2026-08-03,NA,0.00,NA,NA,-0.11,3.00,2026.00,no_dividend_payer
+COCO,The Vita Coco Co Inc,4241470432.00,2026-07-31,65.94,0.00,NA,NA,0.50,3.00,2026.00,no_dividend_payer
+COCO,The Vita Coco Co Inc,4241470432.00,2026-08-03,NA,0.00,NA,NA,0.50,3.00,2026.00,no_dividend_payer
+PI,Impinj Inc,4241289215.00,2026-07-31,151.36,0.00,NA,NA,-0.83,3.00,2026.00,no_dividend_payer
+PI,Impinj Inc,4241289215.00,2026-08-03,NA,0.00,NA,NA,-0.83,3.00,2026.00,no_dividend_payer
+EXLS,Exlservice Holdings Inc,4231323274.00,2026-07-31,33.93,0.00,NA,NA,0.43,3.00,2026.00,no_dividend_payer
+EXLS,Exlservice Holdings Inc,4231323274.00,2026-08-03,NA,0.00,NA,NA,0.43,3.00,2026.00,no_dividend_payer
+WAY,Waystar Holding,4221801731.00,2026-07-31,21.11,0.00,NA,NA,0.22,3.00,2026.00,no_dividend_payer
+WAY,Waystar Holding,4221801731.00,2026-08-03,NA,0.00,NA,NA,0.22,3.00,2026.00,no_dividend_payer
+UCTT,Ultra Clean Holdings Inc,4194140613.00,2026-07-31,83.31,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+UCTT,Ultra Clean Holdings Inc,4194140613.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+DORM,Dorman Products Inc,4191882934.00,2026-07-31,133.16,0.00,NA,NA,1.43,3.00,2026.00,no_dividend_payer
+DORM,Dorman Products Inc,4191882934.00,2026-08-03,NA,0.00,NA,NA,1.43,3.00,2026.00,no_dividend_payer
+CALM,Cal-Maine Foods Inc,4177193764.00,2026-07-31,87.78,0.00,NA,NA,1.06,3.00,2026.00,no_dividend_payer
+CALM,Cal-Maine Foods Inc,4177193764.00,2026-08-03,NA,0.00,NA,NA,1.06,3.00,2026.00,no_dividend_payer
+MAT,Mattel Inc,4164298000.00,2026-07-31,15.09,0.00,NA,NA,0.20,3.00,2026.00,no_dividend_payer
+MAT,Mattel Inc,4164298000.00,2026-08-03,NA,0.00,NA,NA,0.20,3.00,2026.00,no_dividend_payer
+AUGO,Aura Minerals Inc,4162648599.00,2026-07-31,54.57,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+AUGO,Aura Minerals Inc,4162648599.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CATY,Cathay General Bancorp,4156199450.00,2026-07-31,63.19,0.00,NA,NA,1.29,3.00,2026.00,no_dividend_payer
+CATY,Cathay General Bancorp,4156199450.00,2026-08-03,NA,0.00,NA,NA,1.29,3.00,2026.00,no_dividend_payer
+EQPT,Equipmentshare,4146522844.00,2026-07-31,18.75,0.00,NA,NA,-0.20,3.00,2026.00,no_dividend_payer
+EQPT,Equipmentshare,4146522844.00,2026-08-03,NA,0.00,NA,NA,-0.20,3.00,2026.00,no_dividend_payer
+CHRN,Chronoscale Holdings,4116840289.00,2026-07-31,22.03,0.00,NA,NA,-2.04,3.00,2026.00,no_dividend_payer
+CHRN,Chronoscale Holdings,4116840289.00,2026-08-03,NA,0.00,NA,NA,-2.04,3.00,2026.00,no_dividend_payer
+WSFS,Wsfs Financial,4105754789.00,2026-07-31,80.20,0.00,NA,NA,1.64,3.00,2026.00,no_dividend_payer
+WSFS,Wsfs Financial,4105754789.00,2026-08-03,NA,0.00,NA,NA,1.64,3.00,2026.00,no_dividend_payer
+TNGX,Tango Therapeutics Inc,4087751971.00,2026-07-31,27.18,0.00,NA,NA,-0.32,3.00,2026.00,no_dividend_payer
+TNGX,Tango Therapeutics Inc,4087751971.00,2026-08-03,NA,0.00,NA,NA,-0.32,3.00,2026.00,no_dividend_payer
+DIOD,Diodes Incorporated,4070014261.00,2026-07-31,82.32,0.00,NA,NA,0.32,3.00,2026.00,no_dividend_payer
+DIOD,Diodes Incorporated,4070014261.00,2026-08-03,NA,0.00,NA,NA,0.32,3.00,2026.00,no_dividend_payer
+CENX,Century Aluminum Co,4060905148.00,2026-07-31,44.77,0.00,NA,NA,3.23,3.00,2026.00,no_dividend_payer
+CENX,Century Aluminum Co,4060905148.00,2026-08-03,NA,0.00,NA,NA,3.23,3.00,2026.00,no_dividend_payer
+ACLS,Axcelis Technologies Inc,4050727625.00,2026-07-31,130.38,0.00,NA,NA,0.30,3.00,2026.00,no_dividend_payer
+ACLS,Axcelis Technologies Inc,4050727625.00,2026-08-03,NA,0.00,NA,NA,0.30,3.00,2026.00,no_dividend_payer
+OLLI,Ollie'S Bargain Outlet Holdings Inc,4042511636.00,2026-07-31,73.47,0.00,NA,NA,0.92,3.00,2026.00,no_dividend_payer
+OLLI,Ollie'S Bargain Outlet Holdings Inc,4042511636.00,2026-08-03,NA,0.00,NA,NA,0.92,3.00,2026.00,no_dividend_payer
+POWI,Power Integrations Inc,3982028657.00,2026-07-31,60.71,0.00,NA,NA,0.06,3.00,2026.00,no_dividend_payer
+POWI,Power Integrations Inc,3982028657.00,2026-08-03,NA,0.00,NA,NA,0.06,3.00,2026.00,no_dividend_payer
+ALM,Almonty Industries Inc,3980225890.00,2026-07-31,11.06,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ALM,Almonty Industries Inc,3980225890.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CHEF,The Chefs' Warehouse Inc,3973800335.00,2026-07-31,115.35,0.00,NA,NA,0.40,3.00,2026.00,no_dividend_payer
+CHEF,The Chefs' Warehouse Inc,3973800335.00,2026-08-03,NA,0.00,NA,NA,0.40,3.00,2026.00,no_dividend_payer
+ICUI,Icu Medical Inc,3956984377.00,2026-07-31,168.51,0.00,NA,NA,1.20,3.00,2026.00,no_dividend_payer
+ICUI,Icu Medical Inc,3956984377.00,2026-08-03,NA,0.00,NA,NA,1.20,3.00,2026.00,no_dividend_payer
+EXTR,Extreme Networks Inc,3942959353.00,2026-07-31,30.14,0.00,NA,NA,0.08,3.00,2026.00,no_dividend_payer
+EXTR,Extreme Networks Inc,3942959353.00,2026-08-03,NA,0.00,NA,NA,0.08,3.00,2026.00,no_dividend_payer
+DYN,Dyne Therapeutics Inc,3916118513.00,2026-07-31,25.18,0.00,NA,NA,-0.73,3.00,2026.00,no_dividend_payer
+DYN,Dyne Therapeutics Inc,3916118513.00,2026-08-03,NA,0.00,NA,NA,-0.73,3.00,2026.00,no_dividend_payer
+BULL,Webull,3911526281.00,2026-07-31,7.06,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BULL,Webull,3911526281.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+LFTO,Liftoff Mobile Inc,3910337477.00,2026-07-31,22.20,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+LFTO,Liftoff Mobile Inc,3910337477.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+SKYW,Skywest Inc,3893053183.00,2026-07-31,106.97,0.00,NA,NA,2.50,3.00,2026.00,no_dividend_payer
+SKYW,Skywest Inc,3893053183.00,2026-08-03,NA,0.00,NA,NA,2.50,3.00,2026.00,no_dividend_payer
+LASR,Nlight Inc,3840022865.00,2026-07-31,68.80,0.00,NA,NA,0.01,3.00,2026.00,no_dividend_payer
+LASR,Nlight Inc,3840022865.00,2026-08-03,NA,0.00,NA,NA,0.01,3.00,2026.00,no_dividend_payer
+VEON,Veon Ltd,3814880363.00,2026-07-31,52.29,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+VEON,Veon Ltd,3814880363.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+BWIN,The Baldwin Insurance Group Inc,3814396807.00,2026-07-31,27.74,0.00,NA,NA,0.02,3.00,2026.00,no_dividend_payer
+BWIN,The Baldwin Insurance Group Inc,3814396807.00,2026-08-03,NA,0.00,NA,NA,0.02,3.00,2026.00,no_dividend_payer
+LBTYA,Liberty Global Ltd,3803619423.00,2026-07-31,10.61,0.00,NA,NA,0.96,3.00,2026.00,no_dividend_payer
+LBTYA,Liberty Global Ltd,3803619423.00,2026-08-03,NA,0.00,NA,NA,0.96,3.00,2026.00,no_dividend_payer
+CLBT,Cellebrite Di Ltd,3793979617.00,2026-07-31,14.75,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+CLBT,Cellebrite Di Ltd,3793979617.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+FRMI,Fermi Inc,3784003108.00,2026-07-31,5.69,0.00,NA,NA,-0.30,3.00,2026.00,no_dividend_payer
+FRMI,Fermi Inc,3784003108.00,2026-08-03,NA,0.00,NA,NA,-0.30,3.00,2026.00,no_dividend_payer
+FA,First Advantage,3763522811.00,2026-07-31,19.84,0.00,NA,NA,0.01,3.00,2026.00,no_dividend_payer
+FA,First Advantage,3763522811.00,2026-08-03,NA,0.00,NA,NA,0.01,3.00,2026.00,no_dividend_payer
+RLAY,Relay Therapeutics Inc,3750299180.00,2026-07-31,18.83,0.00,NA,NA,-0.41,3.00,2026.00,no_dividend_payer
+RLAY,Relay Therapeutics Inc,3750299180.00,2026-08-03,NA,0.00,NA,NA,-0.41,3.00,2026.00,no_dividend_payer
+ITRI,Itron Inc,3744236157.00,2026-07-31,99.66,0.00,NA,NA,1.18,3.00,2026.00,no_dividend_payer
+ITRI,Itron Inc,3744236157.00,2026-08-03,NA,0.00,NA,NA,1.18,3.00,2026.00,no_dividend_payer
+BHF,Brighthouse Financial Inc,3733688796.00,2026-07-31,61.91,0.00,NA,NA,-13.82,3.00,2026.00,no_dividend_payer
+BHF,Brighthouse Financial Inc,3733688796.00,2026-08-03,NA,0.00,NA,NA,-13.82,3.00,2026.00,no_dividend_payer
+CLMT,Calumet Inc,3730769363.00,2026-07-31,44.19,0.00,NA,NA,-3.64,3.00,2026.00,no_dividend_payer
+CLMT,Calumet Inc,3730769363.00,2026-08-03,NA,0.00,NA,NA,-3.64,3.00,2026.00,no_dividend_payer
+JOYY,Joyy Inc,3705880727.00,2026-07-31,73.57,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+JOYY,Joyy Inc,3705880727.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+DNLI,Denali Therapeutics Inc,3704285262.00,2026-07-31,23.02,0.00,NA,NA,-0.69,3.00,2026.00,no_dividend_payer
+DNLI,Denali Therapeutics Inc,3704285262.00,2026-08-03,NA,0.00,NA,NA,-0.69,3.00,2026.00,no_dividend_payer
+LOPE,Grand Canyon Education Inc,3695164862.00,2026-07-31,145.34,0.00,NA,NA,2.80,3.00,2026.00,no_dividend_payer
+LOPE,Grand Canyon Education Inc,3695164862.00,2026-08-03,NA,0.00,NA,NA,2.80,3.00,2026.00,no_dividend_payer
+ALMS,Alumis Inc,3669219184.00,2026-07-31,28.25,0.00,NA,NA,-0.74,3.00,2026.00,no_dividend_payer
+ALMS,Alumis Inc,3669219184.00,2026-08-03,NA,0.00,NA,NA,-0.74,3.00,2026.00,no_dividend_payer
+PLMR,Palomar Holdings Inc,3666545514.00,2026-07-31,133.79,0.00,NA,NA,1.57,3.00,2026.00,no_dividend_payer
+PLMR,Palomar Holdings Inc,3666545514.00,2026-08-03,NA,0.00,NA,NA,1.57,3.00,2026.00,no_dividend_payer
+CLSK,Cleanspark Inc,3659238722.00,2026-07-31,13.76,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+CLSK,Cleanspark Inc,3659238722.00,2026-08-03,NA,0.00,NA,NA,NA,3.00,2026.00,no_dividend_payer
+BATRA,Atlanta Braves Holdings Inc,3650424853.00,2026-07-31,54.41,0.00,NA,NA,-0.63,3.00,2026.00,no_dividend_payer
+BATRA,Atlanta Braves Holdings Inc,3650424853.00,2026-08-03,NA,0.00,NA,NA,-0.63,3.00,2026.00,no_dividend_payer
+NAMS,Newamsterdam Pharma Co N,3632206628.00,2026-07-31,27.79,0.00,NA,NA,-0.40,3.00,2026.00,no_dividend_payer
+NAMS,Newamsterdam Pharma Co N,3632206628.00,2026-08-03,NA,0.00,NA,NA,-0.40,3.00,2026.00,no_dividend_payer
+GMAB,Genmab A/S Ads,3628185284.00,2026-07-31,28.87,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+GMAB,Genmab A/S Ads,3628185284.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+IRTC,Irhythm Holdings Inc,3624723602.00,2026-07-31,117.17,0.00,NA,NA,-0.43,3.00,2026.00,no_dividend_payer
+IRTC,Irhythm Holdings Inc,3624723602.00,2026-08-03,NA,0.00,NA,NA,-0.43,3.00,2026.00,no_dividend_payer
+QS,Quantumscape,3623204498.00,2026-07-31,5.22,0.00,NA,NA,-0.16,3.00,2026.00,no_dividend_payer
+QS,Quantumscape,3623204498.00,2026-08-03,NA,0.00,NA,NA,-0.16,3.00,2026.00,no_dividend_payer
+MNDY,Monday,3602971086.00,2026-07-31,87.15,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+MNDY,Monday,3602971086.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TLX,Telix Pharmaceuticals Limited American Depositary Shares,3596118375.00,2026-07-31,9.89,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+TLX,Telix Pharmaceuticals Limited American Depositary Shares,3596118375.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+ONDS,Ondas Inc,3564648200.00,2026-07-31,7.49,0.00,NA,NA,0.56,3.00,2026.00,no_dividend_payer
+ONDS,Ondas Inc,3564648200.00,2026-08-03,NA,0.00,NA,NA,0.56,3.00,2026.00,no_dividend_payer
+CCC,Ccc Intelligent Solutions Holdings Inc,3559794351.00,2026-07-31,6.09,0.00,NA,NA,0.03,3.00,2026.00,no_dividend_payer
+CCC,Ccc Intelligent Solutions Holdings Inc,3559794351.00,2026-08-03,NA,0.00,NA,NA,0.03,3.00,2026.00,no_dividend_payer
+ADPT,Adaptive Biotechnologies,3538581507.00,2026-07-31,22.57,0.00,NA,NA,-0.13,3.00,2026.00,no_dividend_payer
+ADPT,Adaptive Biotechnologies,3538581507.00,2026-08-03,NA,0.00,NA,NA,-0.13,3.00,2026.00,no_dividend_payer
+ARQT,Arcutis Biotherapeutics Inc,3516093643.00,2026-07-31,26.86,0.00,NA,NA,-0.09,3.00,2026.00,no_dividend_payer
+ARQT,Arcutis Biotherapeutics Inc,3516093643.00,2026-08-03,NA,0.00,NA,NA,-0.09,3.00,2026.00,no_dividend_payer
+OSIS,Osi Systems Inc,3483411558.00,2026-07-31,221.39,0.00,NA,NA,2.33,3.00,2026.00,no_dividend_payer
+OSIS,Osi Systems Inc,3483411558.00,2026-08-03,NA,0.00,NA,NA,2.33,3.00,2026.00,no_dividend_payer
+USAR,Usa Rare Earth Inc,3417568673.00,2026-07-31,14.95,0.00,NA,NA,-0.34,3.00,2026.00,no_dividend_payer
+USAR,Usa Rare Earth Inc,3417568673.00,2026-08-03,NA,0.00,NA,NA,-0.34,3.00,2026.00,no_dividend_payer
+NSIT,Insight Enterprises Inc,3413193641.00,2026-07-31,128.93,0.00,NA,NA,0.97,3.00,2026.00,no_dividend_payer
+NSIT,Insight Enterprises Inc,3413193641.00,2026-08-03,NA,0.00,NA,NA,0.97,3.00,2026.00,no_dividend_payer
+OPCH,Option Care Health Inc,3390223811.00,2026-07-31,23.03,0.00,NA,NA,0.29,3.00,2026.00,no_dividend_payer
+OPCH,Option Care Health Inc,3390223811.00,2026-08-03,NA,0.00,NA,NA,0.29,3.00,2026.00,no_dividend_payer
+GPCR,Structure Therapeutics Inc,3347609704.00,2026-07-31,48.04,0.00,NA,NA,-0.35,3.00,2026.00,no_dividend_payer
+GPCR,Structure Therapeutics Inc,3347609704.00,2026-08-03,NA,0.00,NA,NA,-0.35,3.00,2026.00,no_dividend_payer
+PPLI,People Incorporated,3347437320.00,2026-07-31,41.57,0.00,NA,NA,-0.94,3.00,2026.00,no_dividend_payer
+PPLI,People Incorporated,3347437320.00,2026-08-03,NA,0.00,NA,NA,-0.94,3.00,2026.00,no_dividend_payer
+PRVA,Privia Health Group Inc,3338697849.00,2026-07-31,23.67,0.00,NA,NA,0.02,3.00,2026.00,no_dividend_payer
+PRVA,Privia Health Group Inc,3338697849.00,2026-08-03,NA,0.00,NA,NA,0.02,3.00,2026.00,no_dividend_payer
+PBLS,Parabilis Medicines Inc,3322645118.00,2026-07-31,33.98,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+PBLS,Parabilis Medicines Inc,3322645118.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+VCRE,Vicore Pharma Holding Ab American Depositary Shares,3279773158.00,2026-07-31,11.40,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer
+VCRE,Vicore Pharma Holding Ab American Depositary Shares,3279773158.00,2026-08-03,NA,0.00,NA,NA,0.00,3.00,2026.00,no_dividend_payer

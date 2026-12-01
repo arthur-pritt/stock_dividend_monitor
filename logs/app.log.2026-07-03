@@ -1,0 +1,89 @@
+2026-07-03 10:20:56 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-03 10:20:56 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-03 10:20:57 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-03 10:20:57 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-03 10:20:57 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-03 10:20:57 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-03 10:20:57 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-03 10:20:58 - INFO - fetch_raw_data - Fetching last 63 trading days: 2026-04-02 to 2026-07-02
+2026-07-03 10:20:58 - INFO - fetch_raw_data - Note: end date 2026-07-02 may not be available yet if market is open or data unpublished
+2026-07-03 10:20:58 - INFO - fetch_raw_data - Processing=======Batch 1
+2026-07-03 10:21:09 - INFO - fetch_raw_data - Batch 1: successful on attempt 1
+2026-07-03 10:21:10 - INFO - fetch_raw_data - Processing=======Batch 2
+2026-07-03 10:21:17 - INFO - fetch_raw_data - Batch 2: successful on attempt 1
+2026-07-03 10:21:18 - INFO - fetch_raw_data - Processing=======Batch 3
+2026-07-03 10:21:24 - INFO - fetch_raw_data - Batch 3: successful on attempt 1
+2026-07-03 10:21:25 - INFO - fetch_raw_data - Processing=======Batch 4
+2026-07-03 10:21:32 - INFO - fetch_raw_data - Batch 4: successful on attempt 1
+2026-07-03 10:21:33 - INFO - fetch_raw_data - Processing=======Batch 5
+2026-07-03 10:21:40 - INFO - fetch_raw_data - Batch 5: successful on attempt 1
+2026-07-03 10:21:41 - INFO - fetch_raw_data - Processing=======Batch 6
+2026-07-03 10:21:47 - INFO - fetch_raw_data - Batch 6: successful on attempt 1
+2026-07-03 10:21:48 - INFO - fetch_raw_data - Processing=======Batch 7
+2026-07-03 10:21:55 - INFO - fetch_raw_data - Batch 7: successful on attempt 1
+2026-07-03 10:21:56 - INFO - fetch_raw_data - Processing=======Batch 8
+2026-07-03 10:22:02 - INFO - fetch_raw_data - Batch 8: successful on attempt 1
+2026-07-03 10:22:03 - INFO - fetch_raw_data - Processing=======Batch 9
+2026-07-03 10:22:10 - INFO - fetch_raw_data - Batch 9: successful on attempt 1
+2026-07-03 10:22:11 - INFO - fetch_raw_data - Processing=======Batch 10
+2026-07-03 10:22:19 - INFO - fetch_raw_data - Batch 10: successful on attempt 1
+2026-07-03 10:22:20 - INFO - fetch_raw_data - Processing=======Batch 11
+2026-07-03 10:22:27 - INFO - fetch_raw_data - Batch 11: successful on attempt 1
+2026-07-03 10:22:28 - INFO - fetch_raw_data - Processing=======Batch 12
+2026-07-03 10:22:35 - INFO - fetch_raw_data - Batch 12: successful on attempt 1
+2026-07-03 10:22:36 - INFO - fetch_raw_data - Processing=======Batch 13
+2026-07-03 10:22:42 - INFO - fetch_raw_data - Batch 13: successful on attempt 1
+2026-07-03 10:22:45 - INFO - fetch_raw_data - Processing=======Batch 14
+2026-07-03 10:23:00 - INFO - fetch_raw_data - Batch 14: successful on attempt 1
+2026-07-03 10:23:01 - INFO - fetch_raw_data - Processing=======Batch 15
+2026-07-03 10:23:07 - INFO - fetch_raw_data - Batch 15: successful on attempt 1
+2026-07-03 10:23:08 - INFO - fetch_raw_data - Processing=======Batch 16
+2026-07-03 10:23:15 - INFO - fetch_raw_data - Batch 16: successful on attempt 1
+2026-07-03 10:23:16 - INFO - fetch_raw_data - Processing=======Batch 17
+2026-07-03 10:23:22 - INFO - fetch_raw_data - Batch 17: successful on attempt 1
+2026-07-03 10:23:23 - INFO - fetch_raw_data - Processing=======Batch 18
+2026-07-03 10:23:29 - INFO - fetch_raw_data - Batch 18: successful on attempt 1
+2026-07-03 10:23:30 - INFO - fetch_raw_data - Processing=======Batch 19
+2026-07-03 10:23:36 - INFO - fetch_raw_data - Batch 19: successful on attempt 1
+2026-07-03 10:23:37 - INFO - fetch_raw_data - Processing=======Batch 20
+2026-07-03 10:23:43 - INFO - fetch_raw_data - Batch 20: successful on attempt 1
+2026-07-03 10:23:44 - INFO - fetch_raw_data - Processing=======Batch 21
+2026-07-03 10:23:50 - INFO - fetch_raw_data - Batch 21: successful on attempt 1
+2026-07-03 10:23:51 - INFO - fetch_raw_data - Processing=======Batch 22
+2026-07-03 10:23:57 - INFO - fetch_raw_data - Batch 22: successful on attempt 1
+2026-07-03 10:23:58 - INFO - fetch_raw_data - Processing=======Batch 23
+2026-07-03 10:24:04 - INFO - fetch_raw_data - Batch 23: successful on attempt 1
+2026-07-03 10:24:05 - INFO - fetch_raw_data - Processing=======Batch 24
+2026-07-03 10:24:12 - INFO - fetch_raw_data - Batch 24: successful on attempt 1
+2026-07-03 10:24:13 - INFO - fetch_raw_data - Processing=======Batch 25
+2026-07-03 10:24:19 - INFO - fetch_raw_data - Batch 25: successful on attempt 1
+2026-07-03 10:24:20 - INFO - fetch_raw_data - Processing=======Batch 26
+2026-07-03 10:24:27 - INFO - fetch_raw_data - Batch 26: successful on attempt 1
+2026-07-03 10:24:28 - INFO - fetch_raw_data - Processing=======Batch 27
+2026-07-03 10:24:34 - INFO - fetch_raw_data - Batch 27: successful on attempt 1
+2026-07-03 10:24:35 - INFO - fetch_raw_data - Processing=======Batch 28
+2026-07-03 10:24:41 - INFO - fetch_raw_data - Batch 28: successful on attempt 1
+2026-07-03 10:24:42 - INFO - fetch_raw_data - Processing=======Batch 29
+2026-07-03 10:24:48 - INFO - fetch_raw_data - Batch 29: successful on attempt 1
+2026-07-03 10:24:49 - INFO - fetch_raw_data - Processing=======Batch 30
+2026-07-03 10:24:55 - INFO - fetch_raw_data - Batch 30: successful on attempt 1
+2026-07-03 10:24:56 - INFO - fetch_raw_data - Glueing all batches together.......
+2026-07-03 10:24:56 - INFO - fetch_raw_data - fetch_raw_data completed → 18894 rows, 300 unique tickers
+2026-07-03 10:24:56 - INFO - validate_data_out - VALIDATION OF HISTORICAL DATA COMPLETE
+2026-07-03 10:24:56 - INFO - get_historical_data - Pipeline Executed successfully. Historical Data is ready
+2026-07-03 10:25:51 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-03 10:25:51 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-03 10:25:51 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-03 10:25:51 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-07-03 10:26:57 - INFO - <module> - ====Starting to classify the tickers===
+2026-07-03 10:26:57 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-03 10:26:57 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-03 10:26:57 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-03 10:27:52 - INFO - <module> - =====Starting to split dividend_status column
+2026-07-03 10:27:52 - INFO - validating_classified_stock - File segmented_ticker_table.csv parsed successfully. VALIDATION COMPLETE
+2026-07-03 10:27:52 - INFO - split_dividend_status - Total Expected rows: 600
+2026-07-03 10:27:52 - INFO - split_dividend_status -  PIPELINE PROCEEDS......
+2026-07-03 10:27:59 - INFO - split_dividend_status - Splitting of dividend_status column COMPLETE

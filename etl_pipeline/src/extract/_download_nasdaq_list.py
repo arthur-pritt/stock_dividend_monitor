@@ -4,7 +4,6 @@ import logging
 from typing import Optional
 
 #importing datetime
-from datetime import datetime
 from config.logging_config import get_logger, setup_logging
 
 #initialize logging system
@@ -44,7 +43,7 @@ def load_nasdaq_data()-> Optional[pd.DataFrame]:
 
     #loading the data
     try:
-        df = pd.read_csv(nasdaq_csv_path)
+        df = pd.read_csv(nasdaq_csv_path, keep_default_na=False, na_values=['', 'N/A', 'null', 'None'])
         #converting the columns into lowecase
         df.columns = [col.lower().replace(" ", "_") for col in df.columns]
         #rename the symbol into ticker
@@ -85,6 +84,7 @@ if __name__ == "__main__":
 
     logger.info(f"SUCCESS:{len(df)} Symbol loaded successfully")
     logger.info(df.iloc[0:50])
+    print(df.shape)
     
     
     

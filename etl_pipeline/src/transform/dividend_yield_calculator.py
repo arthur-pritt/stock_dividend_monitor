@@ -41,7 +41,7 @@ def calculating_dividend_yield(
     #Loading and reading data from the disk
 
     dividend_paying_path=dividend_paying_path.sort_values(
-        by=['ticker','date'],
+        by=['ticker','recorded_date'],
         ascending=True
         ).drop_duplicates(subset='ticker',
                           keep='last')
@@ -52,19 +52,16 @@ def calculating_dividend_yield(
     #such as dividend_status, frequency. Frequency will be provided by raw_dividend_df
     
     dividend_paying_path= dividend_paying_path.drop(columns=
-                                                    ['date',
+                                                    ['recorded_date',
                                                      'adj_close',
                                                      'year',
                                                      'earnings_pershare'])
     
     watchlist_path= watchlist_path.drop(columns=
-                                                ['dividend_status',
-                                                 'frequency',
-                                                 'quarter',
-                                                 'year',
+                                                [
                                                  'raw_payout',
                                                  'dividend_per_share',
-                                                 '_merge',
+                                                 'dividend_status',
                                                  'name',
                                                  'market_cap',
                                                  'earnings_pershare'])
@@ -89,17 +86,18 @@ def calculating_dividend_yield(
     #All these will be three columns with exact figure.
 
     merged_dividend_data['dividend_yield_pct']=(merged_dividend_data['dividend_per_share'] /
-                                         merged_dividend_data['price_diff']) * 100
-    merged_dividend_data['three_year_yield']=merged_dividend_data['dividend_per_share']*3
-    merged_dividend_data['five_year_yield']=merged_dividend_data['dividend_per_share'] * 5
-    merged_dividend_data['ten_year_yield']=merged_dividend_data['dividend_per_share'] * 10
+                                         merged_dividend_data['current_adjclose']) * 100
+    merged_dividend_data['three_year_gain']=merged_dividend_data['dividend_per_share']*3
+    merged_dividend_data['five_year_gain']=merged_dividend_data['dividend_per_share'] * 5
+    merged_dividend_data['ten_year_gain']=merged_dividend_data['dividend_per_share'] * 10
 
-    merged_dividend_data['three_year_yield_pct']=(merged_dividend_data['three_year_yield'] /
+
+    merged_dividend_data['three_year_gain_pct']=(merged_dividend_data['three_year_gain'] /
                                                merged_dividend_data['current_adjclose']) * 100
-    merged_dividend_data['five_year_yield_pct']=(merged_dividend_data['five_year_yield'] /
+    merged_dividend_data['five_year_gain_pct']=(merged_dividend_data['five_year_gain'] /
                                               merged_dividend_data['current_adjclose']) * 100
 
-    merged_dividend_data['ten_year_yield_pct']=(merged_dividend_data['ten_year_yield'] /
+    merged_dividend_data['ten_year_gain_pct']=(merged_dividend_data['ten_year_gain'] /
                                              merged_dividend_data['current_adjclose']) * 100
     
                                         
@@ -112,14 +110,14 @@ def action_signal(calculator:pd.DataFrame)-> pd.DataFrame:
     Evaluates actual price gain meeting different dividend yields
     (3,5,10) and returning different label(
     SELL_PARTIAL_STAGE_3_20_PCT,
-    SELL_PARTIAL_STAGE_3_30_PCT,
+    SELL_PARTIAL_STAGE_2_30_PCT,
     SELL_PARTIAL_STAGE_1_30_PCT,
     HOLD)"""
 
     #Create temporary boolean series (in memory only, not saved as df columns)
-    is_10yr= calculator['price_diff']>= calculator['ten_year_yield']
-    is_5yr=  calculator['price_diff']>= calculator['five_year_yield']
-    is_3yr=  calculator['price_diff']>= calculator['three_year_yield']
+    is_10yr= calculator['price_diff']>= calculator['ten_year_gain']
+    is_5yr=  calculator['price_diff']>= calculator['five_year_gain']
+    is_3yr=  calculator['price_diff']>= calculator['three_year_gain']
 
     #.Defining conditions from highest to lowest
     conditions = [
@@ -170,8 +168,6 @@ if __name__== "__main__":
         logger.info(f"======CALCULATING DIVIDEND YIELD")
         capital_gain_table=get_dividend_calculation()
         print(capital_gain_table)
-        
-
         
       except Exception as e:
         logger.error(f"DIVIDEND CALCULATION FAILED: {str(e)}")

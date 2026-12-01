@@ -1,0 +1,6 @@
+ticker,name,market_cap,recorded_date,adj_close,dividend_per_share,raw_payout,frequency,earnings_pershare,quarter,year,dividend_status
+AMZN,Amazon,2687394864849.0,2026-09-22,254.98,,,,2.78,,,unknown
+AMZN,Amazon,2687394864849.0,2026-09-23,249.27,,,,2.78,,,unknown
+SOFI,Sofi Technologies Inc,21838668930.0,2026-09-22,17.16,,,,0.12,,,unknown
+SOFI,Sofi Technologies Inc,21838668930.0,2026-09-23,16.55,,,,0.12,,,unknown
+CIGI,Colliers International Group Inc,5069499043.0,2026-09-23,91.31,,,,,,,unknown

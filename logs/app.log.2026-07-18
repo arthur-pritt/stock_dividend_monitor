@@ -1,0 +1,900 @@
+2026-07-18 13:12:23 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-18 13:12:23 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-07-18 13:12:24 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-07-18 13:12:24 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-07-18 13:12:24 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-07-18 13:14:35 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-18 13:14:35 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-07-18 13:14:35 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-07-18 13:14:35 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-07-18 13:14:35 - ERROR - <module> - DIVIDEND CALCULATION FAILED: [Errno 13] Permission denied: 'C:\\Users\\Admin\\Desktop\\stock_dividend_monitor\\data\\processed\\capital_gain.csv'
+2026-07-18 13:15:11 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-18 13:15:11 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-07-18 13:15:11 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-07-18 13:15:11 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-07-18 13:15:11 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-07-18 13:15:15 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-18 13:15:15 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-07-18 13:15:15 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-07-18 13:15:15 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-07-18 13:15:15 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-07-18 17:09:03 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-18 17:09:03 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-07-18 17:09:03 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-18 17:09:03 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-18 17:09:03 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-18 17:09:03 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:09:03 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:09:03 - WARNING - price_change_calculation - 1 ticker(s) failed the join.
+2026-07-18 17:09:03 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-07-18 17:09:03 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-07-18 17:09:03 - INFO - price_change_calculation - watchlist_status
+NORMAL       276
+SKYROCKET     13
+DROP          10
+Name: count, dtype: int64
+2026-07-18 17:09:03 - ERROR - <module> - Math logic failed: [Errno 13] Permission denied: 'C:\\Users\\Admin\\Desktop\\stock_dividend_monitor\\data\\processed\\watchlist_status.csv'
+2026-07-18 17:09:29 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-18 17:09:30 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-07-18 17:09:30 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-18 17:09:30 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-18 17:09:30 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-18 17:09:30 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:09:30 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:09:30 - WARNING - price_change_calculation - 1 ticker(s) failed the join.
+2026-07-18 17:09:30 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-07-18 17:09:30 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-07-18 17:09:30 - INFO - price_change_calculation - watchlist_status
+NORMAL       276
+SKYROCKET     13
+DROP          10
+Name: count, dtype: int64
+2026-07-18 17:09:30 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-07-18 17:09:56 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-18 17:09:56 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-07-18 17:09:56 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-18 17:09:56 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-18 17:09:56 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-18 17:09:56 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:09:56 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:09:57 - WARNING - price_change_calculation - 1 ticker(s) failed the join.
+2026-07-18 17:09:57 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-07-18 17:09:57 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-07-18 17:09:57 - INFO - price_change_calculation - watchlist_status
+NORMAL       276
+SKYROCKET     13
+DROP          10
+Name: count, dtype: int64
+2026-07-18 17:09:57 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-07-18 17:10:24 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-18 17:10:24 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-07-18 17:10:24 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-18 17:10:24 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-18 17:10:24 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-18 17:10:24 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:10:24 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:10:24 - WARNING - price_change_calculation - 1 ticker(s) failed the join.
+2026-07-18 17:10:24 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-07-18 17:10:24 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-07-18 17:10:24 - INFO - price_change_calculation - watchlist_status
+NORMAL       276
+SKYROCKET     13
+DROP          10
+Name: count, dtype: int64
+2026-07-18 17:10:24 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-07-18 17:11:19 - INFO - <module> - ====Starting to classify the tickers===
+2026-07-18 17:11:19 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-18 17:11:19 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-18 17:11:19 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-18 17:12:01 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-18 17:12:01 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-18 17:12:01 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-18 17:12:01 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-07-18 17:12:01 - INFO - get_price_data - Data Quality Passed: Missing data is 0.33%. Loading fule file from the disk...
+2026-07-18 17:12:01 - INFO - get_price_data -  Fetching fresh daily stock prices from API...
+2026-07-18 17:12:01 - INFO - validate_tickers - Pandera validation successfully passed
+2026-07-18 17:12:01 - INFO - validate_tickers - Final validated dataset: 300 rows after dropping NaNs
+2026-07-18 17:12:01 - INFO - count_nyse_trading_days - Counting trading days from 2025-01-01 to 2026-07-10 | inclusive=True | calendar=NYSE
+2026-07-18 17:12:01 - INFO - count_nyse_trading_days - Final trading days count: 380
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ====  1 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ====  2 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ====  3 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ====  4 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ====  5 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ====  6 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ====  7 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ====  8 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ====  9 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 10 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 11 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 12 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 13 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 14 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 15 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 16 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 17 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 18 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 19 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 20 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 21 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 22 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 23 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 24 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 25 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 26 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 27 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 28 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 29 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - Generated Batch ==== 30 | Size: 10
+2026-07-18 17:12:02 - INFO - generate_batches - COMPLETED: Generated 30 batches
+2026-07-18 17:12:02 - INFO - fetch_adjusted_close - Starting download for 30 batches...
+
+2026-07-18 17:12:02 - ERROR - history - $GOOG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - history - $AMZN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - history - $AAPL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - history - $WMT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - history - $TSLA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - history - $LLY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - history - $META: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - history - $AVGO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - history - $MSFT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - history - $NVDA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:02 - ERROR - _download_impl - ['GOOG', 'AMZN', 'AAPL', 'WMT', 'TSLA', 'LLY', 'META', 'AVGO', 'MSFT', 'NVDA']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:02 - INFO - fetch_adjusted_close - Batch 1 returned no data
+2026-07-18 17:12:04 - ERROR - history - $ORCL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:04 - ERROR - history - $MU: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:04 - ERROR - history - $ABBV: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:04 - ERROR - history - $XOM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:04 - ERROR - history - $JPM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:04 - ERROR - history - $V: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:05 - ERROR - history - $COST: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:05 - ERROR - history - $BAC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:05 - ERROR - history - $JNJ: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:05 - ERROR - history - $MA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:05 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:05 - ERROR - _download_impl - ['ORCL', 'MU', 'ABBV', 'XOM', 'JPM', 'V', 'COST', 'BAC', 'JNJ', 'MA']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:05 - INFO - fetch_adjusted_close - Batch 2 returned no data
+2026-07-18 17:12:08 - ERROR - history - $CVX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - history - $NFLX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - history - $AMD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - history - $KO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - history - $GE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - history - $PG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - history - $CSCO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - history - $HD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - history - $PLTR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - history - $CAT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:08 - ERROR - _download_impl - ['CVX', 'NFLX', 'AMD', 'KO', 'GE', 'PG', 'CSCO', 'HD', 'PLTR', 'CAT']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:08 - INFO - fetch_adjusted_close - Batch 3 returned no data
+2026-07-18 17:12:11 - ERROR - history - $PM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - history - $IBM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - history - $LRCX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - history - $RTX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - history - $GS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - history - $MRK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - history - $WFC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - history - $MS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - history - $INTC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - history - $AMAT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:11 - ERROR - _download_impl - ['PM', 'IBM', 'LRCX', 'RTX', 'GS', 'MRK', 'WFC', 'MS', 'INTC', 'AMAT']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:11 - INFO - fetch_adjusted_close - Batch 4 returned no data
+2026-07-18 17:12:15 - ERROR - history - $PEP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - history - $AMGN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - history - $TMUS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - history - $LIN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - history - $C: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - history - $AXP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - history - $MCD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - history - $CCZ: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - history - $UNH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - history - $GEV: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:15 - ERROR - _download_impl - ['PEP', 'AMGN', 'TMUS', 'LIN', 'C', 'AXP', 'MCD', 'CCZ', 'UNH', 'GEV']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:15 - INFO - fetch_adjusted_close - Batch 5 returned no data
+2026-07-18 17:12:18 - ERROR - history - $DIS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - history - $TXN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - history - $BA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - history - $GILD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - history - $SCHW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - history - $KLAC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - history - $TMO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - history - $VZ: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - history - $T: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - history - $ABT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:18 - ERROR - _download_impl - ['DIS', 'TXN', 'BA', 'GILD', 'SCHW', 'KLAC', 'TMO', 'VZ', 'T', 'ABT']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:18 - INFO - fetch_adjusted_close - Batch 6 returned no data
+2026-07-18 17:12:21 - ERROR - history - $DE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - history - $CRM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - history - $ANET: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - history - $NEE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - history - $ADI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - history - $ISRG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - history - $APH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - history - $TJX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - history - $SCCO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - history - $BLK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:21 - ERROR - _download_impl - ['DE', 'CRM', 'ANET', 'NEE', 'ADI', 'ISRG', 'APH', 'TJX', 'SCCO', 'BLK']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:21 - INFO - fetch_adjusted_close - Batch 7 returned no data
+2026-07-18 17:12:25 - ERROR - history - $PFE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - history - $LOW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - history - $UBER: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - history - $DHR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - history - $COF: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - history - $LMT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - history - $UNP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - history - $QCOM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - history - $BKNG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - history - $HON: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:25 - ERROR - _download_impl - ['PFE', 'LOW', 'UBER', 'DHR', 'COF', 'LMT', 'UNP', 'QCOM', 'BKNG', 'HON']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:25 - INFO - fetch_adjusted_close - Batch 8 returned no data
+2026-07-18 17:12:29 - ERROR - history - $APP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - history - $BMY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - history - $WELL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - history - $NEM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - history - $PLD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - history - $SYK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - history - $COP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - history - $SPGI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - history - $INTU: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - history - $MDT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:29 - ERROR - _download_impl - ['APP', 'BMY', 'WELL', 'NEM', 'PLD', 'SYK', 'COP', 'SPGI', 'INTU', 'MDT']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:29 - INFO - fetch_adjusted_close - Batch 9 returned no data
+2026-07-18 17:12:32 - ERROR - history - $MCK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - history - $VRTX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - history - $PGR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - history - $ADBE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - history - $HCA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - history - $PH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - history - $PANW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - history - $SBUX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - history - $ASST: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - history - $BSX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:32 - ERROR - _download_impl - ['MCK', 'VRTX', 'PGR', 'ADBE', 'HCA', 'PH', 'PANW', 'SBUX', 'ASST', 'BSX']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:32 - INFO - fetch_adjusted_close - Batch 10 returned no data
+2026-07-18 17:12:34 - ERROR - history - $MO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - history - $CRWD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - history - $GD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - history - $CVS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - history - $CME: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - history - $ICE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - history - $NOC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - history - $NOW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - history - $GLW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - history - $SO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:34 - ERROR - _download_impl - ['MO', 'CRWD', 'GD', 'CVS', 'CME', 'ICE', 'NOC', 'NOW', 'GLW', 'SO']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:34 - INFO - fetch_adjusted_close - Batch 11 returned no data
+2026-07-18 17:12:38 - ERROR - history - $BX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - history - $KKR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - history - $PNC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - history - $DUK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - history - $RCL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - history - $GROW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - history - $NKE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - history - $ADP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - history - $WDC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - history - $CEG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:38 - ERROR - _download_impl - ['BX', 'KKR', 'PNC', 'DUK', 'RCL', 'GROW', 'NKE', 'ADP', 'WDC', 'CEG']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:38 - INFO - fetch_adjusted_close - Batch 12 returned no data
+2026-07-18 17:12:41 - ERROR - history - $SNDK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - history - $HWM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - history - $FCX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - history - $CVNA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - history - $MRSH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - history - $MMM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - history - $WM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - history - $SHW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - history - $FDX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - history - $EMR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:41 - ERROR - _download_impl - ['SNDK', 'HWM', 'FCX', 'CVNA', 'MRSH', 'MMM', 'WM', 'SHW', 'FDX', 'EMR']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:41 - INFO - fetch_adjusted_close - Batch 13 returned no data
+2026-07-18 17:12:56 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-07-18 17:12:56 - INFO - <module> - ====Starting to merge all four files===
+2026-07-18 17:12:56 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-07-18 17:12:56 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-18 17:12:56 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-18 17:12:56 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-18 17:12:56 - INFO - validate_data_list - Pandera validation successfully passed
+2026-07-18 17:12:56 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-07-18 17:12:56 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-07-18 17:12:56 - INFO - get_price_data - Data Quality Passed: Missing data is 0.33%. Loading fule file from the disk...
+2026-07-18 17:12:56 - INFO - get_price_data -  Fetching fresh daily stock prices from API...
+2026-07-18 17:12:56 - INFO - validate_tickers - Pandera validation successfully passed
+2026-07-18 17:12:56 - INFO - validate_tickers - Final validated dataset: 300 rows after dropping NaNs
+2026-07-18 17:12:56 - INFO - count_nyse_trading_days - Counting trading days from 2025-01-01 to 2026-07-10 | inclusive=True | calendar=NYSE
+2026-07-18 17:12:56 - INFO - count_nyse_trading_days - Final trading days count: 380
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ====  1 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ====  2 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ====  3 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ====  4 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ====  5 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ====  6 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ====  7 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ====  8 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ====  9 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 10 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 11 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 12 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 13 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 14 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 15 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 16 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 17 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 18 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 19 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 20 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 21 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 22 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 23 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 24 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 25 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 26 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 27 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 28 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 29 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - Generated Batch ==== 30 | Size: 10
+2026-07-18 17:12:57 - INFO - generate_batches - COMPLETED: Generated 30 batches
+2026-07-18 17:12:57 - INFO - fetch_adjusted_close - Starting download for 30 batches...
+
+2026-07-18 17:12:57 - ERROR - history - $MSFT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - history - $NVDA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - history - $TSLA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - history - $AAPL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - history - $META: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - history - $GOOG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - history - $AMZN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - history - $LLY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - history - $AVGO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - history - $WMT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:12:57 - ERROR - _download_impl - ['MSFT', 'NVDA', 'TSLA', 'AAPL', 'META', 'GOOG', 'AMZN', 'LLY', 'AVGO', 'WMT']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:12:57 - INFO - fetch_adjusted_close - Batch 1 returned no data
+2026-07-18 17:13:00 - ERROR - history - $COST: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - history - $ORCL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - history - $BAC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - history - $MA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - history - $XOM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - history - $JPM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - history - $MU: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - history - $ABBV: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - history - $JNJ: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - history - $V: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:00 - ERROR - _download_impl - ['COST', 'ORCL', 'BAC', 'MA', 'XOM', 'JPM', 'MU', 'ABBV', 'JNJ', 'V']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:00 - INFO - fetch_adjusted_close - Batch 2 returned no data
+2026-07-18 17:13:03 - ERROR - history - $KO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - history - $CSCO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - history - $HD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - history - $PG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - history - $AMD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - history - $NFLX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - history - $CVX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - history - $PLTR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - history - $CAT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - history - $GE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:03 - ERROR - _download_impl - ['KO', 'CSCO', 'HD', 'PG', 'AMD', 'NFLX', 'CVX', 'PLTR', 'CAT', 'GE']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:03 - INFO - fetch_adjusted_close - Batch 3 returned no data
+2026-07-18 17:13:07 - ERROR - history - $IBM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - history - $WFC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - history - $LRCX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - history - $AMAT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - history - $MRK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - history - $MS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - history - $RTX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - history - $INTC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - history - $PM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - history - $GS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:07 - ERROR - _download_impl - ['IBM', 'WFC', 'LRCX', 'AMAT', 'MRK', 'MS', 'RTX', 'INTC', 'PM', 'GS']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:07 - INFO - fetch_adjusted_close - Batch 4 returned no data
+2026-07-18 17:13:09 - ERROR - history - $LIN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - history - $MCD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - history - $AXP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - history - $CCZ: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - history - $C: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - history - $UNH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - history - $PEP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - history - $GEV: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - history - $AMGN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - history - $TMUS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:09 - ERROR - _download_impl - ['LIN', 'MCD', 'AXP', 'CCZ', 'C', 'UNH', 'PEP', 'GEV', 'AMGN', 'TMUS']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:09 - INFO - fetch_adjusted_close - Batch 5 returned no data
+2026-07-18 17:13:13 - ERROR - history - $KLAC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - history - $TMO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - history - $DIS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - history - $T: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - history - $SCHW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - history - $VZ: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - history - $GILD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - history - $ABT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - history - $TXN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - history - $BA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:13 - ERROR - _download_impl - ['KLAC', 'TMO', 'DIS', 'T', 'SCHW', 'VZ', 'GILD', 'ABT', 'TXN', 'BA']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:13 - INFO - fetch_adjusted_close - Batch 6 returned no data
+2026-07-18 17:13:16 - ERROR - history - $ADI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - history - $TJX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - history - $SCCO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - history - $CRM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - history - $ANET: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - history - $NEE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - history - $BLK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - history - $ISRG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - history - $DE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - history - $APH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:16 - ERROR - _download_impl - ['ADI', 'TJX', 'SCCO', 'CRM', 'ANET', 'NEE', 'BLK', 'ISRG', 'DE', 'APH']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:16 - INFO - fetch_adjusted_close - Batch 7 returned no data
+2026-07-18 17:13:18 - ERROR - history - $BKNG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:18 - ERROR - history - $LOW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:18 - ERROR - history - $QCOM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:18 - ERROR - history - $UNP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:18 - ERROR - history - $LMT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:18 - ERROR - history - $UBER: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:18 - ERROR - history - $DHR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:18 - ERROR - history - $COF: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:18 - ERROR - history - $PFE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:19 - ERROR - history - $HON: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:19 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:19 - ERROR - _download_impl - ['BKNG', 'LOW', 'QCOM', 'UNP', 'LMT', 'UBER', 'DHR', 'COF', 'PFE', 'HON']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:19 - INFO - fetch_adjusted_close - Batch 8 returned no data
+2026-07-18 17:13:21 - ERROR - history - $SPGI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - history - $BMY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - history - $INTU: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - history - $NEM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - history - $WELL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - history - $COP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - history - $APP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - history - $MDT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - history - $PLD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - history - $SYK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:21 - ERROR - _download_impl - ['SPGI', 'BMY', 'INTU', 'NEM', 'WELL', 'COP', 'APP', 'MDT', 'PLD', 'SYK']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:21 - INFO - fetch_adjusted_close - Batch 9 returned no data
+2026-07-18 17:13:24 - ERROR - history - $SBUX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - history - $PH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - history - $BSX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - history - $MCK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - history - $PANW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - history - $VRTX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - history - $PGR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - history - $ADBE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - history - $ASST: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - history - $HCA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:24 - ERROR - _download_impl - ['SBUX', 'PH', 'BSX', 'MCK', 'PANW', 'VRTX', 'PGR', 'ADBE', 'ASST', 'HCA']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:24 - INFO - fetch_adjusted_close - Batch 10 returned no data
+2026-07-18 17:13:28 - ERROR - history - $SO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - history - $NOW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - history - $ICE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - history - $MO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - history - $CVS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - history - $CME: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - history - $GLW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - history - $GD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - history - $CRWD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - history - $NOC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:28 - ERROR - _download_impl - ['SO', 'NOW', 'ICE', 'MO', 'CVS', 'CME', 'GLW', 'GD', 'CRWD', 'NOC']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:28 - INFO - fetch_adjusted_close - Batch 11 returned no data
+2026-07-18 17:13:31 - ERROR - history - $KKR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - history - $PNC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - history - $DUK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - history - $GROW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - history - $WDC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - history - $RCL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - history - $CEG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - history - $BX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - history - $NKE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - history - $ADP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:31 - ERROR - _download_impl - ['KKR', 'PNC', 'DUK', 'GROW', 'WDC', 'RCL', 'CEG', 'BX', 'NKE', 'ADP']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:31 - INFO - fetch_adjusted_close - Batch 12 returned no data
+2026-07-18 17:13:34 - ERROR - history - $SNDK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - history - $HWM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - history - $SHW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - history - $FDX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - history - $EMR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - history - $FCX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - history - $MMM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - history - $MRSH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - history - $CVNA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - history - $WM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:34 - ERROR - _download_impl - ['SNDK', 'HWM', 'SHW', 'FDX', 'EMR', 'FCX', 'MMM', 'MRSH', 'CVNA', 'WM']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:34 - INFO - fetch_adjusted_close - Batch 13 returned no data
+2026-07-18 17:13:38 - ERROR - history - $SNPS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - history - $REGN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - history - $WMB: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - history - $MNST: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - history - $MCO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - history - $BK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - history - $ECL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - history - $DELL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - history - $ITW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - history - $EQIX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:38 - ERROR - _download_impl - ['SNPS', 'REGN', 'WMB', 'MNST', 'MCO', 'BK', 'ECL', 'DELL', 'ITW', 'EQIX']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:38 - INFO - fetch_adjusted_close - Batch 14 returned no data
+2026-07-18 17:13:42 - ERROR - history - $MDLZ: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - history - $APO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - history - $ORLY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - history - $AMT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - history - $CTAS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - history - $DASH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - history - $CI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - history - $CDNS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - history - $GM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - history - $CMI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:42 - ERROR - _download_impl - ['MDLZ', 'APO', 'ORLY', 'AMT', 'CTAS', 'DASH', 'CI', 'CDNS', 'GM', 'CMI']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:42 - INFO - fetch_adjusted_close - Batch 15 returned no data
+2026-07-18 17:13:44 - ERROR - history - $EPD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - history - $ELV: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - history - $ABNB: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - history - $HOOD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - history - $PWR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - history - $CL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - history - $TDG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - history - $CSX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - history - $HLT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - history - $AON: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:44 - ERROR - _download_impl - ['EPD', 'ELV', 'ABNB', 'HOOD', 'PWR', 'CL', 'TDG', 'CSX', 'HLT', 'AON']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:44 - INFO - fetch_adjusted_close - Batch 16 returned no data
+2026-07-18 17:13:47 - ERROR - history - $MSI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - history - $TFC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - history - $MRVL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - history - $NSC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - history - $WBD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - history - $PCAR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - history - $RSG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - history - $COR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - history - $TRV: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - history - $KMI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:47 - ERROR - _download_impl - ['MSI', 'TFC', 'MRVL', 'NSC', 'WBD', 'PCAR', 'RSG', 'COR', 'TRV', 'KMI']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:47 - INFO - fetch_adjusted_close - Batch 17 returned no data
+2026-07-18 17:13:51 - ERROR - history - $APD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - history - $ET: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - history - $VLO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - history - $MDLN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - history - $AEP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - history - $EOG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - history - $AJG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - history - $SPG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - history - $LHX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - history - $ROST: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:51 - ERROR - _download_impl - ['APD', 'ET', 'VLO', 'MDLN', 'AEP', 'EOG', 'AJG', 'SPG', 'LHX', 'ROST']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:51 - INFO - fetch_adjusted_close - Batch 18 returned no data
+2026-07-18 17:13:54 - ERROR - history - $SNOW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - history - $FTNT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - history - $MPWR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - history - $O: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - history - $BDX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - history - $AZO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - history - $MPC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - history - $NET: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - history - $DLR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - history - $AFL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:54 - ERROR - _download_impl - ['SNOW', 'FTNT', 'MPWR', 'O', 'BDX', 'AZO', 'MPC', 'NET', 'DLR', 'AFL']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:54 - INFO - fetch_adjusted_close - Batch 19 returned no data
+2026-07-18 17:13:58 - ERROR - history - $ZTS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - history - $MPLX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - history - $CARR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - history - $SRE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - history - $URI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - history - $F: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - history - $ALL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - history - $CAH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - history - $GWW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - history - $FAST: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:13:58 - ERROR - _download_impl - ['ZTS', 'MPLX', 'CARR', 'SRE', 'URI', 'F', 'ALL', 'CAH', 'GWW', 'FAST']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:13:58 - INFO - fetch_adjusted_close - Batch 20 returned no data
+2026-07-18 17:14:01 - ERROR - history - $D: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - history - $ADSK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - history - $CMG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - history - $IDXX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - history - $RKT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - history - $VST: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - history - $TGT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - history - $AMP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - history - $AME: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - history - $OKE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:01 - ERROR - _download_impl - ['D', 'ADSK', 'CMG', 'IDXX', 'RKT', 'VST', 'TGT', 'AMP', 'AME', 'OKE']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:01 - INFO - fetch_adjusted_close - Batch 21 returned no data
+2026-07-18 17:14:04 - ERROR - history - $FANG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - history - $DAL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - history - $TER: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - history - $BRKR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - history - $EA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - history - $PSA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - history - $MET: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - history - $NDAQ: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - history - $CTVA: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - history - $CCL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:04 - ERROR - _download_impl - ['FANG', 'DAL', 'TER', 'BRKR', 'EA', 'PSA', 'MET', 'NDAQ', 'CTVA', 'CCL']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:04 - INFO - fetch_adjusted_close - Batch 22 returned no data
+2026-07-18 17:14:07 - ERROR - history - $EW: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - history - $TRGP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - history - $HSY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - history - $YUM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - history - $ROK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - history - $HEI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - history - $LNG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - history - $RBLX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - history - $BCAR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - history - $OXY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:07 - ERROR - _download_impl - ['EW', 'TRGP', 'HSY', 'YUM', 'ROK', 'HEI', 'LNG', 'RBLX', 'BCAR', 'OXY']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:07 - INFO - fetch_adjusted_close - Batch 23 returned no data
+2026-07-18 17:14:10 - ERROR - history - $WDAY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - history - $EXC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - history - $FIX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - history - $PCG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - history - $VMC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - history - $COIN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - history - $NUE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - history - $XEL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - history - $ALNY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - history - $CRWV: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:10 - ERROR - _download_impl - ['WDAY', 'EXC', 'FIX', 'PCG', 'VMC', 'COIN', 'NUE', 'XEL', 'ALNY', 'CRWV']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:10 - INFO - fetch_adjusted_close - Batch 24 returned no data
+2026-07-18 17:14:14 - ERROR - history - $ARES: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - history - $SYY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - history - $TKO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - history - $AIG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - history - $ODFL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - history - $KR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - history - $MLM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - history - $COHR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - history - $MSCI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - history - $WAB: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:14 - ERROR - _download_impl - ['ARES', 'SYY', 'TKO', 'AIG', 'ODFL', 'KR', 'MLM', 'COHR', 'MSCI', 'WAB']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:14 - INFO - fetch_adjusted_close - Batch 25 returned no data
+2026-07-18 17:14:16 - ERROR - history - $TRI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - history - $PEG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - history - $EBAY: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - history - $RMD: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - history - $HIG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - history - $PFH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - history - $MCHP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - history - $DDOG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - history - $KEYS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - history - $LITE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:16 - ERROR - _download_impl - ['TRI', 'PEG', 'EBAY', 'RMD', 'HIG', 'PFH', 'MCHP', 'DDOG', 'KEYS', 'LITE']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:16 - INFO - fetch_adjusted_close - Batch 26 returned no data
+2026-07-18 17:14:20 - ERROR - history - $IR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - history - $UI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - history - $KDP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - history - $ROP: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - history - $CPRT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - history - $LVS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - history - $ED: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - history - $RKLB: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - history - $VTR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - history - $CIEN: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:20 - ERROR - _download_impl - ['IR', 'UI', 'KDP', 'ROP', 'CPRT', 'LVS', 'ED', 'RKLB', 'VTR', 'CIEN']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:20 - INFO - fetch_adjusted_close - Batch 27 returned no data
+2026-07-18 17:14:24 - ERROR - history - $ASTS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - history - $CTSH: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - history - $STT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - history - $GEHC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - history - $A: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - history - $MTB: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - history - $FITB: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - history - $WEC: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - history - $PYPL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - history - $UAL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:24 - ERROR - _download_impl - ['ASTS', 'CTSH', 'STT', 'GEHC', 'A', 'MTB', 'FITB', 'WEC', 'PYPL', 'UAL']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:24 - INFO - fetch_adjusted_close - Batch 28 returned no data
+2026-07-18 17:14:27 - ERROR - history - $KMB: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - history - $SYM: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - history - $PAYX: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - history - $CCI: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - history - $OTIS: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - history - $EL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - history - $XYL: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - history - $KVUE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - history - $TTWO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - history - $EQT: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:27 - ERROR - _download_impl - ['KMB', 'SYM', 'PAYX', 'CCI', 'OTIS', 'EL', 'XYL', 'KVUE', 'TTWO', 'EQT']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:27 - INFO - fetch_adjusted_close - Batch 29 returned no data
+2026-07-18 17:14:30 - ERROR - history - $IBKR: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - history - $VIK: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - history - $BE: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - history - $NRG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - history - $FICO: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - history - $RJF: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - history - $AXON: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - history - $EME: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - history - $CPNG: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - history - $LYV: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - ERROR - _download_impl - 
+10 Failed downloads:
+2026-07-18 17:14:30 - ERROR - _download_impl - ['IBKR', 'VIK', 'BE', 'NRG', 'FICO', 'RJF', 'AXON', 'EME', 'CPNG', 'LYV']: possibly delisted; no price data found  (1d 2026-07-16 00:00:00 -> 2026-07-18 00:00:00)
+2026-07-18 17:14:30 - INFO - fetch_adjusted_close - Batch 30 returned no data
+2026-07-18 17:14:33 - INFO - fetch_adjusted_close - No data was downloaded
+2026-07-18 17:14:33 - CRITICAL - get_price_data - API Fetch pipeline collapsed with error: No data was downloaded for any batch.
+2026-07-18 17:14:33 - INFO - save_pipeline_state - Pipeline state updated to: FAILED
+2026-07-18 17:14:33 - ERROR - <module> - Merging FAILED: No data was downloaded for any batch.
+2026-07-18 17:16:06 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-07-18 17:16:06 - INFO - <module> - ====Starting to merge all four files===
+2026-07-18 17:16:06 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-07-18 17:16:06 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-07-18 17:16:06 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-07-18 17:16:06 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-07-18 17:16:06 - INFO - validate_data_list - Pandera validation successfully passed
+2026-07-18 17:16:06 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-07-18 17:16:06 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-07-18 17:16:06 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-07-18 18:14:33 UTC
+2026-07-18 17:16:06 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-07-18 17:16:06 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-07-18 17:16:06 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-07-18 17:16:06 - INFO - validating_stock_table -  VALIDATION OF STOCK TABLE COMPLETE
+2026-07-18 17:16:07 - INFO - get_stock_table - Stock Table Executed Successfuly. FRESH Stock Table Data READY.
+2026-07-18 17:16:51 - INFO - <module> - ====Starting to classify the tickers===
+2026-07-18 17:16:51 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-18 17:16:51 - INFO - get_classified_ticker_df - Cache missing or stale. Rebuilding classification dataset.
+2026-07-18 17:16:51 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-07-18 17:16:51 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-07-18 17:16:51 - INFO - classify_stock_table - 
+==================Dividend status row counts===============
+2026-07-18 17:16:51 - INFO - classify_stock_table - dividend_status
+dividend_payer       398
+no_dividend_payer    202
+Name: count, dtype: int64
+2026-07-18 17:16:51 - INFO - classify_stock_table - Unique ticker counts by dividend status:
+2026-07-18 17:16:51 - INFO - classify_stock_table - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-18 17:16:51 - INFO - validated_segmented_tickers -  VALIDATION OF CLASSIFICATION TABLE COMPLETE
+2026-07-18 17:17:07 - INFO - <module> - =====Starting to split dividend_status column
+2026-07-18 17:17:07 - INFO - validating_classified_stock - File segmented_ticker_table.csv parsed successfully. VALIDATION COMPLETE
+2026-07-18 17:17:07 - INFO - split_dividend_status - Total Expected rows: 600
+2026-07-18 17:17:07 - INFO - split_dividend_status -  PIPELINE PROCEEDS......
+2026-07-18 17:17:07 - INFO - split_dividend_status - Splitting of dividend_status column COMPLETE
+2026-07-18 17:17:07 - INFO - get_dividend_type - Pipeline Executed the split successfully. Two dataframe saved: DIVIDEND PAYING COMPANIES & NON DIVIDEND PAYING COMPANIES
+2026-07-18 17:17:17 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-18 17:17:17 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-07-18 17:17:17 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-18 17:17:17 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-18 17:17:17 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-18 17:17:17 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:17:17 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:17:17 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-07-18 17:17:17 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-07-18 17:17:17 - INFO - price_change_calculation - watchlist_status
+NORMAL       269
+DROP          21
+SKYROCKET      9
+Name: count, dtype: int64
+2026-07-18 17:17:17 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-07-18 17:17:23 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-18 17:17:23 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-07-18 17:17:23 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-07-18 17:17:23 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-07-18 17:17:23 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-07-18 17:27:09 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-18 17:27:09 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-07-18 17:27:09 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-07-18 17:27:09 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-07-18 17:27:09 - ERROR - <module> - DIVIDEND CALCULATION FAILED: [Errno 13] Permission denied: 'C:\\Users\\Admin\\Desktop\\stock_dividend_monitor\\data\\processed\\capital_gain.csv'
+2026-07-18 17:27:16 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-18 17:27:16 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-07-18 17:27:16 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-07-18 17:27:16 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-07-18 17:27:16 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created
+2026-07-18 17:38:05 - INFO - get_historical_data - Starting to collect Historical Prices...
+2026-07-18 17:38:05 - INFO - get_historical_data - File Found, loading fresh historical data from the disk
+2026-07-18 17:38:05 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-07-18 17:38:05 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-07-18 17:38:05 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-07-18 17:38:05 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:38:05 - INFO - validating_two_dataframes -  PASSED: All validation for both historical data and classification data.
+2026-07-18 17:38:05 - INFO - price_change_calculation - SUCCESS: joining historical data with classified data
+2026-07-18 17:38:05 - INFO - price_change_calculation - 
+======Watchlist_status row counts=====
+2026-07-18 17:38:05 - INFO - price_change_calculation - watchlist_status
+NORMAL       249
+SKYROCKET     29
+DROP          21
+Name: count, dtype: int64
+2026-07-18 17:38:05 - INFO - get_watchlist_status - Pipeline Executed successfuly. WATCHLIST_STATUS table saved to csv file
+2026-07-18 17:48:30 - INFO - <module> - ======CALCULATING DIVIDEND YIELD
+2026-07-18 17:48:30 - INFO - get_dividend_calculation - Starting to Fetch Dividend Yield Thresholds and Calculation
+2026-07-18 17:48:30 - INFO - calculating_dividend_yield - COMPLETE: Dividend calculation DONE
+2026-07-18 17:48:30 - INFO - action_signal - COMPLETE: Action Signal Alerts complete
+2026-07-18 17:48:30 - INFO - get_dividend_calculation - Pipeline Executed successfully. Capital Gain CSV file created

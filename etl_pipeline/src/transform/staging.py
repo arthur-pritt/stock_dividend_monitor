@@ -86,7 +86,7 @@ def unified_ticker_table(
 
     #Simulating four dataframes
 
-    prices_table = prices_table.drop(columns=['year','month'])
+    prices_table = prices_table.drop(columns=['year'])
     dividend_table = dividend_table.drop(columns=['cik'])
     earning_table = earning_table.drop(columns=['cik','quarter','year'])
 
@@ -199,6 +199,25 @@ def validating_stock_table(stock_df):
         raise ValueError(f" Missing columns are {missing_col}")
 
     logger.info(f" VALIDATION OF STOCK TABLE COMPLETE")
+    stock_df=stock_df.rename({
+        "date":"recorded_date"
+    })
+    FINAL_COLUMNS = [
+        'ticker',
+        'name',
+        'recorded_date',
+        'market_cap',
+        'adj_close',
+        'dividend_per_share',
+        'earnings_pershare',
+        'raw_payout',
+        'frequency',
+        'quarter',
+        'year'
+    ]
+
+    stock_df=stock_df[FINAL_COLUMNS]
+
     return stock_df
 
 def get_stock_table():
@@ -256,8 +275,7 @@ if __name__ == "__main__":
         merged_files=get_stock_table()
         print("\n====PIPELINE SUCCESS===")
         print(merged_files)
-    
-
+        
     except Exception as e:
         logger.error(f"Merging FAILED: {str(e)}")
 

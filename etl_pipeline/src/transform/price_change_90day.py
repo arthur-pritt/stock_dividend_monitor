@@ -82,13 +82,19 @@ def price_change_calculation(
     """
 
     #Light validation of the two dataframes(df isNone, df isinstance, dfempty).
-    classified_data = classified_data.dropna(subset=['adj_close', 'date'])
-    historical_data = historical_data.dropna(subset=['adjclose', 'date'])
+
+    # copies to avoid modifying original dataframes
+    classified_data = classified_data.copy()
+    historical_data = historical_data.copy()
+
+    # 2. Ensure date columns are converted to datetime BEFORE sorting
+    classified_data = classified_data.dropna(subset=['adj_close', 'recorded_date'])
+    historical_data = historical_data.dropna(subset=['adjclose', 'recorded_date'])
 
     #For classified_data, grab the row with the maximum date max(date) per ticker or oldest
 
     classified_data= classified_data.sort_values(
-        by=['ticker','date'],
+        by=['ticker','recorded_date'],
         ascending= True
     ).drop_duplicates(subset='ticker', 
                       keep='last')
@@ -96,7 +102,7 @@ def price_change_calculation(
 
     #For historical data, grab the row with the minimum date min(date) per ticker
     historical_data=historical_data.sort_values(
-        by=['ticker','date'],
+        by=['ticker','recorded_date'],
         ascending=True
     ).drop_duplicates(subset='ticker',
                       keep='first')
@@ -106,10 +112,10 @@ def price_change_calculation(
     #For classified_data, adj_close to current_adjclose, date to current_date
     #For historical_data, adjclose to historical_adjclose, date to historical_date
     classified_data= classified_data.rename(columns={"adj_close" :"current_adjclose"})
-    classified_data= classified_data.rename(columns={"date" : "current_date"})
+    classified_data= classified_data.rename(columns={"recorded_date" : "current_date"})
 
     historical_data= historical_data.rename(columns={'adjclose' : 'historical_adjclose'})
-    historical_data= historical_data.rename(columns={'date' :'historical_date'})
+    historical_data= historical_data.rename(columns={'recorded_date' :'historical_date'})
 
     #Dropping of columns in the historical_date such as open, high, low, close, volume, actual_days,coverage_pct, and is flagged
     historical_data= historical_data.drop(columns=[
@@ -178,15 +184,16 @@ def price_change_calculation(
 
     #DATA QUALITY GATE: Calculate the delta between current_date and historical_date. Identify rows outside your acceptable calendar day threshold, log them to dropped_tickers.csv, and filter them out.
     #if the difference between min(date) and max(date) is less than 80 or 95 dats. And create actual_days column
-    joined_df['current_date']=pd.to_datetime(joined_df['current_date'])
-    joined_df['historical_date']=pd.to_datetime(joined_df['historical_date'])
+    joined_df['current_date']=pd.to_datetime(joined_df['current_date'], utc=True).dt.tz_localize(None)
+    joined_df['historical_date']=pd.to_datetime(joined_df['historical_date'], utc=True).dt.tz_localize(None)
     joined_df['actual_days']= (joined_df['current_date'] - joined_df['historical_date']).dt.days
+
 
     mask = (joined_df['actual_days'] < 80) | (joined_df['actual_days'] > 95)
     dropped_tickers = joined_df[mask]
 
     if not dropped_tickers.empty:
-        logger.info(f"Dropping tickers that fall outside the 80 to 95 calendar window")
+        logger.warning(f"Dropping tickers that fall outside the 80 to 95 calendar window")
         dropped_tickers.to_csv(
             'dropped_tickers.csv',
             index=False
@@ -200,12 +207,12 @@ def price_change_calculation(
     joined_df['pct_change']= joined_df['price_diff'] / joined_df['historical_adjclose'] *100
 
     conditions = [
-        joined_df['pct_change'] >=50.00,
+        joined_df['pct_change'] >=25.00,
 
-        (joined_df['pct_change'] >-20.0) &
-        (joined_df['pct_change'] <50.0),
+        (joined_df['pct_change'] >-9.0) &
+        (joined_df['pct_change'] <25.0),
 
-        joined_df['pct_change'] <=-20.0
+        joined_df['pct_change'] <=-9.0
     ]
 
     choices = [
@@ -224,6 +231,30 @@ def price_change_calculation(
     logger.info(
         joined_df['watchlist_status'].value_counts())
     
+    joined_df=joined_df.rename(columns=
+                              {"current_date":"latest_date",
+                               "historical_date":"baseline_date",
+                               "three_year_yield":"three_year_gain",
+                               "five_year_yield" : "five_year_gain",
+                               "ten_year_yield": "ten_year_gain"} )
+    FINAL_COLUMNS=[
+        'ticker',
+        'name',
+        'market_cap',
+        'latest_date',
+        'current_adjclose',
+        'baseline_date',
+        'historical_adjclose',
+        'dividend_per_share',
+        'earnings_pershare',
+        'dividend_status',
+        'raw_payout',
+        'actual_days',
+        'price_diff',
+        'pct_change',
+        'watchlist_status'
+    ]
+    joined_df=joined_df[FINAL_COLUMNS]
     return joined_df
     
 def get_watchlist_status()-> pd.DataFrame:
@@ -260,7 +291,6 @@ def get_watchlist_status()-> pd.DataFrame:
 if __name__ == "__main__":
     try:
         watchlist_table=get_watchlist_status()
-        print(watchlist_table.columns)
 
     except Exception as e:
         logger.error(f"Math logic failed: {str(e)}")

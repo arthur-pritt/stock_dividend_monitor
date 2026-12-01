@@ -1,0 +1,109 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.19.9"
+  },
+  "cells": [
+    {
+      "id": "DtoO",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "b4e934af58db02df4ed908ec1b4ba6a7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "5001839060bed6ecd66ec7da91b3d396",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "f9d10b137593b1c9770179b9ebb4ca2b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "c6a25ef8b2845c77956b9645e68d0910",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "43b2dcd3bd88cc6900f46c6e189afe55",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "7d86b355f22c4b20b6f34fd0ecedaa3f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "c5c8082429bc962ab2889cfbdfa66244",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "335b8b5d6bcc64cdc6ed5d21861d7f57",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "jvgh",
+      "code_hash": "8a5774b24f8bc6846beca11c3d3d80b1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Found AAPL:    period_start  period_end  duration_days  numeric_value fiscal_period  \\\n0    2024-09-29  2025-03-29            181           0.50            Q2   \n1    2024-12-29  2025-03-29             90           0.25            Q2   \n2    2025-09-28  2026-03-28            181           0.52            Q2   \n3    2025-12-28  2026-03-28             90           0.26            Q2   \n4    2024-09-29  2024-12-28             90           0.25            Q1   \n..          ...         ...            ...            ...           ...   \n15   2024-09-29  2025-03-29            181           0.50            Q2   \n16   2024-12-29  2025-03-29             90           0.25            Q2   \n17   2023-10-01  2023-12-30             90           0.24            Q1   \n18   2024-09-29  2024-12-28             90           0.25            Q1   \n19   2021-09-26  2022-09-24            363           0.90            FY   \n\n    fiscal_year  \n0          2026  \n1          2026  \n2          2026  \n3          2026  \n4          2026  \n..          ...  \n15         2025  \n16         2025  \n17         2025  \n18         2025  \n19         2024  \n\n[20 rows x 6 columns]\nFound MSFT:    period_start  period_end  duration_days  numeric_value fiscal_period  \\\n0    2024-07-01  2024-09-30             91           0.83            Q3   \n1    2024-10-01  2024-12-31             91           0.83            Q3   \n2    2024-07-01  2025-03-31            273           2.49            Q3   \n3    2025-01-01  2025-03-31             89           0.83            Q3   \n4    2025-07-01  2025-09-30             91           0.91            Q3   \n..          ...         ...            ...            ...           ...   \n15   2025-07-01  2025-09-30             91           0.91            Q1   \n16   2022-07-01  2023-06-30            364           2.72            FY   \n17   2023-07-01  2023-09-30             91           0.75            FY   \n18   2023-10-01  2023-12-31             91           0.75            FY   \n19   2024-01-01  2024-03-31             90           0.75            FY   \n\n    fiscal_year  \n0          2026  \n1          2026  \n2          2026  \n3          2026  \n4          2026  \n..          ...  \n15         2026  \n16         2025  \n17         2025  \n18         2025  \n19         2025  \n\n[20 rows x 6 columns]\nFound GOOG:    period_start  period_end  duration_days  numeric_value fiscal_period  \\\n0    2025-01-01  2025-03-31             89           0.20            Q1   \n1    2026-01-01  2026-03-31             89           0.21            Q1   \n2    2024-01-01  2024-12-31            365           0.60            FY   \n3    2025-04-01  2025-06-30             90           0.21            FY   \n4    2025-01-01  2025-12-31            364           0.83            FY   \n..          ...         ...            ...            ...           ...   \n15   2024-01-01  2024-12-31            365           0.60            FY   \n16   2024-01-01  2024-09-30            273           0.40            Q3   \n17   2024-07-01  2024-09-30             91           0.20            Q3   \n18   2024-01-01  2024-06-30            181           0.20            Q2   \n19   2024-04-01  2024-06-30             90           0.20            Q2   \n\n    fiscal_year  \n0          2026  \n1          2026  \n2          2025  \n3          2025  \n4          2025  \n..          ...  \n15         2024  \n16         2024  \n17         2024  \n18         2024  \n19         2024  \n\n[20 rows x 6 columns]\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "Uhqc",
+      "code_hash": "ee44d72f47b6396a509f77b498d708dc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Found AAPL\nFound MSFT\nFound NVDA\nFound GOOG\n   value period_start  period_end fiscal_period  fiscal_year ticker\n0   1.02   2024-09-29  2025-09-27            FY       2025.0   AAPL\n1   0.98   2023-10-01  2024-09-28            FY       2025.0   AAPL\n2   0.94   2022-09-25  2023-09-30            FY       2024.0   AAPL\n3   2.72   2022-07-01  2023-06-30            FY       2023.0   MSFT\n4   0.83   2024-07-01  2024-09-30            Q1       2025.0   MSFT\n..   ...          ...         ...           ...          ...    ...\n9   0.75   2023-07-01  2023-09-30            Q1       2024.0   MSFT\n10  0.75   2023-10-01  2023-12-31            Q2       2024.0   MSFT\n11  0.75   2024-01-01  2024-03-31            Q3       2024.0   MSFT\n12  0.75   2024-04-01  2024-06-30            Q4       2024.0   MSFT\n13     3   2023-07-01  2024-06-30            FY       2024.0   MSFT\n\n[14 rows x 6 columns]\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}

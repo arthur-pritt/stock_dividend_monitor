@@ -1,6 +1,6 @@
 import pandas as pd
 import yfinance as yf
-import  time
+import time
 import pandera.pandas as pa
 import pandas_market_calendars as mcal
 import random 
@@ -281,7 +281,7 @@ def fetch_adjusted_close(df):
     ticker_results= []
     failed_batches=[]
 
-    logger.info("Starting download for 30 batches...\n")
+    logger.info("Starting download for 60 batches...\n")
 
     for batch_number, tickers in enumerate(df, start=1):
         try:
@@ -336,10 +336,11 @@ def fetch_adjusted_close(df):
         raise ValueError("No data was downloaded for any batch.")
     
     logger.info("\n Donwload Completed")
-    logger.info(f" Successful batches: {len(ticker_results)}/30")
+    logger.info(f" Successful batches: {len(ticker_results)}/60")
 
     if failed_batches:
         logger.error(f" Failed batches: {failed_batches}")
+
     
     return ticker_prices_df
 
@@ -415,6 +416,20 @@ def validating_clean_tickers(clean_df):
         raise ValueError(f"Missing columns are {missing_col}")
     
     logger.info(f"VALIDATION OF TICKER ADJUST CLOSE COMPLETED")
+
+    clean_df=clean_df.rename(
+            columns={
+            'date':'recorded_date'})
+    FINAL_COLUMNS=[
+        'ticker',
+        'recorded_date',
+        'adj_close',
+        'month',
+        'year'
+    ]
+
+    clean_df=clean_df[FINAL_COLUMNS]
+
     
     return clean_df
 
@@ -431,7 +446,7 @@ def get_price_data(nasdaq_list):
     if is_cooling_off(state):
         if DAILY_PRICE_FILEPATH.is_file():
             logger.info("Returning existing local file during cool-off period")
-            return pd.read_csv(DAILY_PRICE_FILEPATH, parse_dates=["date"])
+            return pd.read_csv(DAILY_PRICE_FILEPATH, parse_dates=["recorded_date"])
         
         else:
             logger.error("Pipeline is cooling off but not local price file exists to fall back on")
@@ -446,8 +461,8 @@ def get_price_data(nasdaq_list):
         last_trading_date = last_two[-1].date() #Most recent days
 
         #Read date and adj_close together to minimize disk I/O
-        scan_df =pd.read_csv(DAILY_PRICE_FILEPATH, usecols=["date", "adj_close"], parse_dates=["date"])
-        latest_date_in_the_file =scan_df["date"].max().date()
+        scan_df =pd.read_csv(DAILY_PRICE_FILEPATH, usecols=["recorded_date", "adj_close"], parse_dates=["recorded_date"])
+        latest_date_in_the_file =scan_df["recorded_date"].max().date()
         
         #Check condition 1: Is it fresh?
         if latest_date_in_the_file >=last_trading_date:
@@ -463,7 +478,7 @@ def get_price_data(nasdaq_list):
                 #Load full data from disk
                 validated_stock_data = pd.read_csv(
                     DAILY_PRICE_FILEPATH,
-                    parse_dates=["date"],
+                    parse_dates=["recorded_date"],
                     dtype={"ticker" : str, "adj_close": float}
                 )
 
@@ -520,10 +535,21 @@ def get_price_data(nasdaq_list):
 
 if __name__ == "__main__":
     try:
+
         data_list=get_nasdaq_list()
         stock_price_data = get_price_data(data_list)
         print("\n=====PIPELINE SUCCESS====")
-        print(stock_price_data)
+        print(stock_price_data.head())
+        
+
+        #nasdaq_list=get_nasdaq_list()
+        #tickers = validate_tickers(nasdaq_list)
+        #valid_days, _= count_nyse_trading_days('2025-01-01','2026-07-10',inclusive=True)
+        #candidate_days = recent_two_trading_days()
+        #batches= generate_batches(tickers)
+        #ticker_prices=fetch_adjusted_close(batches)
+        #clean_prices=clean_ticker_prices(ticker_prices)
+        #validated_stock_data = validating_clean_tickers(clean_prices)
 
     except Exception as e:
         logger.error(f" Pipeline Failed: {str(e)}")

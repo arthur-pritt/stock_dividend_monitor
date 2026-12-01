@@ -1,0 +1,58 @@
+2026-06-29 09:11:50 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-29 09:11:50 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-29 09:11:50 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-06-29 09:11:50 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-06-29 09:45:08 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-06-29 09:45:08 - INFO - normalize_names - Normalization Complete: 'Name_clean' column method
+2026-06-29 09:45:13 - INFO - count_nyse_trading_days - Counting trading days from 2020-01-01 to 2020-01-10 | inclusive=True | calendar=NYSE
+2026-06-29 09:45:14 - INFO - count_nyse_trading_days - Final trading days count: 7
+2026-06-29 09:45:14 - INFO - count_nyse_trading_days - Counting trading days from 2024-01-10 to 2024-01-01 | inclusive=True | calendar=NYSE
+2026-06-29 09:45:14 - ERROR - count_nyse_trading_days - Validation failed: start_date (2024-01-10) > end_date (2024-01-01)
+2026-06-29 09:45:14 - INFO - validate_tickers - Pandera validation successfully passed
+2026-06-29 09:45:14 - INFO - validate_tickers - Final validated dataset: 180 rows after dropping NaNs
+2026-06-29 09:45:14 - INFO - validate_tickers - Pandera validation successfully passed
+2026-06-29 09:45:14 - INFO - validate_tickers - Final validated dataset: 275 rows after dropping NaNs
+2026-06-29 09:45:14 - WARNING - validate_tickers - DataFrame has 150 rows. This is below the ideal range of 250-300. Pipeline will continue but results may be limited.
+2026-06-29 09:45:14 - ERROR - validate_tickers - Pandera Validation Failed
+2026-06-29 09:45:14 - ERROR - validate_tickers -   schema_context  column             check check_number failure_case  index
+0         Column  ticker  field_uniqueness         None         AAPL      0
+1         Column  ticker  field_uniqueness         None         AAPL      1
+2026-06-29 09:45:15 - WARNING - validate_tickers - DataFrame has 150 rows. This is below the ideal range of 250-300. Pipeline will continue but results may be limited.
+2026-06-29 09:45:15 - ERROR - validate_tickers - Pandera Validation Failed
+2026-06-29 09:45:15 - ERROR - validate_tickers -   schema_context  column                check  check_number failure_case  index
+0         Column  ticker  str_length(1, None)             0                   0
+1         Column  ticker             <lambda>             1                   0
+2         Column  ticker             <lambda>             1                   1
+2026-06-29 09:45:15 - WARNING - validate_tickers - DataFrame has 150 rows. This is below the ideal range of 250-300. Pipeline will continue but results may be limited.
+2026-06-29 09:45:15 - ERROR - validate_tickers - Pandera Validation Failed
+2026-06-29 09:45:15 - ERROR - validate_tickers -   column failure_case index   schema_context                check check_number
+0   None       ticker  None  DataFrameSchema  column_in_dataframe         None
+2026-06-29 09:45:15 - WARNING - validate_tickers - DataFrame has 150 rows. This is below the ideal range of 250-300. Pipeline will continue but results may be limited.
+2026-06-29 09:45:15 - INFO - validate_tickers - Pandera validation successfully passed
+2026-06-29 09:45:15 - INFO - validate_tickers - Final validated dataset: 145 rows after dropping NaNs
+2026-06-29 09:45:15 - WARNING - validate_tickers - DataFrame has 150 rows. This is below the ideal range of 250-300. Pipeline will continue but results may be limited.
+2026-06-29 09:45:15 - ERROR - validate_tickers - Pandera Validation Failed
+2026-06-29 09:45:15 - ERROR - validate_tickers -   schema_context  column         check check_number failure_case  index
+0         Column  ticker  not_nullable         None          NaN      0
+2026-06-29 09:45:16 - WARNING - validate_tickers - DataFrame has 150 rows. This is below the ideal range of 250-300. Pipeline will continue but results may be limited.
+2026-06-29 09:45:16 - INFO - validate_tickers - Pandera validation successfully passed
+2026-06-29 09:45:16 - INFO - validate_tickers - Final validated dataset: 150 rows after dropping NaNs
+2026-06-29 09:45:16 - INFO - validate_tickers - Pandera validation successfully passed
+2026-06-29 09:45:16 - INFO - validate_tickers - Final validated dataset: 300 rows after dropping NaNs
+2026-06-29 12:13:54 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-29 12:13:54 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-29 12:13:54 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-06-29 12:13:54 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64
+2026-06-29 12:14:18 - INFO - <module> - ====Starting to classify the tickers===
+2026-06-29 12:14:18 - INFO - get_classified_ticker_df - Starting to Fetch fresh segmented ticker data..
+2026-06-29 12:14:18 - INFO - get_classified_ticker_df - Classification is fresh. Loading from disk...
+2026-06-29 12:14:18 - INFO - get_classified_ticker_df - dividend_status
+dividend_payer       199
+no_dividend_payer    101
+Name: ticker, dtype: int64

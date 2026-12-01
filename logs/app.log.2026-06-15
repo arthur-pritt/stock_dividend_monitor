@@ -1,0 +1,281 @@
+2026-06-15 08:38:24 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 08:38:24 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 08:38:24 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 08:38:24 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 08:38:24 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 08:38:24 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-15 08:38:24 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-15 08:38:24 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 08:38:26 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-15 08:38:26 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 08:38:26 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-15 08:43:58 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 08:43:58 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 08:43:58 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 08:43:58 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 08:44:26 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 08:44:26 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 08:44:26 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 08:44:26 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 09:12:17 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 09:12:17 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 09:12:17 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 09:12:17 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 09:12:17 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 09:12:17 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-15 09:12:17 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-15 09:12:17 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 09:12:17 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-15 09:12:17 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 09:12:17 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-15 09:58:54 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 09:58:54 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 09:58:54 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 09:58:54 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 09:58:54 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 09:58:54 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-15 09:58:54 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-15 09:58:54 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 09:58:54 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-15 09:58:54 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 09:58:54 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-15 10:05:28 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 10:05:28 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 10:05:28 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 10:05:28 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 10:05:28 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 10:05:28 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-15 10:05:28 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-15 10:05:28 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 10:05:29 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-15 10:05:29 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 10:05:29 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-15 10:13:12 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 10:13:12 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 10:13:12 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 10:13:12 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 10:13:12 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 10:13:12 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-15 10:13:12 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-15 10:13:12 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 10:13:12 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-15 10:13:12 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 10:13:12 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-15 10:49:26 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 10:49:26 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 10:49:26 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 10:49:26 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 10:49:26 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 10:49:26 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-15 10:49:26 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-15 10:49:26 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 10:49:26 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-15 10:49:26 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 10:49:26 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-15 10:49:26 - INFO - validating_stock_table -  VALIDATION OF STOCK TABLE COMPLETE
+2026-06-15 10:49:26 - INFO - validating_stock_table - =====COMPLETE STOCK TABLE SAVED.
+2026-06-15 10:53:29 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 10:53:29 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 10:53:29 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 10:53:29 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 10:53:29 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 10:53:29 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-15 10:53:29 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-15 10:53:29 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 10:53:29 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-15 10:53:29 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 10:53:29 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-15 10:53:29 - INFO - validating_stock_table -  VALIDATION OF STOCK TABLE COMPLETE
+2026-06-15 10:53:29 - INFO - validating_stock_table - =====COMPLETE STOCK TABLE SAVED.
+2026-06-15 10:55:19 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 10:55:19 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 10:55:19 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 10:55:19 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 10:55:19 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 10:55:19 - INFO - validate_data_list - Pandera validation successfully passed
+2026-06-15 10:55:19 - INFO - validate_data_list - Final validated dataset: 300 rows after dropping NaNs
+2026-06-15 10:55:19 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 10:55:19 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-15 10:55:19 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 10:55:19 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-15 10:55:19 - INFO - validating_stock_table -  VALIDATION OF STOCK TABLE COMPLETE
+2026-06-15 10:55:19 - INFO - validating_stock_table - =====COMPLETE STOCK TABLE SAVED.
+2026-06-15 13:24:02 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-06-15 13:24:02 - INFO - load_nasdaq_data - File exists at True
+2026-06-15 13:24:02 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 300
+2026-06-15 13:24:02 - INFO - <module> - SUCCESS:300 Symbol loaded successfully
+2026-06-15 13:24:02 - INFO - <module> -                                      name ticker    market_cap
+0                                  nvidia   NVDA  4.505463e+12
+1                               apple inc   AAPL  4.083119e+12
+2                            alphabet inc   GOOG  3.898848e+12
+3                               microsoft   MSFT  2.978717e+12
+4                                  amazon   AMZN  2.248366e+12
+5                      meta platforms inc   META  1.673200e+12
+6                            broadcom inc   AVGO  1.578465e+12
+7                               tesla inc   TSLA  1.542662e+12
+8                             walmart inc    WMT  1.045527e+12
+9                        eli lilly and co    LLY  1.000386e+12
+10                   jp morgan chase & co    JPM  8.776574e+11
+11                               visa inc      V  6.353104e+11
+12                            exxon mobil    XOM  6.285685e+11
+13                      johnson & johnson    JNJ  5.782067e+11
+14                mastercard incorporated     MA  4.927662e+11
+15                       costco wholesale   COST  4.443843e+11
+16                  micron technology inc     MU  4.442273e+11
+17                        bank of america    BAC  4.128101e+11
+18                                 oracle   ORCL  4.104777e+11
+19                             abbvie inc   ABBV  3.948867e+11
+20                         home depot inc     HD  3.834212e+11
+21              procter & gamble co (the)     PG  3.699112e+11
+22                                chevron    CVX  3.641655e+11
+23                            netflix inc   NFLX  3.470617e+11
+24                     coca-cola co (the)     KO  3.399561e+11
+25                        caterpillar inc    CAT  3.398468e+11
+26             advanced micro devices inc    AMD  3.393490e+11
+27                           ge aerospace     GE  3.366692e+11
+28                      cisco systems inc   CSCO  3.351318e+11
+29              palantir technologies inc   PLTR  3.239090e+11
+30                         merck & co inc    MRK  3.026330e+11
+31                       wells fargo & co    WFC  2.949798e+11
+32                           lam research   LRCX  2.884786e+11
+33                         morgan stanley     MS  2.860121e+11
+34        philip morris international inc     PM  2.845691e+11
+35        international business machines    IBM  2.794204e+11
+36                goldman sachs group inc     GS  2.785586e+11
+37                                    rtx    RTX  2.663578e+11
+38                  applied materials inc   AMAT  2.556554e+11
+39                                  intel   INTC  2.526970e+11
+40  unitedhealth group incorporated  (de)    UNH  2.506003e+11
+41                    american express co    AXP  2.474011e+11
+42                            pepsico inc    PEP  2.330000e+11
+43                             mcdonald's    MCD  2.329884e+11
+44                 comcast holdings zones    CCZ  2.326262e+11
+45                        t-mobile us inc   TMUS  2.207820e+11
+46                          citigroup inc      C  2.195251e+11
+47                         ge vernova inc    GEV  2.100578e+11
+48                              linde plc    LIN  2.093052e+11
+49                              amgen inc   AMGN  2.069489e+11
+2026-06-15 13:24:38 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 13:24:38 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 13:24:38 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 13:24:38 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 13:24:38 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 13:24:38 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-15 13:24:38 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-15 13:28:51 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 13:28:51 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 13:28:51 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 13:28:51 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 13:28:51 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 13:28:51 - ERROR - <module> - Merging FAILED: get_stock_table() takes 0 positional arguments but 1 was given
+2026-06-15 13:29:58 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 13:29:58 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 13:29:58 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 13:29:58 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 13:29:58 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 13:29:58 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-15 13:29:58 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-15 13:31:41 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 13:31:41 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 13:31:41 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-15 13:31:41 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-15 13:33:25 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 13:33:25 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 13:33:25 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-15 13:33:25 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-15 13:38:11 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 13:38:11 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 13:38:11 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 13:38:11 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 13:38:11 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....
+2026-06-15 13:38:57 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 13:38:57 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 13:38:57 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 13:38:57 - INFO - get_dividend_data - File Found, loading fresh dividend data from the disk....
+2026-06-15 13:39:03 - INFO - load_nasdaq_data - Loading from C:\Users\Admin\Desktop\stock_dividend_monitor\data\raw\nasdaq_raw_list.csv
+2026-06-15 13:39:03 - INFO - load_nasdaq_data - File exists at True
+2026-06-15 13:39:03 - INFO - load_nasdaq_data - SUCCESS: Data has been loaded 300
+2026-06-15 13:39:03 - INFO - <module> - SUCCESS:300 Symbol loaded successfully
+2026-06-15 13:39:03 - INFO - <module> -                                      name ticker    market_cap
+0                                  nvidia   NVDA  4.505463e+12
+1                               apple inc   AAPL  4.083119e+12
+2                            alphabet inc   GOOG  3.898848e+12
+3                               microsoft   MSFT  2.978717e+12
+4                                  amazon   AMZN  2.248366e+12
+5                      meta platforms inc   META  1.673200e+12
+6                            broadcom inc   AVGO  1.578465e+12
+7                               tesla inc   TSLA  1.542662e+12
+8                             walmart inc    WMT  1.045527e+12
+9                        eli lilly and co    LLY  1.000386e+12
+10                   jp morgan chase & co    JPM  8.776574e+11
+11                               visa inc      V  6.353104e+11
+12                            exxon mobil    XOM  6.285685e+11
+13                      johnson & johnson    JNJ  5.782067e+11
+14                mastercard incorporated     MA  4.927662e+11
+15                       costco wholesale   COST  4.443843e+11
+16                  micron technology inc     MU  4.442273e+11
+17                        bank of america    BAC  4.128101e+11
+18                                 oracle   ORCL  4.104777e+11
+19                             abbvie inc   ABBV  3.948867e+11
+20                         home depot inc     HD  3.834212e+11
+21              procter & gamble co (the)     PG  3.699112e+11
+22                                chevron    CVX  3.641655e+11
+23                            netflix inc   NFLX  3.470617e+11
+24                     coca-cola co (the)     KO  3.399561e+11
+25                        caterpillar inc    CAT  3.398468e+11
+26             advanced micro devices inc    AMD  3.393490e+11
+27                           ge aerospace     GE  3.366692e+11
+28                      cisco systems inc   CSCO  3.351318e+11
+29              palantir technologies inc   PLTR  3.239090e+11
+30                         merck & co inc    MRK  3.026330e+11
+31                       wells fargo & co    WFC  2.949798e+11
+32                           lam research   LRCX  2.884786e+11
+33                         morgan stanley     MS  2.860121e+11
+34        philip morris international inc     PM  2.845691e+11
+35        international business machines    IBM  2.794204e+11
+36                goldman sachs group inc     GS  2.785586e+11
+37                                    rtx    RTX  2.663578e+11
+38                  applied materials inc   AMAT  2.556554e+11
+39                                  intel   INTC  2.526970e+11
+40  unitedhealth group incorporated  (de)    UNH  2.506003e+11
+41                    american express co    AXP  2.474011e+11
+42                            pepsico inc    PEP  2.330000e+11
+43                             mcdonald's    MCD  2.329884e+11
+44                 comcast holdings zones    CCZ  2.326262e+11
+45                        t-mobile us inc   TMUS  2.207820e+11
+46                          citigroup inc      C  2.195251e+11
+47                         ge vernova inc    GEV  2.100578e+11
+48                              linde plc    LIN  2.093052e+11
+49                              amgen inc   AMGN  2.069489e+11
+2026-06-15 13:40:07 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 13:40:07 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 13:40:07 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 13:40:07 - INFO - get_earning_data - File Found, loading fresh earning per share data from the disk....
+2026-06-15 13:41:27 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 13:41:27 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 13:41:27 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 13:42:29 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 13:42:29 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 13:42:29 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-15 13:42:29 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-15 13:42:33 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 13:42:33 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 13:42:33 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-15 13:42:33 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-15 13:42:51 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 13:42:51 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 13:42:51 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-15 13:42:51 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-15 16:12:29 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 16:12:29 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 16:12:29 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-15 16:12:29 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-15 20:12:38 - INFO - set_identity - Identity of the Edgar REST client set to [Arthur Ndubi arthurndubi5@gmail.com]
+2026-06-15 20:12:38 - INFO - <module> - ====Starting to merge all four files===
+2026-06-15 20:12:38 - INFO - get_stock_table - Starting to Fetch fresh stock table.=====
+2026-06-15 20:12:38 - INFO - get_stock_table - File Found, loading fresh stock data from the disk....
+2026-06-15 21:09:18 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-06-15 21:09:18 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-06-15 21:09:19 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 300 list is ready and fresh
+2026-06-15 21:09:19 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-06-15 21:09:23 - INFO - get_price_data - File Found, loading fresh daily stock data from the disk....

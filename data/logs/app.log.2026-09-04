@@ -1,0 +1,312 @@
+2026-09-04 10:48:07 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-09-04 10:48:07 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-09-04 10:48:08 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 600 list is ready and fresh
+2026-09-04 10:48:08 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-09-04 10:48:08 - INFO - get_price_data - Data Quality Passed: Missing data is 0.42%. Loading fule file from the disk...
+2026-09-04 10:48:08 - INFO - get_price_data -  Fetching fresh daily stock prices from API...
+2026-09-04 10:48:09 - INFO - validate_tickers - Pandera validation successfully passed
+2026-09-04 10:48:09 - INFO - validate_tickers - Final validated dataset: 600 rows after dropping NaNs
+2026-09-04 10:48:09 - INFO - count_nyse_trading_days - Counting trading days from 2025-01-01 to 2026-07-10 | inclusive=True | calendar=NYSE
+2026-09-04 10:48:09 - INFO - count_nyse_trading_days - Final trading days count: 380
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ====  1 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ====  2 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ====  3 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ====  4 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ====  5 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ====  6 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ====  7 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ====  8 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ====  9 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 10 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 11 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 12 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 13 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 14 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 15 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 16 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 17 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 18 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 19 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 20 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 21 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 22 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 23 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 24 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 25 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 26 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 27 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 28 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 29 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 30 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 31 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 32 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 33 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 34 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 35 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 36 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 37 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 38 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 39 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 40 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 41 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 42 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 43 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 44 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 45 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 46 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 47 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 48 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 49 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 50 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 51 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 52 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 53 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 54 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 55 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 56 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 57 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 58 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 59 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - Generated Batch ==== 60 | Size: 10
+2026-09-04 10:48:10 - INFO - generate_batches - COMPLETED: Generated 60 batches
+2026-09-04 10:48:10 - INFO - fetch_adjusted_close - Starting download for 60 batches...
+
+2026-09-04 10:48:16 - INFO - fetch_adjusted_close -  Batch 1 succesful
+2026-09-04 10:48:24 - INFO - fetch_adjusted_close -  Batch 2 succesful
+2026-09-04 10:48:32 - INFO - fetch_adjusted_close -  Batch 3 succesful
+2026-09-04 10:48:40 - INFO - fetch_adjusted_close -  Batch 4 succesful
+2026-09-04 10:48:48 - INFO - fetch_adjusted_close -  Batch 5 succesful
+2026-09-04 10:48:56 - INFO - fetch_adjusted_close -  Batch 6 succesful
+2026-09-04 10:49:04 - INFO - fetch_adjusted_close -  Batch 7 succesful
+2026-09-04 10:49:11 - INFO - fetch_adjusted_close -  Batch 8 succesful
+2026-09-04 10:49:16 - ERROR - history - $EA: possibly delisted; no price data found  (1d 2026-09-02 00:00:00 -> 2026-09-04 00:00:00)
+2026-09-04 10:49:18 - ERROR - _download_impl - 
+1 Failed download:
+2026-09-04 10:49:18 - ERROR - _download_impl - ['EA']: possibly delisted; no price data found  (1d 2026-09-02 00:00:00 -> 2026-09-04 00:00:00)
+2026-09-04 10:49:18 - INFO - fetch_adjusted_close -  Batch 9 succesful
+2026-09-04 10:49:25 - INFO - fetch_adjusted_close -  Batch 10 succesful
+2026-09-04 10:49:32 - INFO - fetch_adjusted_close -  Batch 11 succesful
+2026-09-04 10:49:40 - INFO - fetch_adjusted_close -  Batch 12 succesful
+2026-09-04 10:49:46 - INFO - fetch_adjusted_close -  Batch 13 succesful
+2026-09-04 10:49:53 - INFO - fetch_adjusted_close -  Batch 14 succesful
+2026-09-04 10:50:00 - INFO - fetch_adjusted_close -  Batch 15 succesful
+2026-09-04 10:50:06 - INFO - fetch_adjusted_close -  Batch 16 succesful
+2026-09-04 10:50:12 - INFO - fetch_adjusted_close -  Batch 17 succesful
+2026-09-04 10:50:20 - INFO - fetch_adjusted_close -  Batch 18 succesful
+2026-09-04 10:50:26 - INFO - fetch_adjusted_close -  Batch 19 succesful
+2026-09-04 10:50:35 - INFO - fetch_adjusted_close -  Batch 20 succesful
+2026-09-04 10:50:41 - INFO - fetch_adjusted_close -  Batch 21 succesful
+2026-09-04 10:50:48 - INFO - fetch_adjusted_close -  Batch 22 succesful
+2026-09-04 10:50:54 - INFO - fetch_adjusted_close -  Batch 23 succesful
+2026-09-04 10:51:02 - INFO - fetch_adjusted_close -  Batch 24 succesful
+2026-09-04 10:51:09 - INFO - fetch_adjusted_close -  Batch 25 succesful
+2026-09-04 10:51:17 - INFO - fetch_adjusted_close -  Batch 26 succesful
+2026-09-04 10:51:25 - INFO - fetch_adjusted_close -  Batch 27 succesful
+2026-09-04 10:51:33 - INFO - fetch_adjusted_close -  Batch 28 succesful
+2026-09-04 10:51:40 - INFO - fetch_adjusted_close -  Batch 29 succesful
+2026-09-04 10:51:47 - INFO - fetch_adjusted_close -  Batch 30 succesful
+2026-09-04 10:51:54 - INFO - fetch_adjusted_close -  Batch 31 succesful
+2026-09-04 10:52:01 - INFO - fetch_adjusted_close -  Batch 32 succesful
+2026-09-04 10:52:07 - INFO - fetch_adjusted_close -  Batch 33 succesful
+2026-09-04 10:52:15 - INFO - fetch_adjusted_close -  Batch 34 succesful
+2026-09-04 10:52:23 - INFO - fetch_adjusted_close -  Batch 35 succesful
+2026-09-04 10:52:29 - INFO - fetch_adjusted_close -  Batch 36 succesful
+2026-09-04 10:52:36 - INFO - fetch_adjusted_close -  Batch 37 succesful
+2026-09-04 10:52:44 - INFO - fetch_adjusted_close -  Batch 38 succesful
+2026-09-04 10:52:52 - INFO - fetch_adjusted_close -  Batch 39 succesful
+2026-09-04 10:52:59 - INFO - fetch_adjusted_close -  Batch 40 succesful
+2026-09-04 10:53:06 - INFO - fetch_adjusted_close -  Batch 41 succesful
+2026-09-04 10:53:13 - INFO - fetch_adjusted_close -  Batch 42 succesful
+2026-09-04 10:53:19 - INFO - fetch_adjusted_close -  Batch 43 succesful
+2026-09-04 10:53:26 - INFO - fetch_adjusted_close -  Batch 44 succesful
+2026-09-04 10:53:33 - INFO - fetch_adjusted_close -  Batch 45 succesful
+2026-09-04 10:53:41 - INFO - fetch_adjusted_close -  Batch 46 succesful
+2026-09-04 10:53:48 - INFO - fetch_adjusted_close -  Batch 47 succesful
+2026-09-04 10:53:56 - INFO - fetch_adjusted_close -  Batch 48 succesful
+2026-09-04 10:54:04 - INFO - fetch_adjusted_close -  Batch 49 succesful
+2026-09-04 10:54:11 - INFO - fetch_adjusted_close -  Batch 50 succesful
+2026-09-04 10:54:14 - ERROR - history - $LBRDA: possibly delisted; no price data found  (1d 2026-09-02 00:00:00 -> 2026-09-04 00:00:00)
+2026-09-04 10:54:18 - ERROR - _download_impl - 
+1 Failed download:
+2026-09-04 10:54:18 - ERROR - _download_impl - ['LBRDA']: possibly delisted; no price data found  (1d 2026-09-02 00:00:00 -> 2026-09-04 00:00:00)
+2026-09-04 10:54:18 - INFO - fetch_adjusted_close -  Batch 51 succesful
+2026-09-04 10:54:24 - INFO - fetch_adjusted_close -  Batch 52 succesful
+2026-09-04 10:54:32 - INFO - fetch_adjusted_close -  Batch 53 succesful
+2026-09-04 10:54:40 - INFO - fetch_adjusted_close -  Batch 54 succesful
+2026-09-04 10:54:46 - INFO - fetch_adjusted_close -  Batch 55 succesful
+2026-09-04 10:54:53 - INFO - fetch_adjusted_close -  Batch 56 succesful
+2026-09-04 10:54:59 - INFO - fetch_adjusted_close -  Batch 57 succesful
+2026-09-04 10:55:07 - INFO - fetch_adjusted_close -  Batch 58 succesful
+2026-09-04 10:55:15 - INFO - fetch_adjusted_close -  Batch 59 succesful
+2026-09-04 10:55:22 - INFO - fetch_adjusted_close -  Batch 60 succesful
+2026-09-04 10:55:24 - INFO - fetch_adjusted_close - 
+== COMPLETED! 3
+2026-09-04 10:55:24 - INFO - fetch_adjusted_close - 
+ Donwload Completed
+2026-09-04 10:55:24 - INFO - fetch_adjusted_close -  Successful batches: 60/60
+2026-09-04 10:55:24 - INFO - validating_clean_tickers - VALIDATION OF TICKER ADJUST CLOSE COMPLETED
+2026-09-04 10:55:24 - INFO - save_pipeline_state - Pipeline state updated to: PARTIAL_NAN
+2026-09-04 10:55:24 - INFO - get_price_data -  Saving fresh data to C:\Users\Admin\desktop\stock_dividend_monitor\data\raw\daily_stock_price.csv
+2026-09-04 10:55:24 - INFO - get_price_data - Pipeline Executed successfuly. FRESH Stock Price Data is READY
+2026-09-04 12:39:38 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-09-04 12:39:38 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-09-04 12:39:38 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 600 list is ready and fresh
+2026-09-04 12:39:38 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-09-04 12:39:38 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-09-04 11:55:24 UTC
+2026-09-04 12:39:38 - INFO - get_price_data - Returning existing local file during cool-off period
+2026-09-04 15:43:16 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-09-04 15:43:16 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-09-04 15:43:16 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 600 list is ready and fresh
+2026-09-04 15:43:16 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-09-04 15:43:18 - INFO - get_price_data - Data Quality Passed: Missing data is 0.42%. Loading fule file from the disk...
+2026-09-04 15:43:18 - INFO - get_price_data -  Fetching fresh daily stock prices from API...
+2026-09-04 15:43:18 - INFO - validate_tickers - Pandera validation successfully passed
+2026-09-04 15:43:18 - INFO - validate_tickers - Final validated dataset: 600 rows after dropping NaNs
+2026-09-04 15:43:18 - INFO - count_nyse_trading_days - Counting trading days from 2025-01-01 to 2026-07-10 | inclusive=True | calendar=NYSE
+2026-09-04 15:43:18 - INFO - count_nyse_trading_days - Final trading days count: 380
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ====  1 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ====  2 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ====  3 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ====  4 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ====  5 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ====  6 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ====  7 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ====  8 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ====  9 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 10 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 11 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 12 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 13 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 14 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 15 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 16 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 17 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 18 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 19 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 20 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 21 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 22 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 23 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 24 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 25 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 26 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 27 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 28 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 29 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 30 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 31 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 32 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 33 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 34 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 35 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 36 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 37 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 38 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 39 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 40 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 41 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 42 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 43 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 44 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 45 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 46 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 47 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 48 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 49 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 50 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 51 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 52 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 53 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 54 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 55 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 56 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 57 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 58 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 59 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - Generated Batch ==== 60 | Size: 10
+2026-09-04 15:43:19 - INFO - generate_batches - COMPLETED: Generated 60 batches
+2026-09-04 15:43:19 - INFO - fetch_adjusted_close - Starting download for 60 batches...
+
+2026-09-04 15:43:26 - INFO - fetch_adjusted_close -  Batch 1 succesful
+2026-09-04 15:43:34 - INFO - fetch_adjusted_close -  Batch 2 succesful
+2026-09-04 15:43:43 - INFO - fetch_adjusted_close -  Batch 3 succesful
+2026-09-04 15:43:52 - INFO - fetch_adjusted_close -  Batch 4 succesful
+2026-09-04 15:43:59 - INFO - fetch_adjusted_close -  Batch 5 succesful
+2026-09-04 15:44:09 - INFO - fetch_adjusted_close -  Batch 6 succesful
+2026-09-04 15:44:16 - INFO - fetch_adjusted_close -  Batch 7 succesful
+2026-09-04 15:44:24 - INFO - fetch_adjusted_close -  Batch 8 succesful
+2026-09-04 15:44:30 - ERROR - history - $EA: possibly delisted; no price data found  (1d 2026-09-02 00:00:00 -> 2026-09-04 00:00:00)
+2026-09-04 15:44:31 - ERROR - _download_impl - 
+1 Failed download:
+2026-09-04 15:44:31 - ERROR - _download_impl - ['EA']: possibly delisted; no price data found  (1d 2026-09-02 00:00:00 -> 2026-09-04 00:00:00)
+2026-09-04 15:44:31 - INFO - fetch_adjusted_close -  Batch 9 succesful
+2026-09-04 15:44:41 - INFO - fetch_adjusted_close -  Batch 10 succesful
+2026-09-04 15:44:50 - INFO - fetch_adjusted_close -  Batch 11 succesful
+2026-09-04 15:44:59 - INFO - fetch_adjusted_close -  Batch 12 succesful
+2026-09-04 15:45:07 - INFO - fetch_adjusted_close -  Batch 13 succesful
+2026-09-04 15:45:16 - INFO - fetch_adjusted_close -  Batch 14 succesful
+2026-09-04 15:45:24 - INFO - fetch_adjusted_close -  Batch 15 succesful
+2026-09-04 15:45:32 - INFO - fetch_adjusted_close -  Batch 16 succesful
+2026-09-04 15:45:42 - INFO - fetch_adjusted_close -  Batch 17 succesful
+2026-09-04 15:45:49 - INFO - fetch_adjusted_close -  Batch 18 succesful
+2026-09-04 15:45:57 - INFO - fetch_adjusted_close -  Batch 19 succesful
+2026-09-04 15:46:05 - INFO - fetch_adjusted_close -  Batch 20 succesful
+2026-09-04 15:46:13 - INFO - fetch_adjusted_close -  Batch 21 succesful
+2026-09-04 15:46:22 - INFO - fetch_adjusted_close -  Batch 22 succesful
+2026-09-04 15:46:30 - INFO - fetch_adjusted_close -  Batch 23 succesful
+2026-09-04 15:46:38 - INFO - fetch_adjusted_close -  Batch 24 succesful
+2026-09-04 15:46:46 - INFO - fetch_adjusted_close -  Batch 25 succesful
+2026-09-04 15:46:56 - INFO - fetch_adjusted_close -  Batch 26 succesful
+2026-09-04 15:47:05 - INFO - fetch_adjusted_close -  Batch 27 succesful
+2026-09-04 15:47:15 - INFO - fetch_adjusted_close -  Batch 28 succesful
+2026-09-04 15:47:23 - INFO - fetch_adjusted_close -  Batch 29 succesful
+2026-09-04 15:47:30 - INFO - fetch_adjusted_close -  Batch 30 succesful
+2026-09-04 15:47:38 - INFO - fetch_adjusted_close -  Batch 31 succesful
+2026-09-04 15:47:48 - INFO - fetch_adjusted_close -  Batch 32 succesful
+2026-09-04 15:47:56 - INFO - fetch_adjusted_close -  Batch 33 succesful
+2026-09-04 15:48:04 - INFO - fetch_adjusted_close -  Batch 34 succesful
+2026-09-04 15:48:12 - INFO - fetch_adjusted_close -  Batch 35 succesful
+2026-09-04 15:48:21 - INFO - fetch_adjusted_close -  Batch 36 succesful
+2026-09-04 15:48:29 - INFO - fetch_adjusted_close -  Batch 37 succesful
+2026-09-04 15:48:38 - INFO - fetch_adjusted_close -  Batch 38 succesful
+2026-09-04 15:48:47 - INFO - fetch_adjusted_close -  Batch 39 succesful
+2026-09-04 15:48:55 - INFO - fetch_adjusted_close -  Batch 40 succesful
+2026-09-04 15:49:04 - INFO - fetch_adjusted_close -  Batch 41 succesful
+2026-09-04 15:49:12 - INFO - fetch_adjusted_close -  Batch 42 succesful
+2026-09-04 15:49:23 - INFO - fetch_adjusted_close -  Batch 43 succesful
+2026-09-04 15:49:32 - INFO - fetch_adjusted_close -  Batch 44 succesful
+2026-09-04 15:49:41 - INFO - fetch_adjusted_close -  Batch 45 succesful
+2026-09-04 15:49:52 - INFO - fetch_adjusted_close -  Batch 46 succesful
+2026-09-04 15:49:59 - INFO - fetch_adjusted_close -  Batch 47 succesful
+2026-09-04 15:50:07 - INFO - fetch_adjusted_close -  Batch 48 succesful
+2026-09-04 15:50:15 - INFO - fetch_adjusted_close -  Batch 49 succesful
+2026-09-04 15:50:29 - INFO - fetch_adjusted_close -  Batch 50 succesful
+2026-09-04 15:50:34 - ERROR - history - $LBRDA: possibly delisted; no price data found  (1d 2026-09-02 00:00:00 -> 2026-09-04 00:00:00)
+2026-09-04 15:50:37 - ERROR - _download_impl - 
+1 Failed download:
+2026-09-04 15:50:37 - ERROR - _download_impl - ['LBRDA']: possibly delisted; no price data found  (1d 2026-09-02 00:00:00 -> 2026-09-04 00:00:00)
+2026-09-04 15:50:37 - INFO - fetch_adjusted_close -  Batch 51 succesful
+2026-09-04 15:50:45 - INFO - fetch_adjusted_close -  Batch 52 succesful
+2026-09-04 15:50:58 - INFO - fetch_adjusted_close -  Batch 53 succesful
+2026-09-04 15:51:06 - INFO - fetch_adjusted_close -  Batch 54 succesful
+2026-09-04 15:51:14 - INFO - fetch_adjusted_close -  Batch 55 succesful
+2026-09-04 15:51:28 - INFO - fetch_adjusted_close -  Batch 56 succesful
+2026-09-04 15:51:41 - INFO - fetch_adjusted_close -  Batch 57 succesful
+2026-09-04 15:51:49 - INFO - fetch_adjusted_close -  Batch 58 succesful
+2026-09-04 15:51:58 - INFO - fetch_adjusted_close -  Batch 59 succesful
+2026-09-04 15:52:07 - INFO - fetch_adjusted_close -  Batch 60 succesful
+2026-09-04 15:52:11 - INFO - fetch_adjusted_close - 
+== COMPLETED! 3
+2026-09-04 15:52:11 - INFO - fetch_adjusted_close - 
+ Donwload Completed
+2026-09-04 15:52:11 - INFO - fetch_adjusted_close -  Successful batches: 60/60
+2026-09-04 15:52:11 - INFO - validating_clean_tickers - VALIDATION OF TICKER ADJUST CLOSE COMPLETED
+2026-09-04 15:52:11 - INFO - save_pipeline_state - Pipeline state updated to: PARTIAL_NAN
+2026-09-04 15:52:11 - INFO - get_price_data -  Saving fresh data to C:\Users\Admin\desktop\stock_dividend_monitor\data\raw\daily_stock_price.csv
+2026-09-04 15:52:11 - INFO - get_price_data - Pipeline Executed successfuly. FRESH Stock Price Data is READY
+2026-09-04 18:20:07 - INFO - get_nasdaq_list - Starting to clean the 300 stock list...
+2026-09-04 18:20:07 - INFO - get_nasdaq_list - File Found, loading the file from the disk.....
+2026-09-04 18:20:07 - INFO - get_nasdaq_list - Pipeline Executed successfuly. Top 600 list is ready and fresh
+2026-09-04 18:20:07 - INFO - get_price_data - Starting to Fetch the Current Closing DAY prices=========
+2026-09-04 18:20:07 - WARNING - is_cooling_off - Pipeline short circuited. Cool-off active until 2026-09-04 16:52:11 UTC
+2026-09-04 18:20:07 - INFO - get_price_data - Returning existing local file during cool-off period

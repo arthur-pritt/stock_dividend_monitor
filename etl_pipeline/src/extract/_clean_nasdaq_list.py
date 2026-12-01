@@ -173,7 +173,7 @@ def get_top_300(match_and_categorize):
          'market_cap_master':MARKET_CAP_AGG}
     ).reset_index()
 
-    print("Market Cap Data Type:", df_green['market_cap_master'].dtype)
+    logger.info(f"Market Cap Data Type: {df_green['market_cap_master'].dtype}")
 # If this prints 'object', you need to convert it using: 
 # df_green['market_cap_master'] = pd.to_numeric(df_green['market_cap_master'], errors='coerce')
 
@@ -181,37 +181,44 @@ def get_top_300(match_and_categorize):
     top_groups.columns=[DATA_COLS['name'], DATA_COLS['ticker'], DATA_COLS['valuations']]
     top_groups=top_groups.sort_values(by=DATA_COLS['valuations'], ascending=False)
 
-    print("Total unique grouped companies:", len(top_groups))
+    logger.info(f"Total unique grouped companies:, {len(top_groups)}")
 
-    #Step 16: Trim to Top 300
-    final_300= top_groups.head(300)
+    #Step 16: Trim to Top 600
+    final_600= top_groups.head(600)
 
-    logger.info(f"Top 300 list generated. Largest: {final_300.iloc[0][DATA_COLS['name']]}")
-    print(final_300[DATA_COLS['ticker']].duplicated().sum())
-    print(final_300[DATA_COLS['valuations']].min())
+    logger.info(f"Top 600 list generated. Largest: {final_600.iloc[0][DATA_COLS['name']]}")
+    logger.info(final_600[DATA_COLS['ticker']].duplicated().sum())
+    logger.info(final_600[DATA_COLS['valuations']].min())
 
     # Find the exact row where ticker 'A' made it into your final list
-    a_row = final_300[final_300[DATA_COLS['ticker']] == 'A']
-    print("Agilent Row in Final 300:\n", a_row)
+    a_row = final_600[final_600[DATA_COLS['ticker']] == 'A']
+    logger.info(f"Agilent Row in Final 600:\n, {a_row}")
 
-    # Check what else got aggregated under that same match name upstream
-    match_name_used = a_row[DATA_COLS['name']].values[0]
-    print(f"\nAll rows sharing the match name '{match_name_used}':")
-    print(df_green[df_green['match_name'] == match_name_used][['ticker_master', 'market_cap_master']])
+    # Guard against empty DataFrame before extracting values
+    if not a_row.empty:
+        match_name_used = a_row[DATA_COLS['name']].values[0]
+        logger.info(f"\nAll rows sharing the match name '{match_name_used}'")
+    
+        # Filter using the extracted match name
+        matching_rows = df_green[df_green['match_name'] == match_name_used]
+        logger.info(matching_rows[['ticker_master', 'market_cap_master']])
+    else:
+        logger.warning(f"\n Target row is empty (company missing or filtered out downstream). Skipping name lookup.")
+
     # Check how many companies are being killed by the 'Green' filter
-    print("Total companies BEFORE trust filter:", len(match_and_categorize))
-    print("Total companies AFTER trust filter:", len(match_and_categorize[match_and_categorize['trust_level']=='Green: Verified']))
+    logger.info(f"Total companies BEFORE trust filter: {len(match_and_categorize)}")
+    logger.info(f"Total companies AFTER trust filter: {len(match_and_categorize[match_and_categorize['trust_level']=='Green: Verified'])}")
 
 # Look at some massive companies that are missing from your 'Green' list
     large_dropped = match_and_categorize[match_and_categorize['trust_level'] != 'Green: Verified'].sort_values(by='market_cap_master', ascending=False)
-    print("\nTop 5 largest companies excluded because they aren't 'Green':")
-    print(large_dropped[['match_name', 'ticker_master', 'market_cap_master', 'trust_level']].head(5))
+    logger.info(f"\nTop 5 largest companies excluded because they aren't 'Green':")
+    logger.info(large_dropped[['match_name', 'ticker_master', 'market_cap_master', 'trust_level']].head(5))
     
-    return final_300
+    return final_600
 
 def validate_top_300(get_top_300):
     #Confirm we have 300 rows  ONLY
-    if len(get_top_300) !=300:
+    if len(get_top_300) !=600:
         raise ValueError(f" Expectedly exact rows, got {len(get_top_300)}")
     
     #Confirm the number of columns to be 3
@@ -313,7 +320,7 @@ def get_nasdaq_list():
 
         )
 
-    logger.info("Pipeline Executed successfuly. Top 300 list is ready and fresh")
+    logger.info("Pipeline Executed successfuly. Top 600 list is ready and fresh")
 
     return nasdaq_clean_list
 
@@ -324,6 +331,7 @@ if __name__  == "__main__":
         print("\n====PIPELINE SUCCESS===")
         print(nasdaq_data[0:50])
         print(nasdaq_data[50:100])
+        print(nasdaq_data.shape)
 
     except Exception as e:
        logger.error(f" Pipeline Failed: {str(e)}")

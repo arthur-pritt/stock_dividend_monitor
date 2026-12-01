@@ -3,7 +3,9 @@ from style import apply_custom_style
 from data_loader import get_available_dates 
 from components import render_date_pill_selector
 
-st.set_page_config(page_title="Stock Dividend Monitor", layout="wide")
+st.set_page_config(page_title="Stock Dividend Monitor",
+                   layout="wide",
+                   initial_sidebar_state="expanded")
 apply_custom_style()
 
 st.sidebar.markdown("""
