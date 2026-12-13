@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.coverage
+.pytest_cache/
+
+# Virtual environments
+stock_dividend_monitor_env/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Logs, including dated ones like app.log.2026-08-10
+logs/*
+!logs/.gitkeep
+data/logs/
+notebooks/logs/
+*.log
+*.log.*
+
+# Data, caches and temporary files
+/data/
+*.sqlite
+notebooks/__marimo__/
+/dropped_tickers.csv
+/failed_dividend.csv
+/failed_tickers.csv
+/path_from_c.txt
+/path_from_script.txt
+/project_structure.txt
+/delete
+scratch.py
+sandbox/
